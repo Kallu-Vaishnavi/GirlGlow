@@ -123,20 +123,36 @@ export const Header: React.FC = () => {
           </div>
 
           <nav className="gg-nav" aria-label="Primary categories">
-            {NAV_LINKS.map((item) => (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                end={item.to === '/'}
-                onMouseEnter={() => setActiveMegaSlug(item.categorySlug ?? null)}
-                onFocus={() => setActiveMegaSlug(item.categorySlug ?? null)}
-                className={({ isActive }) =>
-                  `gg-nav__link ${isActive ? 'gg-nav__link--active' : ''}`
-                }
-              >
-                {item.label}
-              </NavLink>
-            ))}
+            {NAV_LINKS.map((item) => {
+              const isCurrent =
+                item.to === '/'
+                  ? location.pathname === '/'
+                  : location.pathname.startsWith(item.to);
+
+              return (
+                <NavLink
+                  key={item.to}
+                  to={item.to}
+                  end={item.to === '/'}
+                  onMouseEnter={() => setActiveMegaSlug(item.categorySlug ?? null)}
+                  onFocus={() => setActiveMegaSlug(item.categorySlug ?? null)}
+                  className={`gg-nav__link ${isCurrent ? 'gg-nav__link--active' : ''}`}
+                >
+                  {item.label}
+                  {isCurrent && (
+                    <motion.span
+                      layoutId="desktopNavUnderline"
+                      className="gg-nav__active-bar"
+                      transition={
+                        prefersReducedMotion
+                          ? { duration: 0.01 }
+                          : { duration: MOTION_DURATION.dropdown, ease: MOTION_EASE.precision }
+                      }
+                    />
+                  )}
+                </NavLink>
+              );
+            })}
           </nav>
 
           <div className="gg-header__actions">

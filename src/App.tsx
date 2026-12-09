@@ -4,6 +4,7 @@ import { AnimatePresence, MotionConfig, motion, useReducedMotion } from 'framer-
 import { StoreProvider } from '@/context/StoreContext';
 import { Header } from '@/components/Header/Header';
 import { Footer } from '@/components/Footer/Footer';
+import { MobileTabBar } from '@/components/Navigation/MobileTabBar';
 import { IntroSplash } from '@/components/IntroSplash/IntroSplash';
 import { CartDrawer } from '@/components/CartDrawer/CartDrawer';
 import { QuickViewModal } from '@/components/QuickViewModal/QuickViewModal';
@@ -109,6 +110,7 @@ export const App: React.FC = () => {
             </main>
             <Footer />
           </div>
+          <MobileTabBar />
           <CartDrawer />
           <QuickViewModal />
           <SearchOverlay />

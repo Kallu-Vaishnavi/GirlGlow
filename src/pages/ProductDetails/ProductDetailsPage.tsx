@@ -12,6 +12,7 @@ import {
   Minus,
   Plus,
   ChevronRight,
+  Ruler,
 } from 'lucide-react';
 import { PRODUCTS } from '@/data/products';
 import { CATEGORIES } from '@/data/categories';
@@ -19,6 +20,8 @@ import { useStore } from '@/context/StoreContext';
 import { formatINR } from '@/utils/format';
 import { ProductGrid } from '@/components/ProductGrid/ProductGrid';
 import { SeoHead } from '@/components/Seo/SeoHead';
+import { SizeGuideModal } from '@/components/Modal/SizeGuideModal';
+import { Button } from '@/components/Buttons/Button';
 import { MOTION_DURATION, MOTION_EASE } from '@/motion/tokens';
 import './ProductDetailsPage.css';
 
@@ -40,6 +43,7 @@ export const ProductDetailsPage: React.FC = () => {
   const [quantity, setQuantity] = useState<number>(1);
   const [sizeError, setSizeError] = useState(false);
   const [justAdded, setJustAdded] = useState(false);
+  const [sizeGuideOpen, setSizeGuideOpen] = useState(false);
 
   useEffect(() => {
     if (product) {
@@ -264,9 +268,22 @@ export const ProductDetailsPage: React.FC = () => {
 
               {product.sizes.length > 0 && (
                 <div>
-                  <p style={{ fontSize: '0.82rem', fontWeight: 600, marginBottom: '8px' }}>
-                    Select Size {requiresSize ? '*' : ''}
-                  </p>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '8px' }}>
+                    <p style={{ fontSize: '0.82rem', fontWeight: 600 }}>
+                      Select Size {requiresSize ? '*' : ''}
+                    </p>
+                    {requiresSize && (
+                      <Button
+                        type="button"
+                        variant="text"
+                        onClick={() => setSizeGuideOpen(true)}
+                        style={{ minHeight: '30px', padding: '2px 8px', fontSize: '0.75rem' }}
+                      >
+                        <Ruler size={14} aria-hidden="true" />
+                        <span>Size Guide</span>
+                      </Button>
+                    )}
+                  </div>
                   <div className="gg-size-pills">
                     {product.sizes.map((size) => (
                       <button
@@ -415,6 +432,11 @@ export const ProductDetailsPage: React.FC = () => {
           )}
         </div>
       </section>
+      <SizeGuideModal
+        open={sizeGuideOpen}
+        onClose={() => setSizeGuideOpen(false)}
+        isDenim={product.category === 'denim'}
+      />
     </div>
   );
 };

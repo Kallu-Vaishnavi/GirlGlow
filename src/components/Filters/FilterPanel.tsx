@@ -1,6 +1,7 @@
 import React from 'react';
 import { FilterState } from '@/types';
 import { RotateCcw } from 'lucide-react';
+import { ToggleSwitch } from '@/components/Buttons/ToggleSwitch';
 import './FilterPanel.css';
 
 interface FilterPanelProps {
@@ -196,14 +197,11 @@ export const FilterPanel: React.FC<FilterPanelProps> = ({
       <div className="gg-filter-group">
         <h3 className="gg-filter-group__title">Discount &amp; Stock</h3>
         <div className="gg-filter-options">
-          <label className="gg-filter-check">
-            <input
-              type="checkbox"
-              checked={filters.inStockOnly}
-              onChange={(e) => onChange({ ...filters, inStockOnly: e.target.checked })}
-            />
-            <span>In Stock Only</span>
-          </label>
+          <ToggleSwitch
+            label="In Stock Only"
+            checked={filters.inStockOnly}
+            onChange={(val) => onChange({ ...filters, inStockOnly: val })}
+          />
           {[10, 20, 30].map((pct) => (
             <label key={pct} className="gg-filter-check">
               <input

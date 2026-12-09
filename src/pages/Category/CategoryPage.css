@@ -184,6 +184,21 @@
   }
 }
 
+@media (max-width: 600px) {
+  .gg-filter-drawer {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    max-height: 84vh;
+    border-right: none;
+    border-top: 1px solid var(--color-border-strong);
+    border-radius: 16px 16px 0 0;
+    padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
 @media (max-width: 520px) {
   .gg-cat-search {
     width: 100%;

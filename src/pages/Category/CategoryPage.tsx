@@ -301,11 +301,12 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ mode = 'category' })
               role="dialog"
               aria-modal="true"
               aria-label="Filter collection"
-              initial={{ x: '-100%' }}
-              animate={{ x: 0 }}
-              exit={{ x: '-100%' }}
+              initial={{ opacity: 0, y: 24 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: 24 }}
               transition={{ duration: MOTION_DURATION.drawer, ease: MOTION_EASE.precision }}
             >
+              <div className="gg-sheet-grab" aria-hidden="true" />
               <div
                 style={{
                   display: 'flex',

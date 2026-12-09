@@ -88,6 +88,12 @@
   }
 }
 
+@media (max-width: 768px) {
+  .gg-footer {
+    padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
 @media (max-width: 560px) {
   .gg-footer__grid {
     grid-template-columns: 1fr;

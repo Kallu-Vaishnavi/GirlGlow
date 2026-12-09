@@ -1,15 +1,30 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Minus, Plus, ShoppingBag, Trash2, ArrowRight } from 'lucide-react';
+import { Minus, Plus, ShoppingBag, Trash2, ArrowRight, Copy, Check } from 'lucide-react';
 import { useStore } from '@/context/StoreContext';
 import { formatINR } from '@/utils/format';
 import { SeoHead } from '@/components/Seo/SeoHead';
+import { ConfirmDialog } from '@/components/Modal/ConfirmDialog';
+import { Button } from '@/components/Buttons/Button';
 
 const FREE_SHIPPING_THRESHOLD = 2999;
 
 export const CartPage: React.FC = () => {
-  const { cart, cartSubtotal, updateCartQuantity, removeFromCart, clearCart } = useStore();
+  const { cart, cartSubtotal, updateCartQuantity, removeFromCart, clearCart, showToast } = useStore();
+  const [confirmClearOpen, setConfirmClearOpen] = useState(false);
+  const [copiedCode, setCopiedCode] = useState(false);
   const shippingFee = cartSubtotal >= FREE_SHIPPING_THRESHOLD || cartSubtotal === 0 ? 0 : 149;
+
+  const handleCopyCode = async () => {
+    try {
+      await navigator.clipboard.writeText('GLOW10');
+    } catch {
+      // Fallback silently if clipboard unavailable
+    }
+    setCopiedCode(true);
+    showToast('Copied promo code GLOW10.', 'success');
+    window.setTimeout(() => setCopiedCode(false), 1800);
+  };
 
   return (
     <div>
@@ -47,13 +62,13 @@ export const CartPage: React.FC = () => {
                   <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', fontWeight: 500 }}>
                     Items ({cart.reduce((s, i) => s + i.quantity, 0)})
                   </h2>
-                  <button
+                  <Button
                     type="button"
-                    onClick={clearCart}
-                    style={{ fontSize: '0.8rem', color: 'var(--color-grey)', textDecoration: 'underline' }}
+                    variant="text"
+                    onClick={() => setConfirmClearOpen(true)}
                   >
                     Clear Bag
-                  </button>
+                  </Button>
                 </div>
 
                 {cart.map((item) => (
@@ -169,8 +184,21 @@ export const CartPage: React.FC = () => {
                   <span>{formatINR(cartSubtotal + shippingFee)}</span>
                 </div>
 
-                <div className="gg-notice">
-                  Apply demo coupon <strong>GLOW10</strong> at checkout for 10% off orders above ₹1,499.
+                <div className="gg-notice" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '10px', flexWrap: 'wrap' }}>
+                  <span>
+                    Apply demo coupon <strong>GLOW10</strong> at checkout for 10% off orders above ₹1,499.
+                  </span>
+                  <Button
+                    type="button"
+                    variant="tertiary"
+                    success={copiedCode}
+                    successLabel="Copied"
+                    onClick={handleCopyCode}
+                    style={{ minHeight: '34px', padding: '5px 12px', fontSize: '0.7rem' }}
+                  >
+                    {copiedCode ? <Check size={13} aria-hidden="true" /> : <Copy size={13} aria-hidden="true" />}
+                    <span>Copy GLOW10</span>
+                  </Button>
                 </div>
 
                 <Link to="/checkout" className="btn-primary" style={{ width: '100%' }}>
@@ -185,6 +213,15 @@ export const CartPage: React.FC = () => {
           )}
         </div>
       </section>
+      <ConfirmDialog
+        open={confirmClearOpen}
+        title="Clear Shopping Bag?"
+        description="This removes all currently saved items from your local shopping bag."
+        confirmLabel="Clear Bag"
+        cancelLabel="Keep Items"
+        onConfirm={clearCart}
+        onCancel={() => setConfirmClearOpen(false)}
+      />
     </div>
   );
 };

@@ -1,4 +1,4 @@
-# GirlGlow — Wear Your Own Story (V7)
+# GirlGlow — Wear Your Own Story (V6)
 
 A contemporary, editorial-grade women's fashion e-commerce storefront built with React, TypeScript, Vite, Framer Motion, and Lucide Icons.
 
@@ -50,21 +50,21 @@ npm.cmd run preview
   - Centralized `MOTION_EASE` & `MOTION_DURATION` tokens.
   - Desktop-only `AmbientSilkCanvas` (pauses offscreen via `IntersectionObserver`, disabled on mobile and reduced motion).
   - Desktop hero parallax + sticky editorial Brand Story storytelling.
-  - Desktop Mega Menu with subcategory deep-linking (`?sub=...`), mobile bottom-sheet Quick View modal, scroll-locked accessible drawers with `Escape` focus restoration, crossfade PDP galleries, and lazy-loaded routes with `ProductSkeletonGrid` + `ErrorBoundary`.
+  - Desktop Mega Menu with subcategory deep-linking (`?sub=...`), mobile bottom-sheet Quick View & Filter sheets (`env(safe-area-inset-bottom)` + `viewport-fit=cover`), floating iOS-style mobile bottom tab bar (`MobileTabBar.tsx`), desktop shared-element `layoutId` navigation indicator, scroll-locked accessible modals (`SizeGuideModal.tsx`, `ConfirmDialog.tsx`), animated `ToggleSwitch`, unified 9-variant `Button` system (`src/components/Buttons/Button.tsx`), `Copy GLOW10` feedback pill, crossfade PDP galleries, and lazy-loaded routes with `ProductSkeletonGrid` + `ErrorBoundary`.
 - **SEO & Structured Data (`src/components/Seo/SeoHead.tsx`):** Per-route document titles, meta descriptions, Open Graph metadata, canonical URLs, and JSON-LD (`Organization` and `Product` schema).
 
 ---
 
-## V7 QA Report (Google Chrome & Microsoft Edge)
+## V6 QA Report (Google Chrome & Microsoft Edge)
 
 Tested against the production build (`npm.cmd run build` + `vite preview`):
 
-- **Build Verification:** `tsc -b && vite build` passed (`2151` modules transformed in `8.67s`, code-split route chunks, zero TypeScript errors).
+- **Build Verification:** `tsc -b && vite build` passed (`2160` modules transformed in `9.68s`, code-split route chunks, zero TypeScript errors).
 - **Google Chrome (10 Viewports: `320px`, `375px`, `425px`, `600px`, `768px`, `1024px`, `1280px`, `1440px`, `1920px`, `2560px`):**
   - Passed: `0` horizontal overflow issues, `0` broken images, `0` runtime JS exceptions.
-  - Passed: Intro splash dark-glass & sweep checks + auto-dismissal; Hero `Look 01` Liquid Glass badge; `Trending Now` 8-card horizontal editorial strip; `Dresses` Lavender Mist theme (`50` curated solo-dress pieces); PDP colour-adaptive studio backdrop + `GG-EW-001-SKU` + `"Added to Bag"` feedback; `GLOW10` checkout & `localStorage` persistence; `prefers-reduced-motion` splash & canvas bypass.
+  - Passed: Desktop shared-element active nav bar (`hasActiveBar: true`) + hidden mobile dock (`mobileBarHidden: true`); `375px` mobile floating tab bar (`grid`); `ToggleSwitch` In Stock Only (`48` filtered Western Wear cards); `Denim Size Guide` modal open + scroll lock + `Escape` close; `Copy GLOW10` feedback (`true`); `ConfirmDialog` alertdialog open & Clear Bag execution (`true`).
 - **Microsoft Edge (`320px`, `375px`, `768px`, `1440px`):**
-  - Passed: `0` horizontal overflow issues, Dresses theme (`50` cards), `0` runtime JS exceptions.
+  - Passed: `0` horizontal overflow issues, `0` runtime JS exceptions.
 - **Unverified Browsers:** Firefox and Safari were not installed in this Windows test environment.
 
 ---

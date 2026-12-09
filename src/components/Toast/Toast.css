@@ -25,9 +25,9 @@
   border-left: 3px solid var(--color-blush);
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
   .gg-toast {
-    bottom: 16px;
+    bottom: calc(84px + env(safe-area-inset-bottom, 0px));
     right: 16px;
     left: 16px;
     max-width: none;

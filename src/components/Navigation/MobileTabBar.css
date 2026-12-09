@@ -1,0 +1,64 @@
+.gg-mobile-tabbar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .gg-mobile-tabbar {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+    z-index: 880;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: center;
+    padding: 6px;
+    border-radius: 18px;
+  }
+
+  .gg-mobile-tab {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-height: 48px;
+    font-size: 0.64rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--color-warm-slate);
+    border-radius: 13px;
+    transition: color var(--transition-fast);
+  }
+
+  .gg-mobile-tab--active {
+    color: var(--color-deep-charcoal);
+  }
+
+  .gg-mobile-tab__pill {
+    position: absolute;
+    inset: 2px;
+    border-radius: 12px;
+    background-color: rgba(232, 216, 195, 0.55);
+    z-index: -1;
+  }
+
+  .gg-mobile-tab__badge {
+    position: absolute;
+    top: 4px;
+    right: calc(50% - 17px);
+    min-width: 15px;
+    height: 15px;
+    padding: 0 4px;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-walnut);
+    color: var(--color-porcelain-silk);
+    font-size: 0.58rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+  }
+}

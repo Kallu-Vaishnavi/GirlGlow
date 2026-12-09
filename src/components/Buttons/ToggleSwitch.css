@@ -1,0 +1,38 @@
+.gg-switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  min-height: 36px;
+}
+
+.gg-switch-label {
+  font-size: 0.86rem;
+  color: var(--color-deep-charcoal);
+}
+
+.gg-switch {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-border-strong);
+  border: 1px solid rgba(37, 35, 35, 0.12);
+  padding: 2px;
+  transition: background-color var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.gg-switch--on {
+  background-color: var(--color-walnut);
+}
+
+.gg-switch__thumb {
+  display: block;
+  width: 18px;
+  height: 18px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-white);
+  box-shadow: 0 1px 4px rgba(37, 35, 35, 0.25);
+}

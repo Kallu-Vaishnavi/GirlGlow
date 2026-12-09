@@ -166,9 +166,21 @@
   color: var(--color-walnut);
 }
 
-.gg-nav__link--active::after,
+.gg-nav__link--active::after {
+  transform: scaleX(0);
+}
+
 .gg-nav__link:hover::after {
   transform: scaleX(1);
+}
+
+.gg-nav__active-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 2px;
+  height: 1.5px;
+  background-color: var(--color-walnut);
 }
 
 .gg-header__actions {
