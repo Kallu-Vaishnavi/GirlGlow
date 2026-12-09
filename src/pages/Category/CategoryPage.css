@@ -6,6 +6,36 @@
   background-color: var(--color-charcoal);
   color: var(--color-ivory);
   overflow: hidden;
+  border-bottom: 3px solid var(--page-tint);
+}
+
+.gg-cat-theme-strip {
+  background-color: var(--page-soft-bg);
+  border-bottom: 1px solid var(--color-border);
+  padding-block: 12px;
+}
+
+.gg-cat-theme-strip__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.82rem;
+  color: var(--page-accent);
+}
+
+.gg-cat-theme-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--page-badge-bg);
+  color: var(--page-badge-text);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
 .gg-cat-hero__bg {

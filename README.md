@@ -1,4 +1,4 @@
-# GirlGlow — Wear Your Own Story
+# GirlGlow — Wear Your Own Story (V7)
 
 A contemporary, editorial-grade women's fashion e-commerce storefront built with React, TypeScript, Vite, Framer Motion, and Lucide Icons.
 
@@ -6,15 +6,20 @@ A contemporary, editorial-grade women's fashion e-commerce storefront built with
 
 ---
 
-## Brand & Design Direction
+## Brand & V7 Design Architecture
 
 - **Brand Name:** GIRLGLOW
 - **Tagline:** Wear Your Own Story.
-- **Colour Palette:**
-  - Primary: Pearl Ivory (`#F8F5F0`), Warm Champagne (`#E8DCCB`), Soft Blush (`#E9C8CB`)
-  - Secondary: Muted Lavender (`#C9B9DA`), Sage (`#AAB5A0`), Walnut Brown (`#705747`)
-  - Typography: Deep Charcoal (`#252323`), Warm Grey (`#817B76`)
-- **Typography:** Cormorant Garamond (editorial headings) paired with Plus Jakarta Sans (clean UI & pricing).
+- **V7 Colour Architecture (`src/styles/tokens.css`):**
+  - **Primary Neutrals:** Porcelain Silk (`#FAF8F5`), Champagne Cream (`#E8D8C3`), Warm Pearl (`#F0EBE4`), Soft Ivory (`#FDFBF8`), White (`#FFFFFF`)
+  - **Rose & Blush:** Dusty Rose (`#C58E98`), Rosewood (`#87535D`), Blush Satin (`#E8C4C9`)
+  - **Lavender:** Muted Mauve (`#A987A9`), Lavender Mist (`#DCD2E8`), Deep Plum (`#493449`)
+  - **Natural Tones:** Sage (`#9BA58D`), Olive Grey (`#737A69`), Walnut (`#705747`), Espresso (`#332820`)
+  - **Premium Accents:** Champagne Gold (`#C5A477`), Deep Charcoal (`#252323`), Midnight Burgundy (`#512B3A`), Warm Slate (`#625B57`)
+  - **Page-Specific Colour Identities (`data-page-theme`):** Distinct theme tokens applied per category (`western-wear`, `ethnic-wear`, `dresses`, `tops`, `denim`, `accessories`).
+- **6-Level Liquid Glass Material System (`src/styles/materials.css`):**
+  - `glass-base`, `glass-elevated`, `glass-floating`, `glass-translucent`, `glass-modal`, and `glass-dark-editorial` with subtle refraction highlights and mobile-optimized backdrop blur.
+- **Typography:** Cormorant Garamond (editorial headlines) paired with Plus Jakarta Sans (navigation, pricing, and UI controls), enhanced with masked `KineticText` reveals.
 
 ---
 
@@ -37,51 +42,36 @@ npm.cmd run preview
 
 ---
 
-## Architecture Highlights
+## Key Features & Motion Architecture
 
-- **6 Distinct Categories (300 Total SKUs, 50 per Category):**
-  - Western Wear, Ethnic Wear, Dresses, Tops, Denim, and Accessories.
-  - Every product includes unique `id`, unique `sku`, subcategory, style, colour swatches, INR pricing, automatic discount calculation, stock count, and editorial descriptions.
-- **Centralized Motion Design System (`src/motion/tokens.ts`, `src/motion/variants.ts`):**
-  - Unified Apple-inspired precision easing (`[0.22, 1, 0.36, 1]` and `[0.16, 1, 0.3, 1]`), 4-stage cinematic intro splash, desktop hero parallax, desktop category mega-menu, scroll-locked accessible modals/drawers, crossfade product galleries, route transitions, skeleton loaders, and `prefers-reduced-motion: reduce` support.
-- **Code Splitting & Error Recovery:**
-  - Secondary routes are lazy-loaded via `React.lazy` + `Suspense` (`ProductSkeletonGrid`) and guarded by `ErrorBoundary`.
-- **SEO & Structured Data (`src/components/Seo/SeoHead.tsx`):**
-  - Per-route document titles, meta descriptions, Open Graph tags, canonical links, and JSON-LD (`Organization` and `Product` schema).
+- **8-Stage Cinematic Intro (`src/components/IntroSplash/IntroSplash.tsx`):** Dark backdrop, ambient lavender + champagne reflections, `glass-dark-editorial` surface, masked `GIRLGLOW` wordmark reveal, staggered tagline, diagonal light sweep, skip button / `Escape`, and automatic `prefers-reduced-motion` bypass.
+- **6 Distinct Categories (300 Total SKUs, 50 per Category):** Western Wear, Ethnic Wear, Dresses, Tops, Denim, and Accessories—each with unique `id`, unique `sku`, subcategory filters, sorting, and curated local WebP photography.
+- **Motion Layers (`src/motion/` & `src/components/Motion/`):**
+  - Centralized `MOTION_EASE` & `MOTION_DURATION` tokens.
+  - Desktop-only `AmbientSilkCanvas` (pauses offscreen via `IntersectionObserver`, disabled on mobile and reduced motion).
+  - Desktop hero parallax + sticky editorial Brand Story storytelling.
+  - Desktop Mega Menu with subcategory deep-linking (`?sub=...`), mobile bottom-sheet Quick View modal, scroll-locked accessible drawers with `Escape` focus restoration, crossfade PDP galleries, and lazy-loaded routes with `ProductSkeletonGrid` + `ErrorBoundary`.
+- **SEO & Structured Data (`src/components/Seo/SeoHead.tsx`):** Per-route document titles, meta descriptions, Open Graph metadata, canonical URLs, and JSON-LD (`Organization` and `Product` schema).
 
 ---
 
-## Responsive & Cross-Browser Testing Report
+## V7 QA Report (Google Chrome & Microsoft Edge)
 
-Tested against the production build (`npm.cmd run build` + `vite preview`) in **Google Chrome** and **Microsoft Edge** (headless):
+Tested against the production build (`npm.cmd run build` + `vite preview`):
 
+- **Build Verification:** `tsc -b && vite build` passed (`2154` modules transformed in `9.91s`, code-split route chunks, zero TypeScript errors).
 - **Google Chrome (10 Viewports: `320px`, `375px`, `425px`, `600px`, `768px`, `1024px`, `1280px`, `1440px`, `1920px`, `2560px`):**
-  - Horizontal overflow (`scrollWidth > innerWidth`): `0` issues across all 10 viewports.
-  - Broken images (`naturalWidth === 0`): `0` issues across tested pages.
-  - Runtime JS exceptions: `0`.
+  - Passed: `0` horizontal overflow issues, `0` broken images, `0` runtime JS exceptions.
+  - Passed: Intro splash dark-glass & sweep checks + auto-dismissal; desktop `AmbientSilkCanvas` + sticky story; mobile `375px` canvas disabled; mega-menu deep-link (`?sub=Sarees` -> `14` filtered cards); all 6 category themes (`50` cards each); PDP `GG-EW-001-SKU` & `"Added to Bag"` feedback; `GLOW10` checkout & `localStorage` persistence; `prefers-reduced-motion` splash & canvas bypass.
 - **Microsoft Edge (`320px`, `375px`, `768px`, `1440px`):**
-  - Horizontal overflow: `0` issues.
-  - Western Wear category rendered `50` product cards cleanly; `0` runtime JS exceptions.
-- **Browsers Not Tested Locally:** Firefox and Safari were not installed in this Windows test environment.
-
----
-
-## Functional Testing Report
-
-- **Production Build:** `tsc -b && vite build` completed in `10.16s` (`2151` modules, code-split route chunks, zero TypeScript errors).
-- **Catalogue Integrity:** `300` unique IDs & SKUs (`50` per category), `0` price/discount formula mismatches.
-- **Verified Flows:**
-  - 4-stage Intro Splash renders on first session visit and auto-dismisses cleanly (`true`), and is skipped when `prefers-reduced-motion: reduce` is active (`true`).
-  - Desktop Mega Menu opens on category hover (`true`).
-  - Quick View modal locks body scroll on open (`true`) and restores scroll on `Escape` (`true`).
-  - PDP displays unique SKU (`GG-EW-001-SKU`), sample rating label, enforces size selection before adding, and shows `"Added to Bag"` button confirmation.
-  - Live search (`Anarkali`), category sorting (`Price: Low to High`), coupon `GLOW10` calculation, demo checkout order creation, `localStorage` persistence, and per-route SEO/JSON-LD verified.
+  - Passed: `0` horizontal overflow issues, Dresses theme (`50` cards), `0` runtime JS exceptions.
+- **Unverified Browsers:** Firefox and Safari were not installed in this Windows test environment.
 
 ---
 
 ## Known Limitations (Frontend-Only Demonstration)
 
-- **No Backend / Database:** Catalogue data (`src/data/products.ts`) is static TypeScript data; cart, wishlist, demo profile, saved addresses, and demo orders persist only in browser `localStorage`.
+- **No Backend / Database:** Catalogue data (`src/data/products.ts`) is static TypeScript data; cart, wishlist, demo profile, saved addresses, and demo orders persist strictly in browser `localStorage`.
 - **Simulated Authentication, Checkout & Admin:** Sign-in/logout, checkout payment options, delivery/return placeholders, sample ratings, and the Admin Overview are frontend-only demonstrations—no real payments or authentication occur.
 - **Representative Photography Labeling:** Where multiple SKU editions share a curated studio photograph, cards and product detail pages transparently label the image as `"Representative studio view"`.
 - **Image Credits:** Bespoke hero, editorial banners, and primary studio lookbook photography generated for GirlGlow; additional category-matched fashion photography sourced from Pexels (free Pexels License) and stored locally as optimized WebP files in `src/assets/images/`.

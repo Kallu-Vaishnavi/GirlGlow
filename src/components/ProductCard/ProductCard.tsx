@@ -65,7 +65,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, index = 0 }) 
 
         <button
           type="button"
-          className={`gg-card__wishlist ${wishlisted ? 'gg-card__wishlist--active' : ''}`}
+          className={`gg-card__wishlist glass-floating ${wishlisted ? 'gg-card__wishlist--active' : ''}`}
           onClick={() => toggleWishlist(product.id, product.name)}
           aria-label={
             wishlisted

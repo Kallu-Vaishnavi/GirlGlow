@@ -42,7 +42,7 @@ export const IntroSplash: React.FC = () => {
 
     const timer = window.setTimeout(() => {
       dismiss();
-    }, 1500);
+    }, 1550);
 
     return () => {
       document.body.style.overflow = prevOverflow;
@@ -68,46 +68,66 @@ export const IntroSplash: React.FC = () => {
             transition: { duration: 0.45, ease: MOTION_EASE.editorial },
           }}
         >
-          {/* Stage 1: Controlled ambient lavender & blush illumination */}
+          {/* Stage 1-3: Ambient lavender + champagne reflections */}
           <motion.div
             className="intro-splash__ambient"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 0.75, ease: MOTION_EASE.editorial }}
+            transition={{ duration: 0.7, ease: MOTION_EASE.editorial }}
             aria-hidden="true"
           />
 
+          {/* Stage 4: Dark Editorial Liquid Glass Surface */}
           <motion.div
-            className="intro-splash__card"
+            className="intro-splash__card glass-dark-editorial"
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.55, delay: 0.12, ease: MOTION_EASE.precision }}
+            transition={{ duration: 0.5, delay: 0.1, ease: MOTION_EASE.precision }}
           >
+            {/* Stage 7: Controlled diagonal light sweep */}
+            <motion.div
+              className="intro-splash__sweep"
+              aria-hidden="true"
+              initial={{ x: '-110%' }}
+              animate={{ x: '115%' }}
+              transition={{ duration: 1.15, delay: 0.35, ease: MOTION_EASE.precision }}
+            />
+
             <motion.p
               className="intro-splash__eyebrow"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
-              transition={{ duration: 0.45, delay: 0.2, ease: MOTION_EASE.editorial }}
+              transition={{ duration: 0.42, delay: 0.18, ease: MOTION_EASE.editorial }}
             >
               Contemporary Women&apos;s Fashion
             </motion.p>
 
-            {/* Stage 2: Refined GIRLGLOW reveal with letter-spacing settle */}
-            <motion.h1
-              className="intro-splash__brand"
-              initial={{ opacity: 0, letterSpacing: '0.26em' }}
-              animate={{ opacity: 1, letterSpacing: '0.16em' }}
-              transition={{ duration: 0.7, delay: 0.28, ease: MOTION_EASE.precision }}
-            >
-              GIRLGLOW
-            </motion.h1>
+            {/* Stage 5: Masked typography GIRLGLOW reveal */}
+            <div style={{ overflow: 'hidden' }}>
+              <motion.h1
+                className="intro-splash__brand"
+                initial={{
+                  opacity: 0,
+                  letterSpacing: '0.26em',
+                  clipPath: 'inset(0 0 100% 0)',
+                }}
+                animate={{
+                  opacity: 1,
+                  letterSpacing: '0.16em',
+                  clipPath: 'inset(0 0 0% 0)',
+                }}
+                transition={{ duration: 0.68, delay: 0.24, ease: MOTION_EASE.precision }}
+              >
+                GIRLGLOW
+              </motion.h1>
+            </div>
 
-            {/* Stage 3: Tagline staggered upward fade */}
+            {/* Stage 6: Tagline staggered upward fade */}
             <motion.p
               className="intro-splash__tagline"
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.62, ease: MOTION_EASE.editorial }}
+              transition={{ duration: 0.48, delay: 0.56, ease: MOTION_EASE.editorial }}
             >
               Wear Your Own Story.
             </motion.p>
@@ -116,7 +136,7 @@ export const IntroSplash: React.FC = () => {
               className="intro-splash__line"
               initial={{ scaleX: 0, opacity: 0 }}
               animate={{ scaleX: 1, opacity: 1 }}
-              transition={{ duration: 0.5, delay: 0.78, ease: MOTION_EASE.precision }}
+              transition={{ duration: 0.48, delay: 0.72, ease: MOTION_EASE.precision }}
             />
 
             <motion.button
@@ -125,7 +145,7 @@ export const IntroSplash: React.FC = () => {
               onClick={dismiss}
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
-              transition={{ duration: 0.4, delay: 0.88 }}
+              transition={{ duration: 0.38, delay: 0.82 }}
               aria-label="Enter GirlGlow storefront"
             >
               Enter Storefront

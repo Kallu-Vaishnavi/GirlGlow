@@ -43,7 +43,7 @@ export const CartDrawer: React.FC = () => {
             aria-hidden="true"
           />
           <motion.aside
-            className="gg-drawer"
+            className="gg-drawer glass-modal"
             role="dialog"
             aria-modal="true"
             aria-label="Shopping Bag"
@@ -125,6 +125,11 @@ export const CartDrawer: React.FC = () => {
                           src={item.image}
                           alt={item.name}
                           className="gg-drawer-item__img"
+                          style={
+                            item.category === 'accessories'
+                              ? { objectFit: 'contain', objectPosition: 'center' }
+                              : undefined
+                          }
                         />
                       </Link>
 

@@ -69,7 +69,7 @@ export const Header: React.FC = () => {
   return (
     <>
       <motion.header
-        className={`gg-header ${scrolled ? 'gg-header--scrolled' : ''}`}
+        className={`gg-header ${scrolled ? 'gg-header--scrolled glass-elevated' : ''}`}
         initial={prefersReducedMotion ? undefined : { opacity: 0, y: -4 }}
         animate={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
         transition={{ duration: MOTION_DURATION.card, ease: MOTION_EASE.editorial }}
@@ -211,7 +211,7 @@ export const Header: React.FC = () => {
         <AnimatePresence>
           {activeCategory && (
             <motion.div
-              className="gg-megamenu"
+              className="gg-megamenu glass-translucent"
               variants={dropdownVariants}
               initial="hidden"
               animate="visible"
@@ -256,7 +256,7 @@ export const Header: React.FC = () => {
                         }}
                       >
                         <Link
-                          to={`/category/${activeCategory.slug}`}
+                          to={`/category/${activeCategory.slug}?sub=${encodeURIComponent(sub)}`}
                           className="gg-megamenu__sublink"
                           onClick={() => setActiveMegaSlug(null)}
                         >

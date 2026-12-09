@@ -79,7 +79,12 @@ export const CartPage: React.FC = () => {
                       <img
                         src={item.image}
                         alt={item.name}
-                        style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top center' }}
+                        style={{
+                          width: '100%',
+                          height: '100%',
+                          objectFit: item.category === 'accessories' ? 'contain' : 'cover',
+                          objectPosition: item.category === 'accessories' ? 'center' : 'top center',
+                        }}
                       />
                     </Link>
 

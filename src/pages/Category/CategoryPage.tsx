@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { useParams } from 'react-router-dom';
+import { useParams, useSearchParams } from 'react-router-dom';
 import { SlidersHorizontal, Search, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { CATEGORIES } from '@/data/categories';
@@ -8,6 +8,7 @@ import { FilterState, SortOption } from '@/types';
 import { ProductGrid } from '@/components/ProductGrid/ProductGrid';
 import { FilterPanel } from '@/components/Filters/FilterPanel';
 import { SeoHead } from '@/components/Seo/SeoHead';
+import { KineticText } from '@/components/Motion/KineticText';
 import { MOTION_DURATION, MOTION_EASE } from '@/motion/tokens';
 import { useOverlayBehavior } from '@/hooks/useOverlayBehavior';
 import './CategoryPage.css';
@@ -32,7 +33,12 @@ const INITIAL_FILTERS: FilterState = {
 
 export const CategoryPage: React.FC<CategoryPageProps> = ({ mode = 'category' }) => {
   const { slug } = useParams<{ slug: string }>();
-  const [filters, setFilters] = useState<FilterState>(INITIAL_FILTERS);
+  const [searchParams] = useSearchParams();
+  const initialSub = searchParams.get('sub') || 'All';
+  const [filters, setFilters] = useState<FilterState>(() => ({
+    ...INITIAL_FILTERS,
+    subcategory: initialSub,
+  }));
   const [mobileFilterOpen, setMobileFilterOpen] = useState(false);
 
   const closeMobileFilters = useCallback(() => setMobileFilterOpen(false), []);
@@ -44,8 +50,9 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ mode = 'category' })
   );
 
   useEffect(() => {
-    setFilters(INITIAL_FILTERS);
-  }, [slug, mode]);
+    const subParam = searchParams.get('sub') || 'All';
+    setFilters({ ...INITIAL_FILTERS, subcategory: subParam });
+  }, [slug, mode, searchParams]);
 
   const baseProducts = useMemo(() => {
     if (mode === 'new-arrivals') {
@@ -148,7 +155,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ mode = 'category' })
     categoryInfo?.bannerImage || baseProducts[0]?.image || CATEGORIES[0]?.bannerImage;
 
   return (
-    <div>
+    <div data-page-theme={slug || 'home'}>
       <SeoHead title={`${title} | GirlGlow`} description={description} />
       <section className="gg-cat-hero">
         {bannerImg && (
@@ -159,10 +166,27 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ mode = 'category' })
           <span className="editorial-eyebrow" style={{ color: 'var(--color-champagne)' }}>
             {mode === 'new-arrivals' ? 'Seasonal Drop' : categoryInfo?.tagline || 'GirlGlow Edit'}
           </span>
-          <h1 className="gg-cat-hero__title">{title}</h1>
+          <KineticText
+            text={title}
+            as="h1"
+            mode="words"
+            className="gg-cat-hero__title"
+            inView={false}
+          />
           <p className="gg-cat-hero__desc">{description}</p>
         </div>
       </section>
+
+      <div className="gg-cat-theme-strip">
+        <div className="container gg-cat-theme-strip__inner">
+          <span className="gg-cat-theme-pill">
+            {mode === 'new-arrivals' ? '2026 Drop' : `${title} Edit`}
+          </span>
+          <span>
+            {baseProducts.length} Curated Pieces · {facets.subcategories.length} Silhouettes
+          </span>
+        </div>
+      </div>
 
       <section className="section-pad">
         <div className="container gg-cat-layout">
@@ -259,7 +283,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ mode = 'category' })
               onClick={closeMobileFilters}
             />
             <motion.aside
-              className="gg-filter-drawer"
+              className="gg-filter-drawer glass-translucent"
               role="dialog"
               aria-modal="true"
               aria-label="Filter collection"

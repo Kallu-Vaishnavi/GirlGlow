@@ -8,6 +8,8 @@ import { ProductGrid } from '@/components/ProductGrid/ProductGrid';
 import { ProductCard } from '@/components/ProductCard/ProductCard';
 import { CategoryCard } from '@/components/CategoryCard/CategoryCard';
 import { SeoHead } from '@/components/Seo/SeoHead';
+import { KineticText } from '@/components/Motion/KineticText';
+import { AmbientSilkCanvas } from '@/components/Motion/AmbientSilkCanvas';
 import { readStorage, STORAGE_KEYS, writeStorage } from '@/utils/storage';
 import { MOTION_DURATION, MOTION_EASE } from '@/motion/tokens';
 import { editorialReveal } from '@/motion/variants';
@@ -110,6 +112,7 @@ export const HomePage: React.FC = () => {
           transition={{ duration: MOTION_DURATION.hero, ease: MOTION_EASE.editorial }}
         />
         <div className="gg-hero__scrim" />
+        <AmbientSilkCanvas />
         <div className="container">
           <div className="gg-hero__content">
             <motion.p
@@ -120,22 +123,22 @@ export const HomePage: React.FC = () => {
             >
               2026 Signature Atelier Edit
             </motion.p>
-            <motion.h1
+            <KineticText
+              text="GIRLGLOW"
+              as="h1"
+              mode="chars"
               className="gg-hero__title"
-              initial={prefersReducedMotion ? undefined : { opacity: 0, y: 16 }}
-              animate={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
-              transition={{ duration: 0.65, delay: 0.26, ease: MOTION_EASE.precision }}
-            >
-              GIRLGLOW
-            </motion.h1>
-            <motion.p
+              delay={0.22}
+              inView={false}
+            />
+            <KineticText
+              text="Wear Your Own Story."
+              as="p"
+              mode="words"
               className="gg-hero__tagline"
-              initial={prefersReducedMotion ? undefined : { opacity: 0, y: 12 }}
-              animate={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
-              transition={{ duration: 0.55, delay: 0.38, ease: MOTION_EASE.editorial }}
-            >
-              Wear Your Own Story.
-            </motion.p>
+              delay={0.38}
+              inView={false}
+            />
             <motion.p
               className="gg-hero__copy"
               initial={prefersReducedMotion ? undefined : { opacity: 0, y: 10 }}
@@ -426,14 +429,18 @@ export const HomePage: React.FC = () => {
         </div>
       </motion.section>
 
-      {/* 9. Brand Story */}
+      {/* 9. Brand Story — Sticky Editorial Storytelling */}
       <motion.section className="section-pad gg-brand-story" {...sectionRevealProps}>
         <div className="container gg-brand-story__grid">
-          <div>
+          <div className="gg-brand-story__sticky">
             <span className="editorial-eyebrow">The GirlGlow Philosophy</span>
-            <h2 className="editorial-heading" style={{ fontSize: 'clamp(2rem, 3.8vw, 3rem)', marginTop: '10px' }}>
-              Wear Your Own Story.
-            </h2>
+            <KineticText
+              text="Wear Your Own Story."
+              as="h2"
+              mode="words"
+              className="editorial-heading"
+              style={{ fontSize: 'clamp(2rem, 3.8vw, 3rem)', marginTop: '10px' }}
+            />
             <p style={{ marginTop: '16px', color: 'var(--color-charcoal)', lineHeight: 1.75 }}>
               Founded as a modern women&apos;s wardrobe house, GirlGlow bridges Indian textile
               grace with clean contemporary tailoring. From hand-draped silk sarees to structured

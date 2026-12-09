@@ -5,8 +5,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #121011;
-  color: var(--color-ivory);
+  background-color: #110f10;
+  color: var(--color-porcelain-silk);
   padding: 24px;
   overflow: hidden;
 }
@@ -16,13 +16,18 @@
   inset: -10%;
   background: radial-gradient(
       circle at 26% 30%,
-      rgba(201, 185, 218, 0.2),
+      rgba(220, 210, 232, 0.2),
       transparent 46%
     ),
     radial-gradient(
       circle at 74% 70%,
-      rgba(233, 200, 203, 0.17),
+      rgba(232, 196, 201, 0.16),
       transparent 48%
+    ),
+    radial-gradient(
+      circle at 50% 15%,
+      rgba(197, 164, 119, 0.1),
+      transparent 42%
     );
   pointer-events: none;
 }
@@ -30,23 +35,33 @@
 .intro-splash__card {
   position: relative;
   z-index: 2;
+  overflow: hidden;
   text-align: center;
   padding: clamp(32px, 5vw, 56px) clamp(24px, 6vw, 72px);
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
   border-radius: var(--radius-sm);
-  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
   max-width: 560px;
   width: 100%;
+}
+
+.intro-splash__sweep {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(232, 216, 195, 0.14) 48%,
+    rgba(255, 255, 255, 0.18) 50%,
+    rgba(220, 210, 232, 0.1) 53%,
+    transparent 70%
+  );
+  pointer-events: none;
 }
 
 .intro-splash__eyebrow {
   font-size: 0.68rem;
   letter-spacing: 0.34em;
   text-transform: uppercase;
-  color: var(--color-champagne);
+  color: var(--color-champagne-cream);
   margin-bottom: 14px;
 }
 
@@ -54,7 +69,7 @@
   font-family: var(--font-serif);
   font-size: clamp(2.4rem, 7vw, 4.3rem);
   font-weight: 500;
-  color: var(--color-ivory);
+  color: var(--color-porcelain-silk);
   line-height: 1.05;
 }
 
@@ -63,7 +78,7 @@
   font-family: var(--font-serif);
   font-style: italic;
   font-size: clamp(1.05rem, 2.5vw, 1.35rem);
-  color: var(--color-blush);
+  color: var(--color-blush-satin);
   letter-spacing: 0.06em;
 }
 
@@ -74,27 +89,30 @@
   background: linear-gradient(
     90deg,
     transparent,
-    var(--color-lavender),
-    var(--color-blush),
+    var(--color-lavender-mist),
+    var(--color-champagne-gold),
+    var(--color-blush-satin),
     transparent
   );
   transform-origin: center;
 }
 
 .intro-splash__skip {
+  position: relative;
+  z-index: 2;
   font-size: 0.72rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: rgba(248, 245, 240, 0.76);
+  color: rgba(250, 248, 245, 0.8);
   padding: 9px 18px;
-  border: 1px solid rgba(248, 245, 240, 0.22);
+  border: 1px solid rgba(250, 248, 245, 0.24);
   border-radius: var(--radius-xs);
   transition: color var(--transition-fast), border-color var(--transition-fast),
     background-color var(--transition-fast);
 }
 
 .intro-splash__skip:hover {
-  color: var(--color-ivory);
-  border-color: rgba(248, 245, 240, 0.55);
-  background-color: rgba(255, 255, 255, 0.06);
+  color: var(--color-porcelain-silk);
+  border-color: rgba(250, 248, 245, 0.58);
+  background-color: rgba(255, 255, 255, 0.08);
 }

@@ -46,7 +46,7 @@ export const QuickViewModal: React.FC = () => {
           onClick={closeModal}
         >
           <motion.div
-            className="gg-modal"
+            className="gg-modal glass-modal"
             role="dialog"
             aria-modal="true"
             aria-label={`Quick view: ${quickViewProduct.name}`}

@@ -157,3 +157,17 @@
     max-height: 340px;
   }
 }
+
+@media (max-width: 600px) {
+  .gg-modal-backdrop {
+    align-items: flex-end;
+    padding: 0;
+  }
+
+  .gg-modal {
+    width: 100%;
+    max-height: 88vh;
+    border-radius: 12px 12px 0 0;
+    padding-bottom: env(safe-area-inset-bottom, 12px);
+  }
+}

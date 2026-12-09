@@ -70,7 +70,7 @@ export const SearchOverlay: React.FC = () => {
           onClick={closeSearch}
         >
           <motion.div
-            className="gg-search-panel"
+            className="gg-search-panel glass-modal"
             role="dialog"
             aria-modal="true"
             aria-label="Search GirlGlow catalogue"
