@@ -40,7 +40,7 @@
     position: absolute;
     inset: 2px;
     border-radius: 12px;
-    background-color: rgba(232, 216, 195, 0.55);
+    background-color: rgba(233, 225, 242, 0.72);
     z-index: -1;
   }
 
@@ -52,8 +52,8 @@
     height: 15px;
     padding: 0 4px;
     border-radius: var(--radius-pill);
-    background-color: var(--color-walnut);
-    color: var(--color-porcelain-silk);
+    background-color: var(--color-soft-black);
+    color: var(--color-white);
     font-size: 0.58rem;
     font-weight: 700;
     display: inline-flex;

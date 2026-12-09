@@ -130,10 +130,10 @@ export const HomePage: React.FC = () => {
           animate={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.78, ease: MOTION_EASE.editorial }}
         >
-          <span className="editorial-eyebrow" style={{ color: 'var(--color-champagne-gold)' }}>
+          <span className="editorial-eyebrow" style={{ color: 'var(--color-lavender-mist)' }}>
             Look 01 · Signature
           </span>
-          <p style={{ fontSize: '0.8rem', color: 'rgba(250, 248, 245, 0.88)', marginTop: '4px' }}>
+          <p style={{ fontSize: '0.8rem', color: 'rgba(252, 250, 253, 0.9)', marginTop: '4px' }}>
             Modest blush-pink handloom silk saree with zari border
           </p>
         </motion.div>
@@ -190,7 +190,12 @@ export const HomePage: React.FC = () => {
                 <Link
                   to="/new-arrivals"
                   className="btn-secondary"
-                  style={{ borderColor: 'rgba(248, 245, 240, 0.7)', color: 'var(--color-ivory)' }}
+                  style={{
+                    backgroundColor: 'rgba(216, 201, 232, 0.18)',
+                    borderColor: 'rgba(233, 225, 242, 0.72)',
+                    color: 'var(--color-white)',
+                    backdropFilter: 'blur(10px)',
+                  }}
                 >
                   EXPLORE NEW ARRIVALS
                 </Link>
@@ -297,16 +302,16 @@ export const HomePage: React.FC = () => {
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: MOTION_DURATION.section, delay: 0.12, ease: MOTION_EASE.editorial }}
           >
-            <span className="editorial-eyebrow" style={{ color: 'var(--color-champagne)' }}>
+            <span className="editorial-eyebrow" style={{ color: 'var(--color-blush-pink)' }}>
               Heritage &amp; Grace
             </span>
             <h2
               className="editorial-heading"
-              style={{ fontSize: 'clamp(2rem, 4vw, 3.2rem)', color: 'var(--color-ivory)', marginTop: '10px' }}
+              style={{ fontSize: 'clamp(2rem, 4vw, 3.2rem)', color: 'var(--color-white)', marginTop: '10px' }}
             >
               Ethnic Elegance
             </h2>
-            <p style={{ marginTop: '14px', color: 'rgba(248, 245, 240, 0.88)', lineHeight: 1.7 }}>
+            <p style={{ marginTop: '14px', color: 'rgba(252, 250, 253, 0.9)', lineHeight: 1.7 }}>
               Handloom silk sarees, fluid organza dupattas, and intricately embroidered
               Anarkali silhouettes crafted for weddings, celebrations, and luminous evenings.
             </p>
@@ -342,16 +347,16 @@ export const HomePage: React.FC = () => {
               />
               <div className="gg-western-feature__scrim" />
               <div className="gg-western-feature__text">
-                <span className="editorial-eyebrow" style={{ color: 'var(--color-champagne)' }}>
+                <span className="editorial-eyebrow" style={{ color: 'var(--color-lavender-mist)' }}>
                   Workwear &amp; Separates
                 </span>
                 <h3
                   className="editorial-heading"
-                  style={{ fontSize: '2rem', color: 'var(--color-ivory)', marginTop: '6px' }}
+                  style={{ fontSize: '2rem', color: 'var(--color-white)', marginTop: '6px' }}
                 >
                   Poised Structure
                 </h3>
-                <p style={{ marginTop: '8px', fontSize: '0.9rem', color: 'rgba(248, 245, 240, 0.85)' }}>
+                <p style={{ marginTop: '8px', fontSize: '0.9rem', color: 'rgba(252, 250, 253, 0.88)' }}>
                   Breathable linen blazers, crisp poplin shirts, and fluid wide-leg trousers.
                 </p>
                 <Link
@@ -555,7 +560,7 @@ export const HomePage: React.FC = () => {
                 Editorial Restraint
               </h3>
               <p style={{ fontSize: '0.85rem', color: 'var(--color-grey)', marginTop: '6px' }}>
-                Pearl ivory, warm champagne, muted lavender, sage, soft blush, and deep walnut.
+                Light lavender, pearl white, blush pink, deep black, and restrained sage green.
               </p>
             </div>
             <div className="gg-pillar">

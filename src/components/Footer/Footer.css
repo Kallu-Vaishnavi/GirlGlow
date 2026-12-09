@@ -1,9 +1,9 @@
 .gg-footer {
-  background-color: var(--color-charcoal);
-  color: var(--color-ivory);
+  background-color: var(--color-soft-black);
+  color: var(--color-pearl-white);
   padding-top: clamp(48px, 6vw, 76px);
   padding-bottom: 32px;
-  border-top: 1px solid rgba(232, 220, 203, 0.16);
+  border-top: 1px solid rgba(216, 201, 232, 0.18);
 }
 
 .gg-footer__grid {
@@ -11,7 +11,7 @@
   grid-template-columns: 1.5fr 1fr 1fr 1fr;
   gap: clamp(28px, 4vw, 56px);
   padding-bottom: 48px;
-  border-bottom: 1px solid rgba(232, 220, 203, 0.16);
+  border-bottom: 1px solid rgba(216, 201, 232, 0.16);
 }
 
 .gg-footer__brand {
@@ -19,7 +19,7 @@
   font-size: 2rem;
   letter-spacing: 0.16em;
   font-weight: 500;
-  color: var(--color-ivory);
+  color: var(--color-white);
 }
 
 .gg-footer__tagline {
@@ -27,13 +27,13 @@
   font-family: var(--font-serif);
   font-style: italic;
   font-size: 1.1rem;
-  color: var(--color-champagne);
+  color: var(--color-lavender-mist);
 }
 
 .gg-footer__desc {
   margin-top: 16px;
   font-size: 0.88rem;
-  color: rgba(248, 245, 240, 0.72);
+  color: rgba(245, 241, 247, 0.74);
   max-width: 340px;
   line-height: 1.65;
 }
@@ -43,7 +43,7 @@
   font-weight: 600;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--color-champagne);
+  color: var(--color-soft-lilac);
   margin-bottom: 18px;
 }
 
@@ -55,14 +55,14 @@
 
 .gg-footer__link {
   font-size: 0.88rem;
-  color: rgba(248, 245, 240, 0.78);
+  color: rgba(245, 241, 247, 0.82);
   transition: color var(--transition-fast);
   display: inline-block;
   padding-block: 2px;
 }
 
 .gg-footer__link:hover {
-  color: var(--color-blush);
+  color: var(--color-blush-pink);
 }
 
 .gg-footer__bottom {
@@ -73,7 +73,7 @@
   justify-content: space-between;
   gap: 14px;
   font-size: 0.8rem;
-  color: rgba(248, 245, 240, 0.65);
+  color: rgba(245, 241, 247, 0.68);
 }
 
 .gg-footer__meta {

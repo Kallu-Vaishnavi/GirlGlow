@@ -18,7 +18,7 @@
   height: 24px;
   border-radius: var(--radius-pill);
   background-color: var(--color-border-strong);
-  border: 1px solid rgba(37, 35, 35, 0.12);
+  border: 1px solid rgba(36, 33, 38, 0.14);
   padding: 2px;
   transition: background-color var(--transition-fast);
   flex-shrink: 0;
@@ -34,5 +34,5 @@
   height: 18px;
   border-radius: var(--radius-pill);
   background-color: var(--color-white);
-  box-shadow: 0 1px 4px rgba(37, 35, 35, 0.25);
+  box-shadow: 0 1px 4px rgba(36, 33, 38, 0.25);
 }

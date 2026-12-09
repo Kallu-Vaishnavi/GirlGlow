@@ -18,12 +18,12 @@ interface CategoryPageProps {
 }
 
 const CATEGORY_EDITORIAL_NOTES: Record<string, string> = {
-  'western-wear': 'Contemporary tailoring in ivory, sage, walnut, and structured neutrals.',
-  'ethnic-wear': 'Heritage Indian weaves in warm champagne, rosewood, and midnight burgundy.',
-  dresses: 'Fluid full-length silhouettes in lavender mist, blush satin, and porcelain silk.',
-  tops: 'Refined shirts, blouses, and soft knitwear in pearl and dusty rose.',
-  denim: 'Structured everyday denim in indigo washes, slate, and crisp ivory.',
-  accessories: 'Boutique leather goods and brushed metallic accents in walnut and champagne.',
+  'western-wear': 'Contemporary tailoring in porcelain, sage, soft black, and muted lavender.',
+  'ethnic-wear': 'Heritage Indian weaves in pearl, blush, rosewood, and deep forest green.',
+  dresses: 'Fluid full-length silhouettes in lavender mist, baby pink, porcelain, and dusty rose.',
+  tops: 'Refined shirts, blouses, and knitwear in pure white, light lavender, blush, and charcoal.',
+  denim: 'Structured everyday denim in cool whites, muted lavender, graphite, and sage accents.',
+  accessories: 'Boutique handbags, silk scarves, and jewelry in porcelain, neutral leather, soft black, and sage.',
 };
 
 const MAX_PRICE = 15000;

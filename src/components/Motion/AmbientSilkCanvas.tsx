@@ -50,18 +50,18 @@ export const AmbientSilkCanvas: React.FC = () => {
         const x1 = w * (0.28 + Math.sin(t) * 0.06);
         const y1 = h * (0.34 + Math.cos(t * 0.8) * 0.05);
         const g1 = ctx.createRadialGradient(x1, y1, 0, x1, y1, w * 0.42);
-        g1.addColorStop(0, 'rgba(220, 210, 232, 0.14)');
-        g1.addColorStop(1, 'rgba(220, 210, 232, 0)');
+        g1.addColorStop(0, 'rgba(216, 201, 232, 0.16)');
+        g1.addColorStop(1, 'rgba(216, 201, 232, 0)');
         ctx.fillStyle = g1;
         ctx.fillRect(0, 0, w, h);
 
-        // Warm champagne & blush satin reflection
+        // Blush pink & pale sage satin reflection
         const x2 = w * (0.72 + Math.cos(t * 0.7) * 0.05);
         const y2 = h * (0.64 + Math.sin(t * 0.9) * 0.05);
         const g2 = ctx.createRadialGradient(x2, y2, 0, x2, y2, w * 0.45);
-        g2.addColorStop(0, 'rgba(232, 216, 195, 0.15)');
-        g2.addColorStop(0.55, 'rgba(232, 196, 201, 0.06)');
-        g2.addColorStop(1, 'rgba(232, 196, 201, 0)');
+        g2.addColorStop(0, 'rgba(235, 194, 208, 0.14)');
+        g2.addColorStop(0.55, 'rgba(184, 200, 177, 0.08)');
+        g2.addColorStop(1, 'rgba(184, 200, 177, 0)');
         ctx.fillStyle = g2;
         ctx.fillRect(0, 0, w, h);
       }

@@ -234,7 +234,7 @@ export const Header: React.FC = () => {
               bottom: 0,
               height: '2px',
               background:
-                'linear-gradient(90deg, var(--color-champagne-gold), var(--color-dusty-rose), var(--color-muted-mauve))',
+                'linear-gradient(90deg, var(--color-deep-lavender), var(--color-dusty-rose), var(--color-eucalyptus))',
               transformOrigin: '0% 50%',
               scaleX: scrollYProgress,
               opacity: scrolled ? 0.85 : 0,

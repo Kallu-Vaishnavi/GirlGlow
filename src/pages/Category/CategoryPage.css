@@ -53,9 +53,22 @@
   inset: 0;
   background: linear-gradient(
     to top,
-    rgba(24, 22, 23, 0.86) 0%,
-    rgba(24, 22, 23, 0.42) 55%,
-    rgba(24, 22, 23, 0.2) 100%
+    rgba(36, 33, 38, 0.88) 0%,
+    rgba(36, 33, 38, 0.44) 55%,
+    rgba(36, 33, 38, 0.2) 100%
+  );
+}
+
+[data-page-theme='ethnic-wear'] .gg-cat-hero {
+  background-color: var(--color-deep-forest);
+}
+
+[data-page-theme='ethnic-wear'] .gg-cat-hero__scrim {
+  background: linear-gradient(
+    to top,
+    rgba(28, 43, 33, 0.9) 0%,
+    rgba(52, 76, 60, 0.48) 58%,
+    rgba(36, 33, 38, 0.2) 100%
   );
 }
 
@@ -76,7 +89,7 @@
 .gg-cat-hero__desc {
   margin-top: 10px;
   max-width: 620px;
-  color: rgba(248, 245, 240, 0.86);
+  color: rgba(252, 250, 253, 0.88);
   font-size: 0.96rem;
 }
 

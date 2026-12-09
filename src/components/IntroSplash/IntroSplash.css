@@ -5,8 +5,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #110f10;
-  color: var(--color-porcelain-silk);
+  background-color: var(--color-pure-black);
+  color: var(--color-porcelain);
   padding: 24px;
   overflow: hidden;
 }
@@ -16,17 +16,17 @@
   inset: -10%;
   background: radial-gradient(
       circle at 26% 30%,
-      rgba(220, 210, 232, 0.2),
+      rgba(216, 201, 232, 0.22),
       transparent 46%
     ),
     radial-gradient(
       circle at 74% 70%,
-      rgba(232, 196, 201, 0.16),
+      rgba(235, 194, 208, 0.18),
       transparent 48%
     ),
     radial-gradient(
       circle at 50% 15%,
-      rgba(197, 164, 119, 0.1),
+      rgba(184, 200, 177, 0.11),
       transparent 42%
     );
   pointer-events: none;
@@ -49,9 +49,9 @@
   background: linear-gradient(
     115deg,
     transparent 30%,
-    rgba(232, 216, 195, 0.14) 48%,
-    rgba(255, 255, 255, 0.18) 50%,
-    rgba(220, 210, 232, 0.1) 53%,
+    rgba(216, 201, 232, 0.14) 48%,
+    rgba(255, 255, 255, 0.2) 50%,
+    rgba(235, 194, 208, 0.12) 53%,
     transparent 70%
   );
   pointer-events: none;
@@ -61,7 +61,7 @@
   font-size: 0.68rem;
   letter-spacing: 0.34em;
   text-transform: uppercase;
-  color: var(--color-champagne-cream);
+  color: var(--color-lavender-mist);
   margin-bottom: 14px;
 }
 
@@ -69,7 +69,7 @@
   font-family: var(--font-serif);
   font-size: clamp(2.4rem, 7vw, 4.3rem);
   font-weight: 500;
-  color: var(--color-porcelain-silk);
+  color: var(--color-white);
   line-height: 1.05;
 }
 
@@ -78,7 +78,7 @@
   font-family: var(--font-serif);
   font-style: italic;
   font-size: clamp(1.05rem, 2.5vw, 1.35rem);
-  color: var(--color-blush-satin);
+  color: var(--color-blush-pink);
   letter-spacing: 0.06em;
 }
 
@@ -90,8 +90,8 @@
     90deg,
     transparent,
     var(--color-lavender-mist),
-    var(--color-champagne-gold),
-    var(--color-blush-satin),
+    var(--color-soft-sage),
+    var(--color-blush-pink),
     transparent
   );
   transform-origin: center;

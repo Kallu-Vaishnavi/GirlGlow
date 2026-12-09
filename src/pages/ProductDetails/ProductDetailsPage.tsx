@@ -84,7 +84,7 @@ export const ProductDetailsPage: React.FC = () => {
   const activeColourHex =
     product.colours.find((c) => c.name === selectedColour)?.hex ||
     product.colours[0]?.hex ||
-    '#E8D8C3';
+    '#E9E1F2';
 
   const handleAdd = (buyNow = false) => {
     if (requiresSize && !selectedSize) {

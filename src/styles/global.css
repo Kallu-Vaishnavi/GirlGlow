@@ -17,7 +17,7 @@ body {
   margin: 0;
   padding: 0;
   background-color: var(--color-ivory);
-  color: var(--color-charcoal);
+  color: var(--color-soft-black);
   font-family: var(--font-sans);
   font-size: 0.9375rem;
   line-height: 1.6;
@@ -138,9 +138,9 @@ p {
   gap: 8px;
   min-height: 44px;
   padding: 12px 26px;
-  background-color: var(--color-charcoal);
-  color: var(--color-ivory);
-  border: 1px solid var(--color-charcoal);
+  background-color: var(--color-soft-black);
+  color: var(--color-white);
+  border: 1px solid var(--color-soft-black);
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -157,7 +157,7 @@ p {
   background: linear-gradient(
     110deg,
     transparent 35%,
-    rgba(255, 255, 255, 0.14) 50%,
+    rgba(255, 255, 255, 0.16) 50%,
     transparent 65%
   );
   transform: translateX(-110%);
@@ -166,8 +166,8 @@ p {
 }
 
 .btn-primary:hover:not(:disabled) {
-  background-color: var(--color-walnut);
-  border-color: var(--color-walnut);
+  background-color: var(--color-charcoal);
+  border-color: var(--color-deep-lavender);
 }
 
 .btn-primary:hover:not(:disabled)::after {
@@ -192,9 +192,9 @@ p {
   gap: 8px;
   min-height: 44px;
   padding: 12px 26px;
-  background-color: transparent;
-  color: var(--color-charcoal);
-  border: 1px solid var(--color-charcoal);
+  background-color: var(--color-lavender-mist);
+  color: var(--color-soft-black);
+  border: 1px solid var(--color-soft-lilac);
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -205,8 +205,9 @@ p {
 }
 
 .btn-secondary:hover:not(:disabled) {
-  background-color: var(--color-charcoal);
-  color: var(--color-ivory);
+  background-color: var(--color-light-lavender);
+  border-color: var(--color-deep-lavender);
+  color: var(--color-pure-black);
 }
 
 .btn-glass {
@@ -216,11 +217,11 @@ p {
   gap: 8px;
   min-height: 44px;
   padding: 11px 22px;
-  background: rgba(248, 245, 240, 0.78);
+  background: rgba(252, 250, 253, 0.84);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.65);
-  color: var(--color-charcoal);
+  border: 1px solid rgba(216, 201, 232, 0.75);
+  color: var(--color-soft-black);
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -231,7 +232,8 @@ p {
 }
 
 .btn-glass:hover:not(:disabled) {
-  background: rgba(248, 245, 240, 0.94);
+  background: rgba(252, 250, 253, 0.96);
+  border-color: var(--color-deep-lavender);
 }
 
 .gg-fade-img {

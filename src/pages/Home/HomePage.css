@@ -3,8 +3,8 @@
   min-height: clamp(500px, 76vh, 780px);
   display: flex;
   align-items: center;
-  background-color: #201c1c;
-  color: var(--color-ivory);
+  background-color: var(--color-soft-black);
+  color: var(--color-white);
   overflow: hidden;
 }
 
@@ -22,9 +22,9 @@
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(24, 21, 21, 0.82) 0%,
-    rgba(24, 21, 21, 0.52) 45%,
-    rgba(24, 21, 21, 0.14) 100%
+    rgba(24, 21, 26, 0.84) 0%,
+    rgba(36, 33, 38, 0.54) 45%,
+    rgba(36, 33, 38, 0.14) 100%
   );
 }
 
@@ -40,7 +40,7 @@
   font-weight: 600;
   letter-spacing: 0.28em;
   text-transform: uppercase;
-  color: var(--color-champagne);
+  color: var(--color-lavender-mist);
 }
 
 .gg-hero__title {
@@ -50,7 +50,7 @@
   font-weight: 500;
   letter-spacing: 0.12em;
   line-height: 1.02;
-  color: var(--color-ivory);
+  color: var(--color-white);
 }
 
 .gg-hero__tagline {
@@ -58,13 +58,13 @@
   font-family: var(--font-serif);
   font-style: italic;
   font-size: clamp(1.35rem, 2.8vw, 2rem);
-  color: var(--color-blush);
+  color: var(--color-blush-pink);
 }
 
 .gg-hero__copy {
   margin-top: 14px;
   font-size: clamp(0.95rem, 1.4vw, 1.08rem);
-  color: rgba(248, 245, 240, 0.88);
+  color: rgba(252, 250, 253, 0.9);
   max-width: 440px;
   line-height: 1.65;
 }
@@ -173,14 +173,14 @@
   gap: clamp(14px, 2.2vw, 26px);
 }
 
-/* Ethnic Editorial Banner */
+/* Ethnic Editorial Banner — Deep Forest Green dark showcase */
 .gg-editorial-banner {
   position: relative;
   min-height: clamp(360px, 46vw, 520px);
   display: flex;
   align-items: center;
-  background-color: #262120;
-  color: var(--color-ivory);
+  background-color: var(--color-deep-forest);
+  color: var(--color-white);
   overflow: hidden;
 }
 
@@ -198,9 +198,9 @@
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(25, 22, 22, 0.84) 0%,
-    rgba(25, 22, 22, 0.45) 55%,
-    rgba(25, 22, 22, 0.18) 100%
+    rgba(28, 43, 33, 0.88) 0%,
+    rgba(52, 76, 60, 0.56) 55%,
+    rgba(36, 33, 38, 0.2) 100%
   );
 }
 
@@ -242,7 +242,7 @@
 .gg-western-feature__scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(24, 21, 21, 0.88) 0%, transparent 65%);
+  background: linear-gradient(to top, rgba(36, 33, 38, 0.88) 0%, transparent 65%);
 }
 
 .gg-western-feature__text {
@@ -317,10 +317,10 @@
   gap: 8px;
 }
 
-/* Brand Story */
+/* Brand Story — Signature Light Lavender surface */
 .gg-brand-story {
-  background-color: var(--color-warm-pearl);
-  border-block: 1px solid var(--color-border);
+  background-color: var(--color-light-lavender);
+  border-block: 1px solid var(--color-border-strong);
 }
 
 .gg-brand-story__grid {
@@ -348,15 +348,15 @@
 }
 
 .gg-pillar {
-  background-color: var(--color-ivory-pure);
+  background-color: var(--color-white);
   border: 1px solid var(--color-border);
   padding: 20px;
 }
 
-/* Newsletter */
+/* Newsletter — Baby Pink highlight band */
 .gg-newsletter {
-  background-color: var(--color-champagne);
-  border-top: 1px solid var(--color-border-strong);
+  background-color: var(--color-baby-pink);
+  border-top: 1px solid var(--color-blush-pink);
 }
 
 .gg-newsletter__inner {
@@ -380,7 +380,7 @@
   min-width: 210px;
   min-height: 46px;
   padding: 10px 14px;
-  background-color: var(--color-ivory-pure);
+  background-color: var(--color-white);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-xs);
 }
@@ -410,9 +410,9 @@
   .gg-hero__scrim {
     background: linear-gradient(
       to top,
-      rgba(24, 21, 21, 0.9) 0%,
-      rgba(24, 21, 21, 0.48) 55%,
-      rgba(24, 21, 21, 0.14) 100%
+      rgba(24, 21, 26, 0.9) 0%,
+      rgba(36, 33, 38, 0.48) 55%,
+      rgba(36, 33, 38, 0.14) 100%
     );
   }
 
