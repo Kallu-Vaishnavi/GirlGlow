@@ -1,0 +1,84 @@
+.gg-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.gg-filter-group {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.gg-filter-group:last-child {
+  border-bottom: none;
+}
+
+.gg-filter-group__title {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-charcoal);
+  margin-bottom: 12px;
+}
+
+.gg-filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gg-filter-check {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.86rem;
+  cursor: pointer;
+  min-height: 30px;
+}
+
+.gg-filter-check input[type='checkbox'] {
+  accent-color: var(--color-walnut);
+  width: 16px;
+  height: 16px;
+}
+
+.gg-filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.gg-filter-pill {
+  min-height: 34px;
+  padding: 5px 11px;
+  font-size: 0.76rem;
+  font-weight: 500;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-xs);
+  transition: all var(--transition-fast);
+}
+
+.gg-filter-pill--active {
+  background-color: var(--color-charcoal);
+  color: var(--color-ivory);
+  border-color: var(--color-charcoal);
+}
+
+.gg-filter-price-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.gg-filter-price-input {
+  width: 100%;
+  min-height: 38px;
+  padding: 6px 10px;
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-xs);
+  font-size: 0.84rem;
+}

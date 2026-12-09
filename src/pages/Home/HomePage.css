@@ -1,0 +1,335 @@
+.gg-hero {
+  position: relative;
+  min-height: clamp(500px, 76vh, 780px);
+  display: flex;
+  align-items: center;
+  background-color: #201c1c;
+  color: var(--color-ivory);
+  overflow: hidden;
+}
+
+.gg-hero__media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 18%;
+}
+
+.gg-hero__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(24, 21, 21, 0.82) 0%,
+    rgba(24, 21, 21, 0.52) 45%,
+    rgba(24, 21, 21, 0.14) 100%
+  );
+}
+
+.gg-hero__content {
+  position: relative;
+  z-index: 2;
+  max-width: 580px;
+  padding-block: clamp(48px, 8vw, 96px);
+}
+
+.gg-hero__eyebrow {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--color-champagne);
+}
+
+.gg-hero__title {
+  margin-top: 12px;
+  font-family: var(--font-serif);
+  font-size: clamp(2.8rem, 7vw, 5.2rem);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  line-height: 1.02;
+  color: var(--color-ivory);
+}
+
+.gg-hero__tagline {
+  margin-top: 10px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.35rem, 2.8vw, 2rem);
+  color: var(--color-blush);
+}
+
+.gg-hero__copy {
+  margin-top: 14px;
+  font-size: clamp(0.95rem, 1.4vw, 1.08rem);
+  color: rgba(248, 245, 240, 0.88);
+  max-width: 440px;
+  line-height: 1.65;
+}
+
+.gg-hero__actions {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.gg-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: clamp(24px, 3.5vw, 38px);
+}
+
+.gg-section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.85rem, 3.5vw, 2.7rem);
+  font-weight: 500;
+  line-height: 1.1;
+  margin-top: 6px;
+}
+
+.gg-section-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-walnut);
+  border-bottom: 1px solid var(--color-walnut);
+  padding-bottom: 3px;
+}
+
+.gg-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2.2vw, 26px);
+}
+
+/* Ethnic Editorial Banner */
+.gg-editorial-banner {
+  position: relative;
+  min-height: clamp(360px, 46vw, 520px);
+  display: flex;
+  align-items: center;
+  background-color: #262120;
+  color: var(--color-ivory);
+  overflow: hidden;
+}
+
+.gg-editorial-banner__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.gg-editorial-banner__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(25, 22, 22, 0.84) 0%,
+    rgba(25, 22, 22, 0.45) 55%,
+    rgba(25, 22, 22, 0.18) 100%
+  );
+}
+
+.gg-editorial-banner__box {
+  position: relative;
+  z-index: 2;
+  max-width: 540px;
+  padding-block: clamp(40px, 6vw, 72px);
+}
+
+/* Western Split Feature */
+.gg-western-split {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: clamp(22px, 3.5vw, 44px);
+  align-items: stretch;
+}
+
+.gg-western-feature {
+  position: relative;
+  min-height: 440px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-charcoal);
+  color: var(--color-ivory);
+}
+
+.gg-western-feature img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+}
+
+.gg-western-feature__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(24, 21, 21, 0.88) 0%, transparent 65%);
+}
+
+.gg-western-feature__text {
+  position: relative;
+  z-index: 2;
+  padding: clamp(22px, 3vw, 34px);
+}
+
+.gg-western-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 22px);
+}
+
+/* Style Inspiration */
+.gg-inspiration-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.2vw, 28px);
+}
+
+.gg-lookbook-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.gg-lookbook-card__img {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.gg-lookbook-card__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.6s var(--ease-editorial);
+}
+
+.gg-lookbook-card:hover .gg-lookbook-card__img img {
+  transform: scale(1.03);
+}
+
+.gg-lookbook-card__body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Brand Story */
+.gg-brand-story {
+  background-color: var(--color-surface-muted);
+  border-block: 1px solid var(--color-border);
+}
+
+.gg-brand-story__grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: clamp(24px, 5vw, 64px);
+  align-items: center;
+}
+
+.gg-brand-pillars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.gg-pillar {
+  background-color: var(--color-ivory-pure);
+  border: 1px solid var(--color-border);
+  padding: 20px;
+}
+
+/* Newsletter */
+.gg-newsletter {
+  background-color: var(--color-champagne);
+  border-top: 1px solid var(--color-border-strong);
+}
+
+.gg-newsletter__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.gg-newsletter__form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex: 1;
+  max-width: 500px;
+}
+
+.gg-newsletter__form input {
+  flex: 1;
+  min-width: 210px;
+  min-height: 46px;
+  padding: 10px 14px;
+  background-color: var(--color-ivory-pure);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-xs);
+}
+
+@media (max-width: 980px) {
+  .gg-cat-grid,
+  .gg-inspiration-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gg-western-split,
+  .gg-brand-story__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .gg-hero {
+    align-items: flex-end;
+    min-height: 540px;
+  }
+
+  .gg-hero__media {
+    object-position: center 15%;
+  }
+
+  .gg-hero__scrim {
+    background: linear-gradient(
+      to top,
+      rgba(24, 21, 21, 0.9) 0%,
+      rgba(24, 21, 21, 0.48) 55%,
+      rgba(24, 21, 21, 0.14) 100%
+    );
+  }
+
+  .gg-cat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .gg-inspiration-grid,
+  .gg-brand-pillars {
+    grid-template-columns: 1fr;
+  }
+}

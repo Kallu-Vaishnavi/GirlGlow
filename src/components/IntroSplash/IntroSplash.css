@@ -1,0 +1,100 @@
+.intro-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #121011;
+  color: var(--color-ivory);
+  padding: 24px;
+  overflow: hidden;
+}
+
+.intro-splash__ambient {
+  position: absolute;
+  inset: -10%;
+  background: radial-gradient(
+      circle at 26% 30%,
+      rgba(201, 185, 218, 0.2),
+      transparent 46%
+    ),
+    radial-gradient(
+      circle at 74% 70%,
+      rgba(233, 200, 203, 0.17),
+      transparent 48%
+    );
+  pointer-events: none;
+}
+
+.intro-splash__card {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: clamp(32px, 5vw, 56px) clamp(24px, 6vw, 72px);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: var(--radius-sm);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+  max-width: 560px;
+  width: 100%;
+}
+
+.intro-splash__eyebrow {
+  font-size: 0.68rem;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--color-champagne);
+  margin-bottom: 14px;
+}
+
+.intro-splash__brand {
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 7vw, 4.3rem);
+  font-weight: 500;
+  color: var(--color-ivory);
+  line-height: 1.05;
+}
+
+.intro-splash__tagline {
+  margin-top: 12px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.05rem, 2.5vw, 1.35rem);
+  color: var(--color-blush);
+  letter-spacing: 0.06em;
+}
+
+.intro-splash__line {
+  width: 64px;
+  height: 1px;
+  margin: 22px auto 20px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-lavender),
+    var(--color-blush),
+    transparent
+  );
+  transform-origin: center;
+}
+
+.intro-splash__skip {
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(248, 245, 240, 0.76);
+  padding: 9px 18px;
+  border: 1px solid rgba(248, 245, 240, 0.22);
+  border-radius: var(--radius-xs);
+  transition: color var(--transition-fast), border-color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.intro-splash__skip:hover {
+  color: var(--color-ivory);
+  border-color: rgba(248, 245, 240, 0.55);
+  background-color: rgba(255, 255, 255, 0.06);
+}

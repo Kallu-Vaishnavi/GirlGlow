@@ -1,0 +1,108 @@
+.gg-search-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1350;
+  background-color: rgba(37, 35, 35, 0.5);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(16px, 4vw, 48px) 16px;
+}
+
+.gg-search-panel {
+  width: min(820px, 100%);
+  max-height: 84vh;
+  overflow-y: auto;
+  background-color: var(--color-ivory);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  box-shadow: var(--shadow-modal);
+  padding: clamp(18px, 3vw, 28px);
+}
+
+.gg-search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-xs);
+}
+
+.gg-search-bar input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.96rem;
+}
+
+.gg-search-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.gg-chip {
+  padding: 6px 13px;
+  font-size: 0.78rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-pill);
+  transition: all var(--transition-fast);
+}
+
+.gg-chip:hover {
+  background-color: var(--color-champagne);
+  border-color: var(--color-walnut);
+}
+
+.gg-search-results {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 14px;
+}
+
+.gg-search-item {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+  transition: border-color var(--transition-fast);
+}
+
+.gg-search-item:hover {
+  border-color: var(--color-walnut);
+}
+
+.gg-search-item img {
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.gg-search-item__info {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.gg-search-item__name {
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  line-height: 1.25;
+}
+
+.gg-search-item__price {
+  font-size: 0.84rem;
+  font-weight: 600;
+}
