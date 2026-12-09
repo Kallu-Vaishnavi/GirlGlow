@@ -166,7 +166,7 @@ export const CartPage: React.FC = () => {
                 ))}
               </div>
 
-              <aside className="gg-panel" style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
+              <aside className="gg-panel glass-floating" style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
                 <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.5rem', fontWeight: 500 }}>
                   Bag Summary
                 </h2>

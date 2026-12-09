@@ -17,8 +17,14 @@ A contemporary, editorial-grade women's fashion e-commerce storefront built with
   - **Black (Luxury Contrast):** Pure Black (`#111111`), Soft Black (`#242126`), Charcoal (`#353139`), Graphite (`#514B54`)
   - **Green (Sophisticated Natural Accent):** Pale Sage (`#DCE5D8`), Soft Sage (`#B8C8B1`), Eucalyptus (`#8FA58C`), Deep Forest Green (`#344C3C`)
   - **Page-Specific Colour Identities (`data-page-theme`):** Distinct theme tokens applied per category (`western-wear`, `ethnic-wear`, `dresses`, `tops`, `denim`, `accessories`).
-- **6-Level Liquid Glass Material System (`src/styles/materials.css`):**
-  - `glass-base`, `glass-elevated`, `glass-floating`, `glass-translucent`, `glass-modal`, and `glass-dark-editorial` with subtle lavender-tinted translucency, pearl-white surfaces, soft blush reflections, and mobile-optimized backdrop blur.
+- **7-Level iOS Liquid Glass Material System (`src/styles/materials.css`):**
+  - **1. Ultra Clear Glass (`.glass-ultra-clear`):** High-transparency surface (`blur(10px) saturate(120%)`) for header resting state, chips, and light overlays.
+  - **2. Pearl Glass (`.glass-pearl` / `.glass-base`):** Pearl-white translucent surface with soft lavender undertones for filter rails, PDP info panels, checkout/account/admin cards.
+  - **3. Lavender Glass (`.glass-lavender`):** Signature lavender translucency for promo notices, checkout progress pills, selected colour pills, and order status tags.
+  - **4. Blush Glass (`.glass-blush`):** Soft pink glass for active wishlist controls, discount pills, and selected KPI cards.
+  - **5. Dark Glass (`.glass-dark` / `.glass-dark-editorial`):** Deep charcoal glass for the cinematic intro, announcement bar, dark editorial badges, and toast alerts.
+  - **6. Sage Glass (`.glass-sage`):** Muted sage glass for unlocked complimentary shipping bars and natural highlights.
+  - **7. Floating Glass (`.glass-floating` + `.glass-elevated`, `.glass-translucent`, `.glass-modal`):** Layered specular-edge surfaces for scrolled sticky navigation, sticky PDP purchase dock, quick-view actions, drawers, and floating bag/order summaries, with `@supports not (backdrop-filter)` and `prefers-reduced-transparency` fallbacks.
 - **Typography:** Cormorant Garamond (editorial headlines) paired with Plus Jakarta Sans (navigation, pricing, and UI controls), enhanced with masked `KineticText` reveals.
 
 ---
@@ -59,10 +65,9 @@ npm.cmd run preview
 
 Tested against the production build (`npm.cmd run build` + `vite preview`):
 
-- **Build Verification:** `tsc -b && vite build` passed (`2160` modules transformed in `9.63s`, zero TypeScript errors).
-- **Palette & Theme Computed Checks (Google Chrome):**
-  - Homepage: `body` (`rgb(252, 250, 253)` / `rgb(36, 33, 38)`), Brand Story (`rgb(233, 225, 242)`), Newsletter (`rgb(246, 221, 229)`), Primary CTA (`rgb(36, 33, 38)` / `rgb(255, 255, 255)`), Footer (`rgb(36, 33, 38)` / `rgb(245, 241, 247)`).
-  - All 6 Category Themes (`50` curated SKUs each): verified computed strip/pill/hero tokens (`#DCE5D8` + `#E9E1F2` on Western Wear, `#F5F1F7` + `#EBC2D0` + `#344C3C` on Ethnic Wear, `#E9E1F2` + `#F6DDE5` on Dresses/Tops, `#F5F1F7` + `#DCE5D8` on Denim, `#F8F5F0` + `#DCE5D8` on Accessories) and `GLOW10` 10% coupon message on Checkout.
+- **Build Verification:** `tsc -b && vite build` passed (`2160` modules transformed in `9.64s`, zero TypeScript errors).
+- **Liquid Glass & Theme Verification (Google Chrome):**
+  - Confirmed live computed `backdrop-filter` across Header (`blur(14px) saturate(1.22)`), ambient tonal `body` gradients (`radial-gradient`), Category sidebar (`blur(16px) saturate(1.24)`), PDP sticky action dock (`blur(18px) saturate(1.28)`), PDP meta box (`blur(14px) saturate(1.22)`), CartDrawer (`glass-modal` + `gg-qty` `blur(8px)`), Checkout (`3` glass progress steps + `glass-floating` summary), and Admin 4-material KPI cards (`glass-pearl`, `glass-lavender`, `glass-blush`, `glass-sage`).
 - **Google Chrome (10 Viewports: `320px`, `375px`, `425px`, `600px`, `768px`, `1024px`, `1280px`, `1440px`, `1920px`, `2560px`):**
   - Passed: `0` horizontal overflow issues, `0` broken images, `0` runtime JS exceptions.
 - **Microsoft Edge (`320px`, `375px`, `768px`, `1440px`):**

@@ -38,6 +38,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(245, 241, 247, 0.78));
+  border-top: 1px solid rgba(216, 201, 232, 0.45);
 }
 
 .gg-cat-card__name {

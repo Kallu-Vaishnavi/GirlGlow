@@ -180,6 +180,11 @@ export const ProductDetailsPage: React.FC = () => {
                     transition={{ duration: MOTION_DURATION.hover, ease: MOTION_EASE.editorial }}
                   />
                 </AnimatePresence>
+                {product.imageIsRepresentative && (
+                  <span className="gg-pdp__gallery-badge glass-floating">
+                    Representative Studio View
+                  </span>
+                )}
               </div>
 
               {gallery.length > 1 && (
@@ -378,12 +383,17 @@ export const ProductDetailsPage: React.FC = () => {
 
                 <button
                   type="button"
-                  className="btn-secondary"
+                  className={`btn-secondary ${wishlisted ? 'glass-blush' : ''}`}
                   style={{ paddingInline: '16px' }}
                   onClick={() => toggleWishlist(product.id, product.name)}
                   aria-label={wishlisted ? 'Remove from wishlist' : 'Add to wishlist'}
                 >
-                  <Heart size={18} fill={wishlisted ? 'currentColor' : 'none'} aria-hidden="true" />
+                  <Heart
+                    size={18}
+                    fill={wishlisted ? 'currentColor' : 'none'}
+                    color={wishlisted ? 'var(--color-rosewood)' : 'currentColor'}
+                    aria-hidden="true"
+                  />
                 </button>
               </div>
 

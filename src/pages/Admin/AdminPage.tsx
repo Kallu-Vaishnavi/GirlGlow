@@ -74,7 +74,7 @@ export const AdminPage: React.FC = () => {
         title="Admin Overview (Demo Sample Data) | GirlGlow"
         description="Frontend-only sample merchandising overview for GirlGlow's 300-SKU catalogue and local demo orders."
       />
-      <section className="gg-page-header">
+      <section className="gg-page-header gg-surface-lavender-blush">
         <div className="container">
           <span className="editorial-eyebrow">Frontend-Only Merchandising Demonstration</span>
           <h1 className="gg-page-header__title">Admin Overview (Sample Data)</h1>
@@ -100,7 +100,7 @@ export const AdminPage: React.FC = () => {
               gap: '16px',
             }}
           >
-            <div className="gg-panel">
+            <div className="gg-panel glass-pearl">
               <span className="editorial-eyebrow">Total Sample Products</span>
               <p style={{ fontFamily: 'var(--font-serif)', fontSize: '2.2rem', marginTop: '8px' }}>
                 {stats.totalProducts}
@@ -109,7 +109,7 @@ export const AdminPage: React.FC = () => {
                 {stats.inStockCount} currently in stock
               </p>
             </div>
-            <div className="gg-panel">
+            <div className="gg-panel glass-lavender">
               <span className="editorial-eyebrow">Active Categories</span>
               <p style={{ fontFamily: 'var(--font-serif)', fontSize: '2.2rem', marginTop: '8px' }}>
                 {CATEGORIES.length}
@@ -118,7 +118,7 @@ export const AdminPage: React.FC = () => {
                 50+ SKUs per category
               </p>
             </div>
-            <div className="gg-panel">
+            <div className="gg-panel glass-blush">
               <span className="editorial-eyebrow">Sample Order Count</span>
               <p style={{ fontFamily: 'var(--font-serif)', fontSize: '2.2rem', marginTop: '8px' }}>
                 {stats.totalSampleOrders}
@@ -127,7 +127,7 @@ export const AdminPage: React.FC = () => {
                 {orders.length} placed in this session
               </p>
             </div>
-            <div className="gg-panel">
+            <div className="gg-panel glass-sage">
               <span className="editorial-eyebrow">Sample Revenue (Demo)</span>
               <p style={{ fontFamily: 'var(--font-serif)', fontSize: '2.2rem', marginTop: '8px' }}>
                 {formatINR(stats.sampleOrderRevenue)}

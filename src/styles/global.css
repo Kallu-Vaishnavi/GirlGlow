@@ -16,7 +16,12 @@ html {
 body {
   margin: 0;
   padding: 0;
-  background-color: var(--color-ivory);
+  background-color: var(--color-porcelain);
+  background-image:
+    radial-gradient(ellipse 68% 42% at 10% 14%, rgba(233, 225, 242, 0.32), transparent 68%),
+    radial-gradient(ellipse 56% 40% at 90% 38%, rgba(246, 221, 229, 0.24), transparent 70%),
+    radial-gradient(ellipse 58% 44% at 18% 78%, rgba(220, 229, 216, 0.2), transparent 70%);
+  background-attachment: scroll;
   color: var(--color-soft-black);
   font-family: var(--font-sans);
   font-size: 0.9375rem;

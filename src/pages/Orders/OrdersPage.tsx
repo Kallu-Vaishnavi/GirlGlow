@@ -14,7 +14,7 @@ export const OrdersPage: React.FC = () => {
         title="Order History (Demo) | GirlGlow"
         description="View locally stored GirlGlow demonstration orders placed in your browser."
       />
-      <section className="gg-page-header">
+      <section className="gg-page-header gg-surface-champagne-fade">
         <div className="container">
           <span className="editorial-eyebrow">Local Demonstration History</span>
           <h1 className="gg-page-header__title">Order History</h1>
@@ -59,10 +59,9 @@ export const OrdersPage: React.FC = () => {
                     </div>
                     <div style={{ textAlign: 'right' }}>
                       <span
-                        className="gg-badge"
+                        className="gg-badge glass-lavender"
                         style={{
-                          backgroundColor: 'var(--color-champagne)',
-                          color: 'var(--color-charcoal)',
+                          color: 'var(--color-soft-black)',
                         }}
                       >
                         {order.status}

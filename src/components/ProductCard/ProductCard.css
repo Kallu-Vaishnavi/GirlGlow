@@ -51,28 +51,34 @@
 .gg-badge {
   display: inline-flex;
   align-items: center;
-  padding: 4px 9px;
+  padding: 5px 10px;
   font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   border-radius: var(--radius-xs);
   line-height: 1;
+  backdrop-filter: blur(10px) saturate(125%);
+  -webkit-backdrop-filter: blur(10px) saturate(125%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 4px 12px rgba(36, 33, 38, 0.08);
 }
 
 .gg-badge--new {
-  background-color: var(--color-charcoal);
-  color: var(--color-ivory);
+  background: linear-gradient(145deg, rgba(36, 33, 38, 0.88), rgba(17, 17, 17, 0.92));
+  color: var(--color-white);
+  border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 .gg-badge--bestseller {
-  background-color: var(--color-champagne);
-  color: var(--color-charcoal);
+  background: linear-gradient(145deg, rgba(233, 225, 242, 0.88), rgba(216, 201, 232, 0.76));
+  color: var(--color-soft-black);
+  border: 1px solid rgba(255, 255, 255, 0.75);
 }
 
 .gg-badge--discount {
-  background-color: var(--color-blush);
-  color: var(--color-charcoal);
+  background: linear-gradient(145deg, rgba(246, 221, 229, 0.9), rgba(235, 194, 208, 0.78));
+  color: var(--color-soft-black);
+  border: 1px solid rgba(255, 255, 255, 0.72);
 }
 
 .gg-card__wishlist {
@@ -101,8 +107,9 @@
 }
 
 .gg-card__wishlist--active {
-  color: var(--color-error);
-  background-color: var(--color-ivory-pure);
+  color: var(--color-rosewood);
+  background: linear-gradient(135deg, rgba(246, 221, 229, 0.92), rgba(255, 255, 255, 0.88));
+  border-color: rgba(204, 152, 170, 0.72);
 }
 
 .gg-card__quick-bar {
@@ -136,18 +143,26 @@
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  background: rgba(252, 250, 253, 0.92);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.85);
-  color: var(--color-charcoal);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.88) 0%,
+    rgba(245, 241, 247, 0.78) 65%,
+    rgba(233, 225, 242, 0.65) 100%
+  );
+  backdrop-filter: blur(14px) saturate(128%);
+  -webkit-backdrop-filter: blur(14px) saturate(128%);
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.94), 0 6px 18px rgba(36, 33, 38, 0.1);
+  color: var(--color-soft-black);
   border-radius: var(--radius-xs);
-  transition: background-color var(--transition-fast), color var(--transition-fast);
+  transition: background var(--transition-fast), color var(--transition-fast),
+    border-color var(--transition-fast), transform var(--transition-micro);
 }
 
 .gg-card__quick-btn:hover {
-  background-color: var(--color-charcoal);
-  color: var(--color-ivory);
+  background: var(--color-soft-black);
+  border-color: var(--color-soft-black);
+  color: var(--color-white);
 }
 
 .gg-card__body {

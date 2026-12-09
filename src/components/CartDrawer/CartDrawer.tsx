@@ -65,7 +65,7 @@ export const CartDrawer: React.FC = () => {
             </div>
 
             {cart.length > 0 && (
-              <div className="gg-drawer__shipping">
+              <div className={`gg-drawer__shipping ${remaining === 0 ? 'gg-drawer__shipping--unlocked' : ''}`}>
                 {remaining === 0 ? (
                   <span>You have unlocked complimentary standard shipping.</span>
                 ) : (

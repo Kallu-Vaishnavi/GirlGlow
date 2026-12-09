@@ -163,13 +163,32 @@ export const CheckoutPage: React.FC = () => {
         title="Checkout (Demo) | GirlGlow"
         description="Frontend checkout demonstration for GirlGlow with GLOW10 coupon validation and local order confirmation."
       />
-      <section className="gg-page-header">
+      <section className="gg-page-header gg-surface-champagne-fade">
         <div className="container">
           <span className="editorial-eyebrow">Frontend Checkout Demonstration</span>
           <h1 className="gg-page-header__title">Checkout</h1>
           <p className="gg-page-header__sub">
             This is a local frontend checkout simulation. No real payment gateway is connected and no real payments are processed.
           </p>
+          <div
+            style={{
+              display: 'flex',
+              flexWrap: 'wrap',
+              gap: '10px',
+              marginTop: '18px',
+            }}
+            aria-label="Checkout progress"
+          >
+            <span className="gg-badge glass-lavender" style={{ padding: '7px 14px', fontSize: '0.7rem' }}>
+              1 · Delivery Details
+            </span>
+            <span className="gg-badge glass-lavender" style={{ padding: '7px 14px', fontSize: '0.7rem' }}>
+              2 · Promo &amp; Payment (Demo)
+            </span>
+            <span className="gg-badge glass-pearl" style={{ padding: '7px 14px', fontSize: '0.7rem', color: 'var(--color-grey)' }}>
+              3 · Confirmation
+            </span>
+          </div>
         </div>
       </section>
 
@@ -294,14 +313,13 @@ export const CheckoutPage: React.FC = () => {
                     ].map((opt) => (
                       <label
                         key={opt}
+                        className={paymentMethod === opt ? 'glass-lavender' : 'glass-ultra-clear'}
                         style={{
                           display: 'flex',
                           alignItems: 'center',
                           gap: '10px',
                           padding: '12px',
-                          border: '1px solid var(--color-border-strong)',
-                          backgroundColor:
-                            paymentMethod === opt ? 'var(--color-surface-muted)' : 'var(--color-ivory-pure)',
+                          borderRadius: 'var(--radius-xs)',
                           cursor: 'pointer',
                         }}
                       >
@@ -328,7 +346,7 @@ export const CheckoutPage: React.FC = () => {
                 </button>
               </form>
 
-              <aside className="gg-panel" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
+              <aside className="gg-panel glass-floating" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
                 <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.45rem' }}>
                   Order Summary
                 </h2>

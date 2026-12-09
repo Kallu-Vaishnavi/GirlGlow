@@ -57,7 +57,7 @@ export const AccountPage: React.FC = () => {
           title="Sign In (Demo) | GirlGlow"
           description="Simulated local demo account sign-in for GirlGlow."
         />
-        <section className="gg-page-header">
+        <section className="gg-page-header gg-surface-champagne-fade">
           <div className="container">
             <span className="editorial-eyebrow">Local Demo Account</span>
             <h1 className="gg-page-header__title">Sign In (Demo)</h1>
@@ -113,7 +113,7 @@ export const AccountPage: React.FC = () => {
         title="Member Account (Demo) | GirlGlow"
         description="Manage demo profile details, saved addresses, and local order history on GirlGlow."
       />
-      <section className="gg-page-header">
+      <section className="gg-page-header gg-surface-champagne-fade">
         <div className="container" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '16px', alignItems: 'flex-end' }}>
           <div>
             <span className="editorial-eyebrow">Local Demo Member Profile</span>
@@ -262,7 +262,7 @@ export const AccountPage: React.FC = () => {
             </div>
 
             {orders.slice(0, 2).map((o) => (
-              <div key={o.id} style={{ padding: '10px', backgroundColor: 'var(--color-ivory)', border: '1px solid var(--color-border)', fontSize: '0.82rem' }}>
+              <div key={o.id} className="glass-ultra-clear" style={{ padding: '10px 12px', borderRadius: 'var(--radius-xs)', fontSize: '0.82rem' }}>
                 <strong>{o.id}</strong> · {formatDateShort(o.createdAt)} · {formatINR(o.totalPayable)}
               </div>
             ))}

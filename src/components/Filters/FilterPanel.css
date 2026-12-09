@@ -54,16 +54,30 @@
   padding: 5px 11px;
   font-size: 0.76rem;
   font-weight: 500;
-  background-color: var(--color-surface);
-  border: 1px solid var(--color-border-strong);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.82), rgba(245, 241, 247, 0.66));
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(211, 198, 223, 0.82);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.88);
   border-radius: var(--radius-xs);
   transition: all var(--transition-fast);
 }
 
+.gg-filter-pill:hover {
+  border-color: var(--color-deep-lavender);
+  background: linear-gradient(145deg, rgba(233, 225, 242, 0.78), rgba(255, 255, 255, 0.88));
+}
+
 .gg-filter-pill--active {
-  background-color: var(--color-charcoal);
-  color: var(--color-ivory);
-  border-color: var(--color-charcoal);
+  background: var(--color-soft-black);
+  color: var(--color-white);
+  border-color: var(--color-soft-black);
+  box-shadow: 0 4px 12px rgba(36, 33, 38, 0.16);
+}
+
+.gg-filter-pill--active:hover {
+  background: var(--color-soft-black);
+  color: var(--color-white);
 }
 
 .gg-filter-price-row {
