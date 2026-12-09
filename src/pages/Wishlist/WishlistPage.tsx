@@ -26,7 +26,7 @@ export const WishlistPage: React.FC = () => {
         title="Wishlist | GirlGlow"
         description="View your saved GirlGlow pieces and move them seamlessly to your shopping bag."
       />
-      <section className="gg-page-header">
+      <section className="gg-page-header gg-surface-lavender-blush">
         <div className="container">
           <span className="editorial-eyebrow">Saved Pieces</span>
           <h1 className="gg-page-header__title">Your Wishlist</h1>

@@ -1,7 +1,7 @@
 import React, { useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
-import { ArrowRight, Check } from 'lucide-react';
+import { ArrowRight, Check, ChevronLeft, ChevronRight } from 'lucide-react';
 import { CATEGORIES, EDITORIAL_MEDIA } from '@/data/categories';
 import { PRODUCTS } from '@/data/products';
 import { ProductGrid } from '@/components/ProductGrid/ProductGrid';
@@ -20,6 +20,7 @@ export const HomePage: React.FC = () => {
   const prefersReducedMotion = Boolean(useReducedMotion());
   const isMobile = useIsMobileViewport(768);
   const heroRef = useRef<HTMLElement>(null);
+  const trackRef = useRef<HTMLDivElement>(null);
 
   const { scrollYProgress } = useScroll({
     target: heroRef,
@@ -49,10 +50,20 @@ export const HomePage: React.FC = () => {
     () => PRODUCTS.filter((p) => p.category === 'western-wear').slice(0, 4),
     []
   );
-  const trendingNow = useMemo(
-    () => PRODUCTS.filter((p) => p.trending && !p.newArrival).slice(0, 4),
-    []
-  );
+  const trendingNow = useMemo(() => {
+    const slugs = ['dresses', 'ethnic-wear', 'western-wear', 'denim', 'tops', 'accessories'];
+    const picked: typeof PRODUCTS = [];
+    for (const s of slugs) {
+      const items = PRODUCTS.filter((p) => p.category === s && p.trending && !p.newArrival);
+      if (items[0]) picked.push(items[0]);
+    }
+    const extra = PRODUCTS.filter((p) => p.trending && !p.newArrival && !picked.includes(p));
+    return [...picked, ...extra].slice(0, 8);
+  }, []);
+
+  const scrollTrack = (dir: -1 | 1) => {
+    trackRef.current?.scrollBy({ left: dir * 320, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+  };
 
   const categoryCounts = useMemo(() => {
     const map: Record<string, number> = {};
@@ -113,6 +124,19 @@ export const HomePage: React.FC = () => {
         />
         <div className="gg-hero__scrim" />
         <AmbientSilkCanvas />
+        <motion.div
+          className="gg-hero__caption-badge glass-dark-editorial"
+          initial={prefersReducedMotion ? undefined : { opacity: 0, y: 12 }}
+          animate={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.78, ease: MOTION_EASE.editorial }}
+        >
+          <span className="editorial-eyebrow" style={{ color: 'var(--color-champagne-gold)' }}>
+            Look 01 · Signature
+          </span>
+          <p style={{ fontSize: '0.8rem', color: 'rgba(250, 248, 245, 0.88)', marginTop: '4px' }}>
+            Modest blush-pink handloom silk saree with zari border
+          </p>
+        </motion.div>
         <div className="container">
           <div className="gg-hero__content">
             <motion.p
@@ -193,17 +217,21 @@ export const HomePage: React.FC = () => {
         </div>
       </motion.section>
 
-      {/* 3. Shop by Category */}
+      {/* 3. Shop by Category — Champagne-to-Pearl Tonal Surface */}
       <motion.section
-        className="section-pad"
-        style={{ backgroundColor: 'var(--color-ivory-pure)', borderBlock: '1px solid var(--color-border)' }}
+        className="section-pad gg-surface-champagne-fade"
         {...sectionRevealProps}
       >
         <div className="container">
           <div className="gg-section-head">
             <div>
               <span className="editorial-eyebrow">Six Signature Houses</span>
-              <h2 className="gg-section-title">Shop by Category</h2>
+              <KineticText
+                text="Shop by Category"
+                as="h2"
+                mode="words"
+                className="gg-section-title"
+              />
             </div>
             <Link to="/search" className="gg-section-link">
               <span>Browse All 300 Pieces</span>
@@ -240,15 +268,23 @@ export const HomePage: React.FC = () => {
         </div>
       </motion.section>
 
-      {/* 5. Ethnic Elegance Editorial Banner (sequenced reveal) */}
-      <section className="gg-editorial-banner">
+      {/* 5. Ethnic Elegance Editorial Banner — Burgundy & Champagne */}
+      <section className="gg-editorial-banner gg-surface-burgundy-editorial">
         <motion.img
           src={EDITORIAL_MEDIA.ethnicBanner}
           alt="Women wearing ivory embroidered Anarkali suit and muted sage silk kurta palazzo set"
           className="gg-editorial-banner__img"
           loading="lazy"
-          initial={prefersReducedMotion ? undefined : { opacity: 0.4, scale: 1.03 }}
-          whileInView={prefersReducedMotion ? undefined : { opacity: 1, scale: 1 }}
+          initial={
+            prefersReducedMotion
+              ? undefined
+              : { opacity: 0.4, scale: 1.04, clipPath: 'inset(4% 0 4% 0)' }
+          }
+          whileInView={
+            prefersReducedMotion
+              ? undefined
+              : { opacity: 1, scale: 1, clipPath: 'inset(0% 0 0% 0)' }
+          }
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: MOTION_DURATION.section, ease: MOTION_EASE.editorial }}
         />
@@ -337,40 +373,75 @@ export const HomePage: React.FC = () => {
         </div>
       </motion.section>
 
-      {/* 7. Trending Now */}
+      {/* 7. Trending Now — Horizontal Editorial Storytelling */}
       <motion.section
-        className="section-pad"
-        style={{ backgroundColor: 'var(--color-ivory-pure)', borderTop: '1px solid var(--color-border)' }}
+        className="section-pad gg-surface-lavender-blush"
         {...sectionRevealProps}
       >
         <div className="container">
           <div className="gg-section-head">
             <div>
-              <span className="editorial-eyebrow">Seasonal Spotlight</span>
-              <h2 className="gg-section-title">Trending Now</h2>
+              <span className="editorial-eyebrow">07 · Seasonal Spotlight</span>
+              <KineticText
+                text="Trending Now"
+                as="h2"
+                mode="words"
+                className="gg-section-title"
+              />
             </div>
-            <Link to="/category/denim" className="gg-section-link">
-              <span>Explore Denim &amp; Tops</span>
-              <ArrowRight size={14} aria-hidden="true" />
-            </Link>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '16px', flexWrap: 'wrap' }}>
+              <div className="gg-horizontal-controls" aria-label="Scroll trending showcase">
+                <button
+                  type="button"
+                  className="gg-horizontal-nav-btn glass-floating"
+                  onClick={() => scrollTrack(-1)}
+                  aria-label="Scroll trending left"
+                >
+                  <ChevronLeft size={18} aria-hidden="true" />
+                </button>
+                <button
+                  type="button"
+                  className="gg-horizontal-nav-btn glass-floating"
+                  onClick={() => scrollTrack(1)}
+                  aria-label="Scroll trending right"
+                >
+                  <ChevronRight size={18} aria-hidden="true" />
+                </button>
+              </div>
+              <Link to="/category/denim" className="gg-section-link">
+                <span>Explore Denim &amp; Tops</span>
+                <ArrowRight size={14} aria-hidden="true" />
+              </Link>
+            </div>
           </div>
-          <ProductGrid products={trendingNow} />
+
+          <div ref={trackRef} className="gg-horizontal-track" role="region" aria-label="Trending looks">
+            {trendingNow.map((product, index) => (
+              <ProductCard key={product.id} product={product} index={index} />
+            ))}
+          </div>
         </div>
       </motion.section>
 
-      {/* 8. Style Inspiration */}
+      {/* 8. Style Inspiration — Asymmetric Magazine Triptych */}
       <motion.section className="section-pad" {...sectionRevealProps}>
         <div className="container">
           <div className="gg-section-head">
             <div>
               <span className="editorial-eyebrow">Editorial Lookbook</span>
-              <h2 className="gg-section-title">Style Inspiration</h2>
+              <KineticText
+                text="Style Inspiration"
+                as="h2"
+                mode="words"
+                className="gg-section-title"
+              />
             </div>
           </div>
 
           <div className="gg-inspiration-grid">
             <Link to="/category/dresses" className="gg-lookbook-card">
               <div className="gg-lookbook-card__img">
+                <span className="gg-lookbook-card__tag glass-floating">Look 01 · Lavender</span>
                 <img
                   src={EDITORIAL_MEDIA.lookbookDresses}
                   alt="Muted lavender pleated maxi dress lookbook"
@@ -390,6 +461,7 @@ export const HomePage: React.FC = () => {
 
             <Link to="/category/denim" className="gg-lookbook-card">
               <div className="gg-lookbook-card__img">
+                <span className="gg-lookbook-card__tag glass-floating">Look 02 · Denim</span>
                 <img
                   src={EDITORIAL_MEDIA.lookbookDenim}
                   alt="Classic straight-fit blue denim paired with crisp poplin shirt"
@@ -409,6 +481,7 @@ export const HomePage: React.FC = () => {
 
             <Link to="/category/accessories" className="gg-lookbook-card">
               <div className="gg-lookbook-card__img">
+                <span className="gg-lookbook-card__tag glass-floating">Look 03 · Walnut</span>
                 <img
                   src={EDITORIAL_MEDIA.lookbookAccessories}
                   alt="Walnut structured leather shoulder bag with gold hardware"

@@ -28,137 +28,134 @@ import img_026 from '@/assets/images/ethnic/ethnic-02-blush-kurta-set.webp';
 import img_027 from '@/assets/images/ethnic/ethnic-03-sage-palazzo-set.webp';
 import img_028 from '@/assets/images/ethnic/ethnic-04-lavender-salwar-suit.webp';
 import img_029 from '@/assets/images/ethnic/ethnic-px-01-12498401.webp';
-import img_030 from '@/assets/images/ethnic/ethnic-px-02-38281680.webp';
-import img_031 from '@/assets/images/ethnic/ethnic-px-03-20957555.webp';
-import img_032 from '@/assets/images/ethnic/ethnic-px-04-29820147.webp';
-import img_033 from '@/assets/images/ethnic/ethnic-px-05-28943474.webp';
-import img_034 from '@/assets/images/ethnic/ethnic-px-06-41387254.webp';
-import img_035 from '@/assets/images/ethnic/ethnic-px-07-28941551.webp';
-import img_036 from '@/assets/images/ethnic/ethnic-px-09-35869868.webp';
-import img_037 from '@/assets/images/ethnic/ethnic-px-10-8819062.webp';
-import img_038 from '@/assets/images/ethnic/ethnic-px-12-4048043.webp';
-import img_039 from '@/assets/images/ethnic/ethnic-px-13-11555712.webp';
-import img_040 from '@/assets/images/ethnic/ethnic-px-14-34039340.webp';
-import img_041 from '@/assets/images/ethnic/ethnic-px-15-38063326.webp';
-import img_042 from '@/assets/images/ethnic/ethnic-px-16-8751521.webp';
-import img_043 from '@/assets/images/ethnic/ethnic-px-17-18700114.webp';
-import img_044 from '@/assets/images/ethnic/ethnic-px-18-38526712.webp';
-import img_045 from '@/assets/images/ethnic/ethnic-px-20-35069916.webp';
-import img_046 from '@/assets/images/ethnic/ethnic-px-21-18897125.webp';
-import img_047 from '@/assets/images/ethnic/ethnic-px-22-10454182.webp';
-import img_048 from '@/assets/images/ethnic/ethnic-px-25-30184702.webp';
-import img_049 from '@/assets/images/ethnic/ethnic-px-26-25811178.webp';
-import img_050 from '@/assets/images/ethnic/ethnic-px-27-31832873.webp';
-import img_051 from '@/assets/images/ethnic/ethnic-px-28-27813749.webp';
-import img_052 from '@/assets/images/ethnic/ethnic-px-29-38371309.webp';
-import img_053 from '@/assets/images/ethnic/ethnic-px-30-32310187.webp';
-import img_054 from '@/assets/images/dresses/dress-01-lavender-maxi.webp';
-import img_055 from '@/assets/images/dresses/dresses-px-01-9936328.webp';
-import img_056 from '@/assets/images/dresses/dresses-px-02-32250800.webp';
-import img_057 from '@/assets/images/dresses/dresses-px-03-4838043.webp';
-import img_058 from '@/assets/images/dresses/dresses-px-04-5324348.webp';
-import img_059 from '@/assets/images/dresses/dresses-px-05-14801160.webp';
-import img_060 from '@/assets/images/dresses/dresses-px-06-41367995.webp';
-import img_061 from '@/assets/images/dresses/dresses-px-07-7391123.webp';
-import img_062 from '@/assets/images/dresses/dresses-px-08-18683806.webp';
-import img_063 from '@/assets/images/dresses/dresses-px-09-39457516.webp';
-import img_064 from '@/assets/images/dresses/dresses-px-10-31422886.webp';
-import img_065 from '@/assets/images/dresses/dresses-px-11-18081014.webp';
-import img_066 from '@/assets/images/dresses/dresses-px-12-17139162.webp';
-import img_067 from '@/assets/images/dresses/dresses-px-13-12247663.webp';
-import img_068 from '@/assets/images/dresses/dresses-px-14-9512043.webp';
-import img_069 from '@/assets/images/dresses/dresses-px-16-15464884.webp';
-import img_070 from '@/assets/images/dresses/dresses-px-17-15369501.webp';
-import img_071 from '@/assets/images/dresses/dresses-px-18-16594950.webp';
-import img_072 from '@/assets/images/dresses/dresses-px-19-19895955.webp';
-import img_073 from '@/assets/images/tops/tops-px-01-9266466.webp';
-import img_074 from '@/assets/images/tops/tops-px-02-26063373.webp';
-import img_075 from '@/assets/images/tops/tops-px-03-6276002.webp';
-import img_076 from '@/assets/images/tops/tops-px-04-36771461.webp';
-import img_077 from '@/assets/images/tops/tops-px-05-17305436.webp';
-import img_078 from '@/assets/images/tops/tops-px-06-18467220.webp';
-import img_079 from '@/assets/images/tops/tops-px-08-14641430.webp';
-import img_080 from '@/assets/images/tops/tops-px-09-45982.webp';
-import img_081 from '@/assets/images/tops/tops-px-11-9323857.webp';
-import img_082 from '@/assets/images/tops/tops-px-12-10894126.webp';
-import img_083 from '@/assets/images/tops/tops-px-13-14416450.webp';
-import img_084 from '@/assets/images/tops/tops-px-14-6630848.webp';
-import img_085 from '@/assets/images/tops/tops-px-17-9225880.webp';
-import img_086 from '@/assets/images/tops/tops-px-18-9594952.webp';
-import img_087 from '@/assets/images/tops/tops-px-19-22441292.webp';
-import img_088 from '@/assets/images/tops/tops-px-22-35150391.webp';
-import img_089 from '@/assets/images/tops/tops-px-24-18257675.webp';
-import img_090 from '@/assets/images/tops/tops-px-25-11546650.webp';
-import img_091 from '@/assets/images/tops/tops-px-26-10952730.webp';
-import img_092 from '@/assets/images/tops/tops-px-27-17281873.webp';
-import img_093 from '@/assets/images/tops/tops-px-28-28576622.webp';
-import img_094 from '@/assets/images/tops/tops-px-29-9594940.webp';
-import img_095 from '@/assets/images/tops/tops-px-30-22441278.webp';
-import img_096 from '@/assets/images/denim/denim-01-straight-blue.webp';
-import img_097 from '@/assets/images/denim/denim-px-01-40070436.webp';
-import img_098 from '@/assets/images/denim/denim-px-02-4142542.webp';
-import img_099 from '@/assets/images/denim/denim-px-03-10133274.webp';
-import img_100 from '@/assets/images/denim/denim-px-04-10133278.webp';
-import img_101 from '@/assets/images/denim/denim-px-05-1082526.webp';
-import img_102 from '@/assets/images/denim/denim-px-06-10133275.webp';
-import img_103 from '@/assets/images/denim/denim-px-07-2129970.webp';
-import img_104 from '@/assets/images/denim/denim-px-08-17265364.webp';
-import img_105 from '@/assets/images/denim/denim-px-09-4109757.webp';
-import img_106 from '@/assets/images/denim/denim-px-10-14840593.webp';
-import img_107 from '@/assets/images/denim/denim-px-11-6764142.webp';
-import img_108 from '@/assets/images/denim/denim-px-12-10133280.webp';
-import img_109 from '@/assets/images/denim/denim-px-13-10133273.webp';
-import img_110 from '@/assets/images/denim/denim-px-14-1365363.webp';
-import img_111 from '@/assets/images/denim/denim-px-15-10396605.webp';
-import img_112 from '@/assets/images/denim/denim-px-16-20207656.webp';
-import img_113 from '@/assets/images/denim/denim-px-17-13976002.webp';
-import img_114 from '@/assets/images/denim/denim-px-18-18320364.webp';
-import img_115 from '@/assets/images/denim/denim-px-19-17630744.webp';
-import img_116 from '@/assets/images/denim/denim-px-20-2343661.webp';
-import img_117 from '@/assets/images/denim/denim-px-21-30710126.webp';
-import img_118 from '@/assets/images/denim/denim-px-22-1158623.webp';
-import img_119 from '@/assets/images/denim/denim-px-23-7588398.webp';
-import img_120 from '@/assets/images/denim/denim-px-24-39457544.webp';
-import img_121 from '@/assets/images/denim/denim-px-25-6069824.webp';
-import img_122 from '@/assets/images/accessories/acc-01-walnut-shoulder-bag.webp';
-import img_123 from '@/assets/images/accessories/accessories-px-01-135620.webp';
-import img_124 from '@/assets/images/accessories/accessories-px-02-6650001.webp';
-import img_125 from '@/assets/images/accessories/accessories-px-03-5243552.webp';
-import img_126 from '@/assets/images/accessories/accessories-px-06-7953286.webp';
-import img_127 from '@/assets/images/accessories/accessories-px-07-5926443.webp';
-import img_128 from '@/assets/images/accessories/accessories-px-08-32498584.webp';
-import img_129 from '@/assets/images/accessories/accessories-px-09-26965828.webp';
-import img_130 from '@/assets/images/accessories/accessories-px-10-34683579.webp';
-import img_131 from '@/assets/images/accessories/accessories-px-11-36365228.webp';
-import img_132 from '@/assets/images/accessories/accessories-px-12-41428325.webp';
-import img_133 from '@/assets/images/accessories/accessories-px-13-30448124.webp';
-import img_134 from '@/assets/images/accessories/accessories-px-14-22434757.webp';
-import img_135 from '@/assets/images/accessories/accessories-px-15-19354616.webp';
-import img_136 from '@/assets/images/accessories/accessories-px-16-22434766.webp';
-import img_137 from '@/assets/images/accessories/accessories-px-17-22434767.webp';
-import img_138 from '@/assets/images/accessories/accessories-px-18-33223468.webp';
-import img_139 from '@/assets/images/accessories/accessories-px-19-36364964.webp';
-import img_140 from '@/assets/images/accessories/accessories-px-20-27204288.webp';
-import img_141 from '@/assets/images/accessories/accessories-px-21-14143967.webp';
-import img_142 from '@/assets/images/accessories/accessories-px-22-27204287.webp';
-import img_143 from '@/assets/images/accessories/accessories-px-23-36492469.webp';
-import img_144 from '@/assets/images/accessories/accessories-px-24-36581426.webp';
-import img_145 from '@/assets/images/accessories/accessories-px-25-27302803.webp';
-import img_146 from '@/assets/images/accessories/accessories-px-26-36364966.webp';
-import img_147 from '@/assets/images/accessories/accessories-px-27-4452393.webp';
-import img_148 from '@/assets/images/accessories/accessories-px-29-7735446.webp';
-import img_149 from '@/assets/images/accessories/accessories-px-30-9327162.webp';
-import img_150 from '@/assets/images/accessories/accessories-px-31-2120584.webp';
-import img_151 from '@/assets/images/accessories/accessories-px-32-38841957.webp';
-import img_152 from '@/assets/images/accessories/accessories-px-33-29503018.webp';
-import img_153 from '@/assets/images/accessories/accessories-px-34-32498640.webp';
-import img_154 from '@/assets/images/accessories/accessories-px-35-13037597.webp';
-import img_155 from '@/assets/images/accessories/accessories-px-36-10837798.webp';
-import img_156 from '@/assets/images/accessories/accessories-px-37-3808229.webp';
-import img_157 from '@/assets/images/accessories/accessories-px-38-18220122.webp';
-import img_158 from '@/assets/images/accessories/accessories-px-39-30519993.webp';
-import img_159 from '@/assets/images/accessories/accessories-px-40-33471443.webp';
-import img_160 from '@/assets/images/accessories/accessories-px-41-16853521.webp';
+import img_030 from '@/assets/images/ethnic/ethnic-px-03-20957555.webp';
+import img_031 from '@/assets/images/ethnic/ethnic-px-05-28943474.webp';
+import img_032 from '@/assets/images/ethnic/ethnic-px-06-41387254.webp';
+import img_033 from '@/assets/images/ethnic/ethnic-px-07-28941551.webp';
+import img_034 from '@/assets/images/ethnic/ethnic-px-09-35869868.webp';
+import img_035 from '@/assets/images/ethnic/ethnic-px-10-8819062.webp';
+import img_036 from '@/assets/images/ethnic/ethnic-px-12-4048043.webp';
+import img_037 from '@/assets/images/ethnic/ethnic-px-13-11555712.webp';
+import img_038 from '@/assets/images/ethnic/ethnic-px-14-34039340.webp';
+import img_039 from '@/assets/images/ethnic/ethnic-px-15-38063326.webp';
+import img_040 from '@/assets/images/ethnic/ethnic-px-16-8751521.webp';
+import img_041 from '@/assets/images/ethnic/ethnic-px-17-18700114.webp';
+import img_042 from '@/assets/images/ethnic/ethnic-px-18-38526712.webp';
+import img_043 from '@/assets/images/ethnic/ethnic-px-20-35069916.webp';
+import img_044 from '@/assets/images/ethnic/ethnic-px-21-18897125.webp';
+import img_045 from '@/assets/images/ethnic/ethnic-px-22-10454182.webp';
+import img_046 from '@/assets/images/ethnic/ethnic-px-25-30184702.webp';
+import img_047 from '@/assets/images/ethnic/ethnic-px-26-25811178.webp';
+import img_048 from '@/assets/images/ethnic/ethnic-px-27-31832873.webp';
+import img_049 from '@/assets/images/ethnic/ethnic-px-28-27813749.webp';
+import img_050 from '@/assets/images/ethnic/ethnic-px-29-38371309.webp';
+import img_051 from '@/assets/images/ethnic/ethnic-px-30-32310187.webp';
+import img_052 from '@/assets/images/dresses/dress-01-lavender-maxi.webp';
+import img_053 from '@/assets/images/dresses/dresses-px-01-9936328.webp';
+import img_054 from '@/assets/images/dresses/dresses-px-03-4838043.webp';
+import img_055 from '@/assets/images/dresses/dresses-px-04-5324348.webp';
+import img_056 from '@/assets/images/dresses/dresses-px-05-14801160.webp';
+import img_057 from '@/assets/images/dresses/dresses-px-06-41367995.webp';
+import img_058 from '@/assets/images/dresses/dresses-px-07-7391123.webp';
+import img_059 from '@/assets/images/dresses/dresses-px-08-18683806.webp';
+import img_060 from '@/assets/images/dresses/dresses-px-09-39457516.webp';
+import img_061 from '@/assets/images/dresses/dresses-px-10-31422886.webp';
+import img_062 from '@/assets/images/dresses/dresses-px-11-18081014.webp';
+import img_063 from '@/assets/images/dresses/dresses-px-12-17139162.webp';
+import img_064 from '@/assets/images/dresses/dresses-px-13-12247663.webp';
+import img_065 from '@/assets/images/dresses/dresses-px-14-9512043.webp';
+import img_066 from '@/assets/images/dresses/dresses-px-16-15464884.webp';
+import img_067 from '@/assets/images/dresses/dresses-px-17-15369501.webp';
+import img_068 from '@/assets/images/dresses/dresses-px-18-16594950.webp';
+import img_069 from '@/assets/images/dresses/dresses-px-19-19895955.webp';
+import img_070 from '@/assets/images/tops/tops-px-01-9266466.webp';
+import img_071 from '@/assets/images/tops/tops-px-02-26063373.webp';
+import img_072 from '@/assets/images/tops/tops-px-03-6276002.webp';
+import img_073 from '@/assets/images/tops/tops-px-04-36771461.webp';
+import img_074 from '@/assets/images/tops/tops-px-05-17305436.webp';
+import img_075 from '@/assets/images/tops/tops-px-06-18467220.webp';
+import img_076 from '@/assets/images/tops/tops-px-08-14641430.webp';
+import img_077 from '@/assets/images/tops/tops-px-09-45982.webp';
+import img_078 from '@/assets/images/tops/tops-px-11-9323857.webp';
+import img_079 from '@/assets/images/tops/tops-px-12-10894126.webp';
+import img_080 from '@/assets/images/tops/tops-px-13-14416450.webp';
+import img_081 from '@/assets/images/tops/tops-px-14-6630848.webp';
+import img_082 from '@/assets/images/tops/tops-px-17-9225880.webp';
+import img_083 from '@/assets/images/tops/tops-px-18-9594952.webp';
+import img_084 from '@/assets/images/tops/tops-px-19-22441292.webp';
+import img_085 from '@/assets/images/tops/tops-px-22-35150391.webp';
+import img_086 from '@/assets/images/tops/tops-px-24-18257675.webp';
+import img_087 from '@/assets/images/tops/tops-px-25-11546650.webp';
+import img_088 from '@/assets/images/tops/tops-px-26-10952730.webp';
+import img_089 from '@/assets/images/tops/tops-px-27-17281873.webp';
+import img_090 from '@/assets/images/tops/tops-px-28-28576622.webp';
+import img_091 from '@/assets/images/tops/tops-px-29-9594940.webp';
+import img_092 from '@/assets/images/tops/tops-px-30-22441278.webp';
+import img_093 from '@/assets/images/denim/denim-01-straight-blue.webp';
+import img_094 from '@/assets/images/denim/denim-px-01-40070436.webp';
+import img_095 from '@/assets/images/denim/denim-px-02-4142542.webp';
+import img_096 from '@/assets/images/denim/denim-px-03-10133274.webp';
+import img_097 from '@/assets/images/denim/denim-px-04-10133278.webp';
+import img_098 from '@/assets/images/denim/denim-px-05-1082526.webp';
+import img_099 from '@/assets/images/denim/denim-px-06-10133275.webp';
+import img_100 from '@/assets/images/denim/denim-px-07-2129970.webp';
+import img_101 from '@/assets/images/denim/denim-px-08-17265364.webp';
+import img_102 from '@/assets/images/denim/denim-px-09-4109757.webp';
+import img_103 from '@/assets/images/denim/denim-px-10-14840593.webp';
+import img_104 from '@/assets/images/denim/denim-px-11-6764142.webp';
+import img_105 from '@/assets/images/denim/denim-px-12-10133280.webp';
+import img_106 from '@/assets/images/denim/denim-px-13-10133273.webp';
+import img_107 from '@/assets/images/denim/denim-px-14-1365363.webp';
+import img_108 from '@/assets/images/denim/denim-px-15-10396605.webp';
+import img_109 from '@/assets/images/denim/denim-px-16-20207656.webp';
+import img_110 from '@/assets/images/denim/denim-px-17-13976002.webp';
+import img_111 from '@/assets/images/denim/denim-px-18-18320364.webp';
+import img_112 from '@/assets/images/denim/denim-px-19-17630744.webp';
+import img_113 from '@/assets/images/denim/denim-px-20-2343661.webp';
+import img_114 from '@/assets/images/denim/denim-px-21-30710126.webp';
+import img_115 from '@/assets/images/denim/denim-px-22-1158623.webp';
+import img_116 from '@/assets/images/denim/denim-px-23-7588398.webp';
+import img_117 from '@/assets/images/denim/denim-px-24-39457544.webp';
+import img_118 from '@/assets/images/denim/denim-px-25-6069824.webp';
+import img_119 from '@/assets/images/accessories/acc-01-walnut-shoulder-bag.webp';
+import img_120 from '@/assets/images/accessories/accessories-px-01-135620.webp';
+import img_121 from '@/assets/images/accessories/accessories-px-02-6650001.webp';
+import img_122 from '@/assets/images/accessories/accessories-px-03-5243552.webp';
+import img_123 from '@/assets/images/accessories/accessories-px-06-7953286.webp';
+import img_124 from '@/assets/images/accessories/accessories-px-07-5926443.webp';
+import img_125 from '@/assets/images/accessories/accessories-px-08-32498584.webp';
+import img_126 from '@/assets/images/accessories/accessories-px-09-26965828.webp';
+import img_127 from '@/assets/images/accessories/accessories-px-10-34683579.webp';
+import img_128 from '@/assets/images/accessories/accessories-px-11-36365228.webp';
+import img_129 from '@/assets/images/accessories/accessories-px-12-41428325.webp';
+import img_130 from '@/assets/images/accessories/accessories-px-13-30448124.webp';
+import img_131 from '@/assets/images/accessories/accessories-px-14-22434757.webp';
+import img_132 from '@/assets/images/accessories/accessories-px-15-19354616.webp';
+import img_133 from '@/assets/images/accessories/accessories-px-16-22434766.webp';
+import img_134 from '@/assets/images/accessories/accessories-px-17-22434767.webp';
+import img_135 from '@/assets/images/accessories/accessories-px-18-33223468.webp';
+import img_136 from '@/assets/images/accessories/accessories-px-19-36364964.webp';
+import img_137 from '@/assets/images/accessories/accessories-px-20-27204288.webp';
+import img_138 from '@/assets/images/accessories/accessories-px-21-14143967.webp';
+import img_139 from '@/assets/images/accessories/accessories-px-22-27204287.webp';
+import img_140 from '@/assets/images/accessories/accessories-px-23-36492469.webp';
+import img_141 from '@/assets/images/accessories/accessories-px-24-36581426.webp';
+import img_142 from '@/assets/images/accessories/accessories-px-25-27302803.webp';
+import img_143 from '@/assets/images/accessories/accessories-px-26-36364966.webp';
+import img_144 from '@/assets/images/accessories/accessories-px-27-4452393.webp';
+import img_145 from '@/assets/images/accessories/accessories-px-29-7735446.webp';
+import img_146 from '@/assets/images/accessories/accessories-px-30-9327162.webp';
+import img_147 from '@/assets/images/accessories/accessories-px-31-2120584.webp';
+import img_148 from '@/assets/images/accessories/accessories-px-32-38841957.webp';
+import img_149 from '@/assets/images/accessories/accessories-px-33-29503018.webp';
+import img_150 from '@/assets/images/accessories/accessories-px-34-32498640.webp';
+import img_151 from '@/assets/images/accessories/accessories-px-35-13037597.webp';
+import img_152 from '@/assets/images/accessories/accessories-px-36-10837798.webp';
+import img_153 from '@/assets/images/accessories/accessories-px-37-3808229.webp';
+import img_154 from '@/assets/images/accessories/accessories-px-38-18220122.webp';
+import img_155 from '@/assets/images/accessories/accessories-px-39-30519993.webp';
+import img_156 from '@/assets/images/accessories/accessories-px-40-33471443.webp';
+import img_157 from '@/assets/images/accessories/accessories-px-41-16853521.webp';
 
 export const PRODUCTS: Product[] = [
 {
@@ -2507,11 +2504,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_030],
   "id": "GG-EW-006",
   "sku": "GG-EW-006-SKU",
-  "name": "Soft Blush Traditional Festive Suit",
+  "name": "Soft Blush Draped Silk Saree",
   "category": "ethnic-wear",
-  "subcategory": "Dupatta Sets",
-  "style": "Occasion",
-  "description": "indian woman. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Sarees",
+  "style": "Festive",
+  "description": "indian saree model. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 6099,
@@ -2554,7 +2551,7 @@ export const PRODUCTS: Product[] = [
   "category": "ethnic-wear",
   "subcategory": "Sarees",
   "style": "Festive",
-  "description": "indian saree model. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "indian saree. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4499,
@@ -2597,7 +2594,7 @@ export const PRODUCTS: Product[] = [
   "category": "ethnic-wear",
   "subcategory": "Dupatta Sets",
   "style": "Occasion",
-  "description": "indian lady. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "indian women. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4599,
@@ -2636,11 +2633,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_033],
   "id": "GG-EW-009",
   "sku": "GG-EW-009-SKU",
-  "name": "Soft Blush Draped Silk Saree",
+  "name": "Soft Blush Heritage Bridal Silk Ensemble",
   "category": "ethnic-wear",
-  "subcategory": "Sarees",
+  "subcategory": "Festive Outfits",
   "style": "Festive",
-  "description": "indian saree. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "indian bride. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 5899,
@@ -2683,7 +2680,7 @@ export const PRODUCTS: Product[] = [
   "category": "ethnic-wear",
   "subcategory": "Dupatta Sets",
   "style": "Occasion",
-  "description": "indian women. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "beautiful indian girl. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4849,
@@ -2722,11 +2719,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_035],
   "id": "GG-EW-011",
   "sku": "GG-EW-011-SKU",
-  "name": "Soft Blush Heritage Bridal Silk Ensemble",
+  "name": "Soft Blush Traditional Festive Suit",
   "category": "ethnic-wear",
-  "subcategory": "Festive Outfits",
-  "style": "Festive",
-  "description": "indian bride. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Dupatta Sets",
+  "style": "Occasion",
+  "description": "indian girl. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3599,
@@ -2765,11 +2762,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_036],
   "id": "GG-EW-012",
   "sku": "GG-EW-012-SKU",
-  "name": "Soft Blush Traditional Festive Suit",
+  "name": "Soft Blush Draped Silk Saree",
   "category": "ethnic-wear",
-  "subcategory": "Dupatta Sets",
-  "style": "Occasion",
-  "description": "beautiful indian girl. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Sarees",
+  "style": "Festive",
+  "description": "indian actress saree. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3049,
@@ -2808,11 +2805,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_037],
   "id": "GG-EW-013",
   "sku": "GG-EW-013-SKU",
-  "name": "Soft Blush Traditional Festive Suit",
+  "name": "Soft Blush Draped Silk Saree",
   "category": "ethnic-wear",
-  "subcategory": "Dupatta Sets",
-  "style": "Occasion",
-  "description": "indian girl. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Sarees",
+  "style": "Festive",
+  "description": "Model posing gracefully in a vibrant orange and pink saree, set against a dark modern backdrop. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 6649,
@@ -2851,11 +2848,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_038],
   "id": "GG-EW-014",
   "sku": "GG-EW-014-SKU",
-  "name": "Soft Blush Draped Silk Saree",
+  "name": "Soft Blush Traditional Festive Suit",
   "category": "ethnic-wear",
-  "subcategory": "Sarees",
-  "style": "Festive",
-  "description": "indian actress saree. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Dupatta Sets",
+  "style": "Occasion",
+  "description": "indian fashion. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 5299,
@@ -2894,11 +2891,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_039],
   "id": "GG-EW-015",
   "sku": "GG-EW-015-SKU",
-  "name": "Soft Blush Draped Silk Saree",
+  "name": "Soft Blush Traditional Festive Suit",
   "category": "ethnic-wear",
-  "subcategory": "Sarees",
-  "style": "Festive",
-  "description": "Model posing gracefully in a vibrant orange and pink saree, set against a dark modern backdrop. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Dupatta Sets",
+  "style": "Occasion",
+  "description": "cute indian girl. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 5899,
@@ -2937,11 +2934,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_040],
   "id": "GG-EW-016",
   "sku": "GG-EW-016-SKU",
-  "name": "Soft Blush Traditional Festive Suit",
+  "name": "Soft Blush Draped Silk Saree",
   "category": "ethnic-wear",
-  "subcategory": "Dupatta Sets",
-  "style": "Occasion",
-  "description": "indian fashion. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Sarees",
+  "style": "Festive",
+  "description": "A mother assists her daughter in adjusting a traditional saree, highlighting family bonds and cultural heritage. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2899,
@@ -2980,11 +2977,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_041],
   "id": "GG-EW-017",
   "sku": "GG-EW-017-SKU",
-  "name": "Soft Blush Traditional Festive Suit",
+  "name": "Crimson Rose Heritage Bridal Silk Ensemble",
   "category": "ethnic-wear",
-  "subcategory": "Dupatta Sets",
-  "style": "Occasion",
-  "description": "cute indian girl. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Festive Outfits",
+  "style": "Festive",
+  "description": "Portrait of a traditional Indian bride in vibrant red attire, showcasing cultural elegance. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 6149,
@@ -3000,8 +2997,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Soft Blush",
-      "hex": "#E9C8CB"
+      "name": "Crimson Rose",
+      "hex": "#8F3A42"
     },
     {
       "name": "Pearl Ivory",
@@ -3023,11 +3020,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_042],
   "id": "GG-EW-018",
   "sku": "GG-EW-018-SKU",
-  "name": "Soft Blush Draped Silk Saree",
+  "name": "Soft Blush Heritage Bridal Silk Ensemble",
   "category": "ethnic-wear",
-  "subcategory": "Sarees",
+  "subcategory": "Festive Outfits",
   "style": "Festive",
-  "description": "A mother assists her daughter in adjusting a traditional saree, highlighting family bonds and cultural heritage. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Elegant Indian bride in traditional attire posing by an old building, exuding charm and grace. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 6399,
@@ -3066,11 +3063,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_043],
   "id": "GG-EW-019",
   "sku": "GG-EW-019-SKU",
-  "name": "Crimson Rose Heritage Bridal Silk Ensemble",
+  "name": "Soft Blush Heritage Bridal Silk Ensemble",
   "category": "ethnic-wear",
   "subcategory": "Festive Outfits",
   "style": "Festive",
-  "description": "Portrait of a traditional Indian bride in vibrant red attire, showcasing cultural elegance. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "indian wedding. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4199,
@@ -3086,12 +3083,12 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Crimson Rose",
-      "hex": "#8F3A42"
-    },
-    {
       "name": "Soft Blush",
       "hex": "#E9C8CB"
+    },
+    {
+      "name": "Muted Lavender",
+      "hex": "#C9B9DA"
     }
   ],
   "imageIsRepresentative": false,
@@ -3109,11 +3106,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_044],
   "id": "GG-EW-020",
   "sku": "GG-EW-020-SKU",
-  "name": "Soft Blush Heritage Bridal Silk Ensemble",
+  "name": "Soft Blush Traditional Festive Suit",
   "category": "ethnic-wear",
-  "subcategory": "Festive Outfits",
-  "style": "Festive",
-  "description": "Elegant Indian bride in traditional attire posing by an old building, exuding charm and grace. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Dupatta Sets",
+  "style": "Occasion",
+  "description": "indian marriage. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3599,
@@ -3156,7 +3153,7 @@ export const PRODUCTS: Product[] = [
   "category": "ethnic-wear",
   "subcategory": "Festive Outfits",
   "style": "Festive",
-  "description": "indian wedding. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "indian wedding ceremony. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 6399,
@@ -3195,11 +3192,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_046],
   "id": "GG-EW-022",
   "sku": "GG-EW-022-SKU",
-  "name": "Soft Blush Traditional Festive Suit",
+  "name": "Soft Blush Embroidered Festive Lehenga Set",
   "category": "ethnic-wear",
-  "subcategory": "Dupatta Sets",
-  "style": "Occasion",
-  "description": "indian marriage. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Anarkali & Festive Suits",
+  "style": "Festive",
+  "description": "A beautiful Indian bride poses indoors wearing a vibrant traditional pink lehenga. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4649,
@@ -3238,11 +3235,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_047],
   "id": "GG-EW-023",
   "sku": "GG-EW-023-SKU",
-  "name": "Soft Blush Heritage Bridal Silk Ensemble",
+  "name": "Crimson Rose Embroidered Festive Lehenga Set",
   "category": "ethnic-wear",
-  "subcategory": "Festive Outfits",
+  "subcategory": "Anarkali & Festive Suits",
   "style": "Festive",
-  "description": "indian wedding ceremony. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Portrait of an Indian bride in a vibrant red lehenga, showcasing rich cultural heritage. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4249,
@@ -3258,8 +3255,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Soft Blush",
-      "hex": "#E9C8CB"
+      "name": "Crimson Rose",
+      "hex": "#8F3A42"
     },
     {
       "name": "Pearl Ivory",
@@ -3281,11 +3278,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_048],
   "id": "GG-EW-024",
   "sku": "GG-EW-024-SKU",
-  "name": "Soft Blush Embroidered Festive Lehenga Set",
+  "name": "Soft Blush Heritage Bridal Silk Ensemble",
   "category": "ethnic-wear",
-  "subcategory": "Anarkali & Festive Suits",
+  "subcategory": "Festive Outfits",
   "style": "Festive",
-  "description": "A beautiful Indian bride poses indoors wearing a vibrant traditional pink lehenga. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Stunning Indian bride posing indoors with floral decor and chandeliers, wearing traditional attire. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2199,
@@ -3324,11 +3321,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_049],
   "id": "GG-EW-025",
   "sku": "GG-EW-025-SKU",
-  "name": "Crimson Rose Embroidered Festive Lehenga Set",
+  "name": "Crimson Rose Heritage Bridal Silk Ensemble",
   "category": "ethnic-wear",
-  "subcategory": "Anarkali & Festive Suits",
+  "subcategory": "Festive Outfits",
   "style": "Festive",
-  "description": "Portrait of an Indian bride in a vibrant red lehenga, showcasing rich cultural heritage. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Elegant Indian bride in traditional attire posing gracefully outdoors against a textured wall. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 5299,
@@ -3367,11 +3364,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_050],
   "id": "GG-EW-026",
   "sku": "GG-EW-026-SKU",
-  "name": "Soft Blush Heritage Bridal Silk Ensemble",
+  "name": "Crimson Rose Embroidered Festive Lehenga Set",
   "category": "ethnic-wear",
-  "subcategory": "Festive Outfits",
+  "subcategory": "Anarkali & Festive Suits",
   "style": "Festive",
-  "description": "Stunning Indian bride posing indoors with floral decor and chandeliers, wearing traditional attire. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Smiling bride in exquisite red lehenga, showcasing intricate embroidery and traditional bridal jewelry. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2599,
@@ -3387,8 +3384,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Soft Blush",
-      "hex": "#E9C8CB"
+      "name": "Crimson Rose",
+      "hex": "#8F3A42"
     },
     {
       "name": "Muted Lavender",
@@ -3410,11 +3407,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_051],
   "id": "GG-EW-027",
   "sku": "GG-EW-027-SKU",
-  "name": "Crimson Rose Heritage Bridal Silk Ensemble",
+  "name": "Soft Blush Heritage Bridal Silk Ensemble",
   "category": "ethnic-wear",
   "subcategory": "Festive Outfits",
   "style": "Festive",
-  "description": "Elegant Indian bride in traditional attire posing gracefully outdoors against a textured wall. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Joyful bride in traditional Indian attire poses during colorful indoor wedding ceremony. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4199,
@@ -3430,8 +3427,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Crimson Rose",
-      "hex": "#8F3A42"
+      "name": "Soft Blush",
+      "hex": "#E9C8CB"
     },
     {
       "name": "Sage",
@@ -3449,15 +3446,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_052,
-  "gallery": [img_052],
+  "image": img_025,
+  "gallery": [img_025],
   "id": "GG-EW-028",
   "sku": "GG-EW-028-SKU",
-  "name": "Crimson Rose Embroidered Festive Lehenga Set",
+  "name": "Champagne Zari Woven Silk Saree — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Anarkali & Festive Suits",
+  "subcategory": "Sarees",
   "style": "Festive",
-  "description": "Smiling bride in exquisite red lehenga, showcasing intricate embroidery and traditional bridal jewelry. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Warm champagne-gold woven silk saree with modest tailored elbow-sleeve blouse. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2199,
@@ -3473,15 +3470,16 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Crimson Rose",
-      "hex": "#8F3A42"
+      "name": "Warm Champagne",
+      "hex": "#E8DCCB"
     },
     {
       "name": "Walnut Brown",
       "hex": "#705747"
     }
   ],
-  "imageIsRepresentative": false,
+  "imageIsRepresentative": true,
+  "imageNote": "Representative studio view illustrating this garment category, silhouette, and tone.",
   "inStock": true,
   "stockCount": 11,
   "rating": 4.2,
@@ -3492,15 +3490,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_053,
-  "gallery": [img_053],
+  "image": img_026,
+  "gallery": [img_026],
   "id": "GG-EW-029",
   "sku": "GG-EW-029-SKU",
-  "name": "Soft Blush Heritage Bridal Silk Ensemble",
+  "name": "Blush Floral Kurta Set — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Festive Outfits",
+  "subcategory": "Kurta Sets",
   "style": "Festive",
-  "description": "Joyful bride in traditional Indian attire poses during colorful indoor wedding ceremony. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Soft blush-pink floral silk-blend straight kurta with matching ankle trousers and dupatta. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4549,
@@ -3524,7 +3522,8 @@ export const PRODUCTS: Product[] = [
       "hex": "#F8F5F0"
     }
   ],
-  "imageIsRepresentative": false,
+  "imageIsRepresentative": true,
+  "imageNote": "Representative studio view illustrating this garment category, silhouette, and tone.",
   "inStock": true,
   "stockCount": 18,
   "rating": 4.6,
@@ -3535,15 +3534,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_025,
-  "gallery": [img_025],
+  "image": img_027,
+  "gallery": [img_027],
   "id": "GG-EW-030",
   "sku": "GG-EW-030-SKU",
-  "name": "Champagne Zari Woven Silk Saree — Atelier Edition (Edition 2)",
+  "name": "Sage Chanderi Kurta Palazzo Set — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Sarees",
-  "style": "Festive",
-  "description": "Warm champagne-gold woven silk saree with modest tailored elbow-sleeve blouse. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Palazzo Sets",
+  "style": "Occasion",
+  "description": "Muted sage-green chanderi silk kurta with wide-leg palazzo pants and sheer dupatta. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4549,
@@ -3559,12 +3558,12 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Warm Champagne",
-      "hex": "#E8DCCB"
+      "name": "Sage",
+      "hex": "#AAB5A0"
     },
     {
-      "name": "Soft Blush",
-      "hex": "#E9C8CB"
+      "name": "Warm Champagne",
+      "hex": "#E8DCCB"
     }
   ],
   "imageIsRepresentative": true,
@@ -3579,15 +3578,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_026,
-  "gallery": [img_026],
+  "image": img_028,
+  "gallery": [img_028],
   "id": "GG-EW-031",
   "sku": "GG-EW-031-SKU",
-  "name": "Blush Floral Kurta Set — Atelier Edition (Edition 2)",
+  "name": "Lavender Embroidered Salwar Suit — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Kurta Sets",
+  "subcategory": "Salwar Suits",
   "style": "Festive",
-  "description": "Soft blush-pink floral silk-blend straight kurta with matching ankle trousers and dupatta. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Muted lavender georgette salwar suit with fine silver embroidery and sheer dupatta. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 8699,
@@ -3603,12 +3602,12 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Soft Blush",
-      "hex": "#E9C8CB"
-    },
-    {
       "name": "Muted Lavender",
       "hex": "#C9B9DA"
+    },
+    {
+      "name": "Soft Blush",
+      "hex": "#E9C8CB"
     }
   ],
   "imageIsRepresentative": true,
@@ -3623,15 +3622,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_027,
-  "gallery": [img_027],
+  "image": img_029,
+  "gallery": [img_029],
   "id": "GG-EW-032",
   "sku": "GG-EW-032-SKU",
-  "name": "Sage Chanderi Kurta Palazzo Set — Atelier Edition (Edition 2)",
+  "name": "Soft Blush Draped Silk Saree — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Palazzo Sets",
-  "style": "Occasion",
-  "description": "Muted sage-green chanderi silk kurta with wide-leg palazzo pants and sheer dupatta. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Sarees",
+  "style": "Festive",
+  "description": "girl in saree. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 6299,
@@ -3647,8 +3646,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Sage",
-      "hex": "#AAB5A0"
+      "name": "Soft Blush",
+      "hex": "#E9C8CB"
     },
     {
       "name": "Muted Lavender",
@@ -3667,15 +3666,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_028,
-  "gallery": [img_028],
+  "image": img_030,
+  "gallery": [img_030],
   "id": "GG-EW-033",
   "sku": "GG-EW-033-SKU",
-  "name": "Lavender Embroidered Salwar Suit — Atelier Edition (Edition 2)",
+  "name": "Soft Blush Draped Silk Saree — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Salwar Suits",
+  "subcategory": "Sarees",
   "style": "Festive",
-  "description": "Muted lavender georgette salwar suit with fine silver embroidery and sheer dupatta. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "indian saree model. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4049,
@@ -3691,8 +3690,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Muted Lavender",
-      "hex": "#C9B9DA"
+      "name": "Soft Blush",
+      "hex": "#E9C8CB"
     },
     {
       "name": "Sage",
@@ -3711,15 +3710,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_029,
-  "gallery": [img_029],
+  "image": img_031,
+  "gallery": [img_031],
   "id": "GG-EW-034",
   "sku": "GG-EW-034-SKU",
   "name": "Soft Blush Draped Silk Saree — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
   "subcategory": "Sarees",
   "style": "Festive",
-  "description": "girl in saree. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "indian saree. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4749,
@@ -3755,15 +3754,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_030,
-  "gallery": [img_030],
+  "image": img_032,
+  "gallery": [img_032],
   "id": "GG-EW-035",
   "sku": "GG-EW-035-SKU",
   "name": "Soft Blush Traditional Festive Suit — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
   "subcategory": "Dupatta Sets",
   "style": "Occasion",
-  "description": "indian woman. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "indian women. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 5449,
@@ -3799,15 +3798,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_031,
-  "gallery": [img_031],
+  "image": img_033,
+  "gallery": [img_033],
   "id": "GG-EW-036",
   "sku": "GG-EW-036-SKU",
-  "name": "Soft Blush Draped Silk Saree — Atelier Edition (Edition 2)",
+  "name": "Soft Blush Heritage Bridal Silk Ensemble — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Sarees",
+  "subcategory": "Festive Outfits",
   "style": "Festive",
-  "description": "indian saree model. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "indian bride. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 6499,
@@ -3843,15 +3842,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_032,
-  "gallery": [img_032],
+  "image": img_034,
+  "gallery": [img_034],
   "id": "GG-EW-037",
   "sku": "GG-EW-037-SKU",
   "name": "Soft Blush Traditional Festive Suit — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
   "subcategory": "Dupatta Sets",
   "style": "Occasion",
-  "description": "indian lady. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "beautiful indian girl. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 5299,
@@ -3887,15 +3886,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_033,
-  "gallery": [img_033],
+  "image": img_035,
+  "gallery": [img_035],
   "id": "GG-EW-038",
   "sku": "GG-EW-038-SKU",
-  "name": "Soft Blush Draped Silk Saree — Atelier Edition (Edition 2)",
+  "name": "Soft Blush Traditional Festive Suit — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Sarees",
-  "style": "Festive",
-  "description": "indian saree. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Dupatta Sets",
+  "style": "Occasion",
+  "description": "indian girl. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3999,
@@ -3931,15 +3930,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_034,
-  "gallery": [img_034],
+  "image": img_036,
+  "gallery": [img_036],
   "id": "GG-EW-039",
   "sku": "GG-EW-039-SKU",
-  "name": "Soft Blush Traditional Festive Suit — Atelier Edition (Edition 2)",
+  "name": "Soft Blush Draped Silk Saree — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Dupatta Sets",
-  "style": "Occasion",
-  "description": "indian women. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Sarees",
+  "style": "Festive",
+  "description": "indian actress saree. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 6149,
@@ -3975,15 +3974,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_035,
-  "gallery": [img_035],
+  "image": img_037,
+  "gallery": [img_037],
   "id": "GG-EW-040",
   "sku": "GG-EW-040-SKU",
-  "name": "Soft Blush Heritage Bridal Silk Ensemble — Atelier Edition (Edition 2)",
+  "name": "Soft Blush Draped Silk Saree — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Festive Outfits",
+  "subcategory": "Sarees",
   "style": "Festive",
-  "description": "indian bride. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Model posing gracefully in a vibrant orange and pink saree, set against a dark modern backdrop. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3499,
@@ -4019,15 +4018,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_036,
-  "gallery": [img_036],
+  "image": img_038,
+  "gallery": [img_038],
   "id": "GG-EW-041",
   "sku": "GG-EW-041-SKU",
   "name": "Soft Blush Traditional Festive Suit — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
   "subcategory": "Dupatta Sets",
   "style": "Occasion",
-  "description": "beautiful indian girl. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "indian fashion. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3199,
@@ -4063,15 +4062,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_037,
-  "gallery": [img_037],
+  "image": img_039,
+  "gallery": [img_039],
   "id": "GG-EW-042",
   "sku": "GG-EW-042-SKU",
   "name": "Soft Blush Traditional Festive Suit — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
   "subcategory": "Dupatta Sets",
   "style": "Occasion",
-  "description": "indian girl. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "cute indian girl. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 5949,
@@ -4107,15 +4106,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_038,
-  "gallery": [img_038],
+  "image": img_040,
+  "gallery": [img_040],
   "id": "GG-EW-043",
   "sku": "GG-EW-043-SKU",
   "name": "Soft Blush Draped Silk Saree — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
   "subcategory": "Sarees",
   "style": "Festive",
-  "description": "indian actress saree. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "A mother assists her daughter in adjusting a traditional saree, highlighting family bonds and cultural heritage. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 6299,
@@ -4151,15 +4150,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_039,
-  "gallery": [img_039],
+  "image": img_041,
+  "gallery": [img_041],
   "id": "GG-EW-044",
   "sku": "GG-EW-044-SKU",
-  "name": "Soft Blush Draped Silk Saree — Atelier Edition (Edition 2)",
+  "name": "Crimson Rose Heritage Bridal Silk Ensemble — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Sarees",
+  "subcategory": "Festive Outfits",
   "style": "Festive",
-  "description": "Model posing gracefully in a vibrant orange and pink saree, set against a dark modern backdrop. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Portrait of a traditional Indian bride in vibrant red attire, showcasing cultural elegance. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2749,
@@ -4175,8 +4174,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Soft Blush",
-      "hex": "#E9C8CB"
+      "name": "Crimson Rose",
+      "hex": "#8F3A42"
     },
     {
       "name": "Muted Lavender",
@@ -4195,15 +4194,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_040,
-  "gallery": [img_040],
+  "image": img_042,
+  "gallery": [img_042],
   "id": "GG-EW-045",
   "sku": "GG-EW-045-SKU",
-  "name": "Soft Blush Traditional Festive Suit — Atelier Edition (Edition 2)",
+  "name": "Soft Blush Heritage Bridal Silk Ensemble — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Dupatta Sets",
-  "style": "Occasion",
-  "description": "indian fashion. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Festive Outfits",
+  "style": "Festive",
+  "description": "Elegant Indian bride in traditional attire posing by an old building, exuding charm and grace. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 7549,
@@ -4239,15 +4238,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_041,
-  "gallery": [img_041],
+  "image": img_043,
+  "gallery": [img_043],
   "id": "GG-EW-046",
   "sku": "GG-EW-046-SKU",
-  "name": "Soft Blush Traditional Festive Suit — Atelier Edition (Edition 2)",
+  "name": "Soft Blush Heritage Bridal Silk Ensemble — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Dupatta Sets",
-  "style": "Occasion",
-  "description": "cute indian girl. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Festive Outfits",
+  "style": "Festive",
+  "description": "indian wedding. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 8899,
@@ -4283,15 +4282,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_042,
-  "gallery": [img_042],
+  "image": img_044,
+  "gallery": [img_044],
   "id": "GG-EW-047",
   "sku": "GG-EW-047-SKU",
-  "name": "Soft Blush Draped Silk Saree — Atelier Edition (Edition 2)",
+  "name": "Soft Blush Traditional Festive Suit — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Sarees",
-  "style": "Festive",
-  "description": "A mother assists her daughter in adjusting a traditional saree, highlighting family bonds and cultural heritage. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Dupatta Sets",
+  "style": "Occasion",
+  "description": "indian marriage. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3849,
@@ -4327,15 +4326,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_043,
-  "gallery": [img_043],
+  "image": img_045,
+  "gallery": [img_045],
   "id": "GG-EW-048",
   "sku": "GG-EW-048-SKU",
-  "name": "Crimson Rose Heritage Bridal Silk Ensemble — Atelier Edition (Edition 2)",
+  "name": "Soft Blush Heritage Bridal Silk Ensemble — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
   "subcategory": "Festive Outfits",
   "style": "Festive",
-  "description": "Portrait of a traditional Indian bride in vibrant red attire, showcasing cultural elegance. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "indian wedding ceremony. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2249,
@@ -4351,8 +4350,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Crimson Rose",
-      "hex": "#8F3A42"
+      "name": "Soft Blush",
+      "hex": "#E9C8CB"
     },
     {
       "name": "Warm Champagne",
@@ -4371,15 +4370,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_044,
-  "gallery": [img_044],
+  "image": img_046,
+  "gallery": [img_046],
   "id": "GG-EW-049",
   "sku": "GG-EW-049-SKU",
-  "name": "Soft Blush Heritage Bridal Silk Ensemble — Atelier Edition (Edition 2)",
+  "name": "Soft Blush Embroidered Festive Lehenga Set — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Festive Outfits",
+  "subcategory": "Anarkali & Festive Suits",
   "style": "Festive",
-  "description": "Elegant Indian bride in traditional attire posing by an old building, exuding charm and grace. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "A beautiful Indian bride poses indoors wearing a vibrant traditional pink lehenga. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3349,
@@ -4415,15 +4414,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_045,
-  "gallery": [img_045],
+  "image": img_047,
+  "gallery": [img_047],
   "id": "GG-EW-050",
   "sku": "GG-EW-050-SKU",
-  "name": "Soft Blush Heritage Bridal Silk Ensemble — Atelier Edition (Edition 2)",
+  "name": "Crimson Rose Embroidered Festive Lehenga Set — Atelier Edition (Edition 2)",
   "category": "ethnic-wear",
-  "subcategory": "Festive Outfits",
+  "subcategory": "Anarkali & Festive Suits",
   "style": "Festive",
-  "description": "indian wedding. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Portrait of an Indian bride in a vibrant red lehenga, showcasing rich cultural heritage. Thoughtfully crafted for GirlGlow's ethnic wear edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Silk-blend & breathable weave · Dry clean recommended",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3799,
@@ -4439,8 +4438,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Soft Blush",
-      "hex": "#E9C8CB"
+      "name": "Crimson Rose",
+      "hex": "#8F3A42"
     },
     {
       "name": "Muted Lavender",
@@ -4459,8 +4458,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_054,
-  "gallery": [img_054],
+  "image": img_052,
+  "gallery": [img_052],
   "id": "GG-DR-001",
   "sku": "GG-DR-001-SKU",
   "name": "Lavender Pleated Maxi Dress",
@@ -4501,8 +4500,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_055,
-  "gallery": [img_055],
+  "image": img_053,
+  "gallery": [img_053],
   "id": "GG-DR-002",
   "sku": "GG-DR-002-SKU",
   "name": "Pearl Ivory Contemporary Modest Dress",
@@ -4543,15 +4542,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_056,
-  "gallery": [img_056],
+  "image": img_054,
+  "gallery": [img_054],
   "id": "GG-DR-003",
   "sku": "GG-DR-003-SKU",
-  "name": "Pearl Ivory Contemporary Modest Dress",
+  "name": "Pearl Ivory Flowing Maxi Dress",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
-  "style": "Daywear",
-  "description": "prom dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Maxi Dresses",
+  "style": "Occasion",
+  "description": "Full length of positive lady with long blond hair in elegant maxi dress relaxing on city street and looking at camera. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2599,
@@ -4585,15 +4584,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_057,
-  "gallery": [img_057],
+  "image": img_055,
+  "gallery": [img_055],
   "id": "GG-DR-004",
   "sku": "GG-DR-004-SKU",
-  "name": "Pearl Ivory Flowing Maxi Dress",
+  "name": "Warm Champagne Flowing Maxi Dress",
   "category": "dresses",
   "subcategory": "Maxi Dresses",
   "style": "Occasion",
-  "description": "Full length of positive lady with long blond hair in elegant maxi dress relaxing on city street and looking at camera. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Full body of young romantic lady with long foxy hair in maxi dress standing near rusty metal coil in forest and looking at camera. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3799,
@@ -4608,8 +4607,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Pearl Ivory",
-      "hex": "#F8F5F0"
+      "name": "Warm Champagne",
+      "hex": "#E8DCCB"
     },
     {
       "name": "Walnut Brown",
@@ -4627,15 +4626,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_058,
-  "gallery": [img_058],
+  "image": img_056,
+  "gallery": [img_056],
   "id": "GG-DR-005",
   "sku": "GG-DR-005-SKU",
-  "name": "Warm Champagne Flowing Maxi Dress",
+  "name": "Deep Charcoal Evening Occasion Dress",
   "category": "dresses",
-  "subcategory": "Maxi Dresses",
-  "style": "Occasion",
-  "description": "Full body of young romantic lady with long foxy hair in maxi dress standing near rusty metal coil in forest and looking at camera. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Occasion Dresses",
+  "style": "Evening",
+  "description": "Fashion model in a sparkling black evening dress during a runway show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2899,
@@ -4650,8 +4649,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Warm Champagne",
-      "hex": "#E8DCCB"
+      "name": "Deep Charcoal",
+      "hex": "#252323"
     },
     {
       "name": "Pearl Ivory",
@@ -4669,15 +4668,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_059,
-  "gallery": [img_059],
+  "image": img_057,
+  "gallery": [img_057],
   "id": "GG-DR-006",
   "sku": "GG-DR-006-SKU",
-  "name": "Deep Charcoal Evening Occasion Dress",
+  "name": "Pearl Ivory Contemporary Modest Dress",
   "category": "dresses",
-  "subcategory": "Occasion Dresses",
-  "style": "Evening",
-  "description": "Fashion model in a sparkling black evening dress during a runway show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Modest Dresses",
+  "style": "Daywear",
+  "description": "white dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2599,
@@ -4692,8 +4691,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Deep Charcoal",
-      "hex": "#252323"
+      "name": "Pearl Ivory",
+      "hex": "#F8F5F0"
     },
     {
       "name": "Warm Champagne",
@@ -4711,15 +4710,15 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_060,
-  "gallery": [img_060],
+  "image": img_058,
+  "gallery": [img_058],
   "id": "GG-DR-007",
   "sku": "GG-DR-007-SKU",
-  "name": "Pearl Ivory Contemporary Modest Dress",
+  "name": "Deep Charcoal A-Line Midi Silhouette",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
+  "subcategory": "Midi Dresses",
   "style": "Daywear",
-  "description": "white dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Fashionable black boots and midi skirt against a red backdrop in a studio setting. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2499,
@@ -4734,8 +4733,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Pearl Ivory",
-      "hex": "#F8F5F0"
+      "name": "Deep Charcoal",
+      "hex": "#252323"
     },
     {
       "name": "Soft Blush",
@@ -4753,15 +4752,15 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_061,
-  "gallery": [img_061],
+  "image": img_059,
+  "gallery": [img_059],
   "id": "GG-DR-008",
   "sku": "GG-DR-008-SKU",
-  "name": "Deep Charcoal A-Line Midi Silhouette",
+  "name": "Antique Gold Contemporary Modest Dress",
   "category": "dresses",
-  "subcategory": "Midi Dresses",
+  "subcategory": "Modest Dresses",
   "style": "Daywear",
-  "description": "Fashionable black boots and midi skirt against a red backdrop in a studio setting. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Fashion model in a yellow dress holding a straw bag, looking out a window. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 1849,
@@ -4776,8 +4775,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Deep Charcoal",
-      "hex": "#252323"
+      "name": "Antique Gold",
+      "hex": "#C9A86A"
     },
     {
       "name": "Muted Lavender",
@@ -4795,15 +4794,15 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_062,
-  "gallery": [img_062],
+  "image": img_060,
+  "gallery": [img_060],
   "id": "GG-DR-009",
   "sku": "GG-DR-009-SKU",
-  "name": "Antique Gold Contemporary Modest Dress",
+  "name": "Crimson Rose A-Line Midi Silhouette",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
+  "subcategory": "Midi Dresses",
   "style": "Daywear",
-  "description": "Fashion model in a yellow dress holding a straw bag, looking out a window. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Fashion photoshoot featuring a red polka dot midi skirt with slit. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4199,
@@ -4818,8 +4817,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Antique Gold",
-      "hex": "#C9A86A"
+      "name": "Crimson Rose",
+      "hex": "#8F3A42"
     },
     {
       "name": "Sage",
@@ -4837,15 +4836,15 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_063,
-  "gallery": [img_063],
+  "image": img_061,
+  "gallery": [img_061],
   "id": "GG-DR-010",
   "sku": "GG-DR-010-SKU",
-  "name": "Crimson Rose A-Line Midi Silhouette",
+  "name": "Crimson Rose Pleated Occasion Dress",
   "category": "dresses",
-  "subcategory": "Midi Dresses",
-  "style": "Daywear",
-  "description": "Fashion photoshoot featuring a red polka dot midi skirt with slit. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Tiered Dresses",
+  "style": "Evening",
+  "description": "Striking fashion image featuring a model in a pleated orange and red dress against a bold red background. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3099,
@@ -4879,15 +4878,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_064,
-  "gallery": [img_064],
+  "image": img_062,
+  "gallery": [img_062],
   "id": "GG-DR-011",
   "sku": "GG-DR-011-SKU",
-  "name": "Crimson Rose Pleated Occasion Dress",
+  "name": "Crimson Rose Contemporary Modest Dress",
   "category": "dresses",
-  "subcategory": "Tiered Dresses",
-  "style": "Evening",
-  "description": "Striking fashion image featuring a model in a pleated orange and red dress against a bold red background. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Modest Dresses",
+  "style": "Daywear",
+  "description": "red dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3799,
@@ -4921,15 +4920,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_065,
-  "gallery": [img_065],
+  "image": img_063,
+  "gallery": [img_063],
   "id": "GG-DR-012",
   "sku": "GG-DR-012-SKU",
-  "name": "Crimson Rose Contemporary Modest Dress",
+  "name": "Warm Champagne Contemporary Modest Dress",
   "category": "dresses",
   "subcategory": "Modest Dresses",
   "style": "Daywear",
-  "description": "red dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Graceful image of a woman&#x27;s hands in a beige flowing dress with artistic flair. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4649,
@@ -4944,12 +4943,12 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Crimson Rose",
-      "hex": "#8F3A42"
-    },
-    {
       "name": "Warm Champagne",
       "hex": "#E8DCCB"
+    },
+    {
+      "name": "Soft Blush",
+      "hex": "#E9C8CB"
     }
   ],
   "imageIsRepresentative": false,
@@ -4963,15 +4962,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_066,
-  "gallery": [img_066],
+  "image": img_064,
+  "gallery": [img_064],
   "id": "GG-DR-013",
   "sku": "GG-DR-013-SKU",
-  "name": "Warm Champagne Contemporary Modest Dress",
+  "name": "Sage Contemporary Modest Dress",
   "category": "dresses",
   "subcategory": "Modest Dresses",
   "style": "Daywear",
-  "description": "Graceful image of a woman&#x27;s hands in a beige flowing dress with artistic flair. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "A teenage girl in a green dress smiles while holding a bird of paradise flower in a lush outdoor setting. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2149,
@@ -4986,8 +4985,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Warm Champagne",
-      "hex": "#E8DCCB"
+      "name": "Sage",
+      "hex": "#AAB5A0"
     },
     {
       "name": "Soft Blush",
@@ -5005,15 +5004,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_067,
-  "gallery": [img_067],
+  "image": img_065,
+  "gallery": [img_065],
   "id": "GG-DR-014",
   "sku": "GG-DR-014-SKU",
-  "name": "Sage Contemporary Modest Dress",
+  "name": "Pearl Ivory Flowing Maxi Dress",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
-  "style": "Daywear",
-  "description": "A teenage girl in a green dress smiles while holding a bird of paradise flower in a lush outdoor setting. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Maxi Dresses",
+  "style": "Occasion",
+  "description": "Model showcasing a beautiful floral long-sleeve dress on the runway in an indoor fashion show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2749,
@@ -5028,8 +5027,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Sage",
-      "hex": "#AAB5A0"
+      "name": "Pearl Ivory",
+      "hex": "#F8F5F0"
     },
     {
       "name": "Muted Lavender",
@@ -5047,15 +5046,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_068,
-  "gallery": [img_068],
+  "image": img_066,
+  "gallery": [img_066],
   "id": "GG-DR-015",
   "sku": "GG-DR-015-SKU",
-  "name": "Pearl Ivory Flowing Maxi Dress",
+  "name": "Deep Charcoal Evening Occasion Dress",
   "category": "dresses",
-  "subcategory": "Maxi Dresses",
-  "style": "Occasion",
-  "description": "Model showcasing a beautiful floral long-sleeve dress on the runway in an indoor fashion show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Occasion Dresses",
+  "style": "Evening",
+  "description": "Model in a black dress confidently walking on the fashion runway, capturing attention. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2499,
@@ -5070,8 +5069,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Pearl Ivory",
-      "hex": "#F8F5F0"
+      "name": "Deep Charcoal",
+      "hex": "#252323"
     },
     {
       "name": "Sage",
@@ -5089,15 +5088,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_069,
-  "gallery": [img_069],
+  "image": img_067,
+  "gallery": [img_067],
   "id": "GG-DR-016",
   "sku": "GG-DR-016-SKU",
-  "name": "Deep Charcoal Evening Occasion Dress",
+  "name": "Classic Blue Evening Occasion Dress",
   "category": "dresses",
   "subcategory": "Occasion Dresses",
   "style": "Evening",
-  "description": "Model in a black dress confidently walking on the fashion runway, capturing attention. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Model in a sparkling blue dress walking confidently down the runway at a vibrant fashion show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2399,
@@ -5112,8 +5111,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Deep Charcoal",
-      "hex": "#252323"
+      "name": "Classic Blue",
+      "hex": "#4F6D8C"
     },
     {
       "name": "Walnut Brown",
@@ -5131,15 +5130,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_070,
-  "gallery": [img_070],
+  "image": img_068,
+  "gallery": [img_068],
   "id": "GG-DR-017",
   "sku": "GG-DR-017-SKU",
-  "name": "Classic Blue Evening Occasion Dress",
+  "name": "Warm Champagne Contemporary Modest Dress",
   "category": "dresses",
-  "subcategory": "Occasion Dresses",
-  "style": "Evening",
-  "description": "Model in a sparkling blue dress walking confidently down the runway at a vibrant fashion show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Modest Dresses",
+  "style": "Daywear",
+  "description": "An elegant brunette in a blue dress holding a champagne glass indoors. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2749,
@@ -5154,8 +5153,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Classic Blue",
-      "hex": "#4F6D8C"
+      "name": "Warm Champagne",
+      "hex": "#E8DCCB"
     },
     {
       "name": "Pearl Ivory",
@@ -5173,15 +5172,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_071,
-  "gallery": [img_071],
+  "image": img_069,
+  "gallery": [img_069],
   "id": "GG-DR-018",
   "sku": "GG-DR-018-SKU",
-  "name": "Warm Champagne Contemporary Modest Dress",
+  "name": "Classic Blue Evening Occasion Dress",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
-  "style": "Daywear",
-  "description": "An elegant brunette in a blue dress holding a champagne glass indoors. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Occasion Dresses",
+  "style": "Evening",
+  "description": "Glamorous black sequin dress on a hanger against a blue studio backdrop. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2899,
@@ -5196,12 +5195,12 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Warm Champagne",
-      "hex": "#E8DCCB"
+      "name": "Classic Blue",
+      "hex": "#4F6D8C"
     },
     {
-      "name": "Soft Blush",
-      "hex": "#E9C8CB"
+      "name": "Warm Champagne",
+      "hex": "#E8DCCB"
     }
   ],
   "imageIsRepresentative": false,
@@ -5215,15 +5214,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_072,
-  "gallery": [img_072],
+  "image": img_052,
+  "gallery": [img_052],
   "id": "GG-DR-019",
   "sku": "GG-DR-019-SKU",
-  "name": "Classic Blue Evening Occasion Dress",
+  "name": "Lavender Pleated Maxi Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
-  "subcategory": "Occasion Dresses",
-  "style": "Evening",
-  "description": "Glamorous black sequin dress on a hanger against a blue studio backdrop. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Maxi Dresses",
+  "style": "Occasion",
+  "description": "Modest floor-length muted lavender pleated chiffon maxi dress with long bishop sleeves. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3149,
@@ -5238,15 +5237,16 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Classic Blue",
-      "hex": "#4F6D8C"
+      "name": "Muted Lavender",
+      "hex": "#C9B9DA"
     },
     {
       "name": "Soft Blush",
       "hex": "#E9C8CB"
     }
   ],
-  "imageIsRepresentative": false,
+  "imageIsRepresentative": true,
+  "imageNote": "Representative studio view illustrating this garment category, silhouette, and tone.",
   "inStock": true,
   "stockCount": 11,
   "rating": 4.7,
@@ -5257,15 +5257,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_054,
-  "gallery": [img_054],
+  "image": img_053,
+  "gallery": [img_053],
   "id": "GG-DR-020",
   "sku": "GG-DR-020-SKU",
-  "name": "Lavender Pleated Maxi Dress — Atelier Edition (Edition 2)",
+  "name": "Pearl Ivory Contemporary Modest Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
-  "subcategory": "Maxi Dresses",
-  "style": "Occasion",
-  "description": "Modest floor-length muted lavender pleated chiffon maxi dress with long bishop sleeves. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Modest Dresses",
+  "style": "Daywear",
+  "description": "wedding dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3199,
@@ -5280,12 +5280,12 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Muted Lavender",
-      "hex": "#C9B9DA"
+      "name": "Pearl Ivory",
+      "hex": "#F8F5F0"
     },
     {
-      "name": "Sage",
-      "hex": "#AAB5A0"
+      "name": "Muted Lavender",
+      "hex": "#C9B9DA"
     }
   ],
   "imageIsRepresentative": true,
@@ -5300,15 +5300,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_055,
-  "gallery": [img_055],
+  "image": img_054,
+  "gallery": [img_054],
   "id": "GG-DR-021",
   "sku": "GG-DR-021-SKU",
-  "name": "Pearl Ivory Contemporary Modest Dress — Atelier Edition (Edition 2)",
+  "name": "Pearl Ivory Flowing Maxi Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
-  "style": "Daywear",
-  "description": "wedding dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Maxi Dresses",
+  "style": "Occasion",
+  "description": "Full length of positive lady with long blond hair in elegant maxi dress relaxing on city street and looking at camera. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4899,
@@ -5343,15 +5343,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_056,
-  "gallery": [img_056],
+  "image": img_055,
+  "gallery": [img_055],
   "id": "GG-DR-022",
   "sku": "GG-DR-022-SKU",
-  "name": "Pearl Ivory Contemporary Modest Dress — Atelier Edition (Edition 2)",
+  "name": "Warm Champagne Flowing Maxi Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
-  "style": "Daywear",
-  "description": "prom dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Maxi Dresses",
+  "style": "Occasion",
+  "description": "Full body of young romantic lady with long foxy hair in maxi dress standing near rusty metal coil in forest and looking at camera. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 1899,
@@ -5366,8 +5366,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Pearl Ivory",
-      "hex": "#F8F5F0"
+      "name": "Warm Champagne",
+      "hex": "#E8DCCB"
     },
     {
       "name": "Walnut Brown",
@@ -5386,20 +5386,63 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_057,
-  "gallery": [img_057],
+  "image": img_056,
+  "gallery": [img_056],
   "id": "GG-DR-023",
   "sku": "GG-DR-023-SKU",
-  "name": "Pearl Ivory Flowing Maxi Dress — Atelier Edition (Edition 2)",
+  "name": "Deep Charcoal Evening Occasion Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
-  "subcategory": "Maxi Dresses",
-  "style": "Occasion",
-  "description": "Full length of positive lady with long blond hair in elegant maxi dress relaxing on city street and looking at camera. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Occasion Dresses",
+  "style": "Evening",
+  "description": "Fashion model in a sparkling black evening dress during a runway show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4449,
   "originalPrice": 5399,
   "discountPercentage": 18,
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "colours": [
+    {
+      "name": "Deep Charcoal",
+      "hex": "#252323"
+    },
+    {
+      "name": "Pearl Ivory",
+      "hex": "#F8F5F0"
+    }
+  ],
+  "imageIsRepresentative": true,
+  "imageNote": "Representative studio view illustrating this garment category, silhouette, and tone.",
+  "inStock": true,
+  "stockCount": 11,
+  "rating": 4.9,
+  "reviewCount": 79,
+  "featured": false,
+  "newArrival": false,
+  "bestSeller": false,
+  "trending": false
+},
+{
+  "image": img_057,
+  "gallery": [img_057],
+  "id": "GG-DR-024",
+  "sku": "GG-DR-024-SKU",
+  "name": "Pearl Ivory Contemporary Modest Dress — Atelier Edition (Edition 2)",
+  "category": "dresses",
+  "subcategory": "Modest Dresses",
+  "style": "Daywear",
+  "description": "white dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
+  "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
+  "sellingPrice": 2299,
+  "originalPrice": 3299,
+  "discountPercentage": 30,
   "sizes": [
     "XS",
     "S",
@@ -5420,49 +5463,6 @@ export const PRODUCTS: Product[] = [
   "imageIsRepresentative": true,
   "imageNote": "Representative studio view illustrating this garment category, silhouette, and tone.",
   "inStock": true,
-  "stockCount": 11,
-  "rating": 4.9,
-  "reviewCount": 79,
-  "featured": false,
-  "newArrival": false,
-  "bestSeller": false,
-  "trending": false
-},
-{
-  "image": img_058,
-  "gallery": [img_058],
-  "id": "GG-DR-024",
-  "sku": "GG-DR-024-SKU",
-  "name": "Warm Champagne Flowing Maxi Dress — Atelier Edition (Edition 2)",
-  "category": "dresses",
-  "subcategory": "Maxi Dresses",
-  "style": "Occasion",
-  "description": "Full body of young romantic lady with long foxy hair in maxi dress standing near rusty metal coil in forest and looking at camera. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
-  "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
-  "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
-  "sellingPrice": 2299,
-  "originalPrice": 3299,
-  "discountPercentage": 30,
-  "sizes": [
-    "XS",
-    "S",
-    "M",
-    "L",
-    "XL"
-  ],
-  "colours": [
-    {
-      "name": "Warm Champagne",
-      "hex": "#E8DCCB"
-    },
-    {
-      "name": "Soft Blush",
-      "hex": "#E9C8CB"
-    }
-  ],
-  "imageIsRepresentative": true,
-  "imageNote": "Representative studio view illustrating this garment category, silhouette, and tone.",
-  "inStock": true,
   "stockCount": 25,
   "rating": 4.5,
   "reviewCount": 150,
@@ -5472,15 +5472,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_059,
-  "gallery": [img_059],
+  "image": img_058,
+  "gallery": [img_058],
   "id": "GG-DR-025",
   "sku": "GG-DR-025-SKU",
-  "name": "Deep Charcoal Evening Occasion Dress — Atelier Edition (Edition 2)",
+  "name": "Deep Charcoal A-Line Midi Silhouette — Atelier Edition (Edition 2)",
   "category": "dresses",
-  "subcategory": "Occasion Dresses",
-  "style": "Evening",
-  "description": "Fashion model in a sparkling black evening dress during a runway show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Midi Dresses",
+  "style": "Daywear",
+  "description": "Fashionable black boots and midi skirt against a red backdrop in a studio setting. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4199,
@@ -5515,15 +5515,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_060,
-  "gallery": [img_060],
+  "image": img_059,
+  "gallery": [img_059],
   "id": "GG-DR-026",
   "sku": "GG-DR-026-SKU",
-  "name": "Pearl Ivory Contemporary Modest Dress — Atelier Edition (Edition 2)",
+  "name": "Antique Gold Contemporary Modest Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
   "subcategory": "Modest Dresses",
   "style": "Daywear",
-  "description": "white dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Fashion model in a yellow dress holding a straw bag, looking out a window. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4699,
@@ -5538,8 +5538,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Pearl Ivory",
-      "hex": "#F8F5F0"
+      "name": "Antique Gold",
+      "hex": "#C9A86A"
     },
     {
       "name": "Muted Lavender",
@@ -5558,15 +5558,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_061,
-  "gallery": [img_061],
+  "image": img_060,
+  "gallery": [img_060],
   "id": "GG-DR-027",
   "sku": "GG-DR-027-SKU",
-  "name": "Deep Charcoal A-Line Midi Silhouette — Atelier Edition (Edition 2)",
+  "name": "Crimson Rose A-Line Midi Silhouette — Atelier Edition (Edition 2)",
   "category": "dresses",
   "subcategory": "Midi Dresses",
   "style": "Daywear",
-  "description": "Fashionable black boots and midi skirt against a red backdrop in a studio setting. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Fashion photoshoot featuring a red polka dot midi skirt with slit. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3499,
@@ -5581,8 +5581,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Deep Charcoal",
-      "hex": "#252323"
+      "name": "Crimson Rose",
+      "hex": "#8F3A42"
     },
     {
       "name": "Sage",
@@ -5601,15 +5601,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_062,
-  "gallery": [img_062],
+  "image": img_061,
+  "gallery": [img_061],
   "id": "GG-DR-028",
   "sku": "GG-DR-028-SKU",
-  "name": "Antique Gold Contemporary Modest Dress — Atelier Edition (Edition 2)",
+  "name": "Crimson Rose Pleated Occasion Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
-  "style": "Daywear",
-  "description": "Fashion model in a yellow dress holding a straw bag, looking out a window. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Tiered Dresses",
+  "style": "Evening",
+  "description": "Striking fashion image featuring a model in a pleated orange and red dress against a bold red background. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2199,
@@ -5624,8 +5624,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Antique Gold",
-      "hex": "#C9A86A"
+      "name": "Crimson Rose",
+      "hex": "#8F3A42"
     },
     {
       "name": "Walnut Brown",
@@ -5644,15 +5644,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_063,
-  "gallery": [img_063],
+  "image": img_062,
+  "gallery": [img_062],
   "id": "GG-DR-029",
   "sku": "GG-DR-029-SKU",
-  "name": "Crimson Rose A-Line Midi Silhouette — Atelier Edition (Edition 2)",
+  "name": "Crimson Rose Contemporary Modest Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
-  "subcategory": "Midi Dresses",
+  "subcategory": "Modest Dresses",
   "style": "Daywear",
-  "description": "Fashion photoshoot featuring a red polka dot midi skirt with slit. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "red dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3099,
@@ -5687,15 +5687,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_064,
-  "gallery": [img_064],
+  "image": img_063,
+  "gallery": [img_063],
   "id": "GG-DR-030",
   "sku": "GG-DR-030-SKU",
-  "name": "Crimson Rose Pleated Occasion Dress — Atelier Edition (Edition 2)",
+  "name": "Warm Champagne Contemporary Modest Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
-  "subcategory": "Tiered Dresses",
-  "style": "Evening",
-  "description": "Striking fashion image featuring a model in a pleated orange and red dress against a bold red background. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Modest Dresses",
+  "style": "Daywear",
+  "description": "Graceful image of a woman&#x27;s hands in a beige flowing dress with artistic flair. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 1899,
@@ -5710,12 +5710,12 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Crimson Rose",
-      "hex": "#8F3A42"
-    },
-    {
       "name": "Warm Champagne",
       "hex": "#E8DCCB"
+    },
+    {
+      "name": "Soft Blush",
+      "hex": "#E9C8CB"
     }
   ],
   "imageIsRepresentative": true,
@@ -5730,15 +5730,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_065,
-  "gallery": [img_065],
+  "image": img_064,
+  "gallery": [img_064],
   "id": "GG-DR-031",
   "sku": "GG-DR-031-SKU",
-  "name": "Crimson Rose Contemporary Modest Dress — Atelier Edition (Edition 2)",
+  "name": "Sage Contemporary Modest Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
   "subcategory": "Modest Dresses",
   "style": "Daywear",
-  "description": "red dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "A teenage girl in a green dress smiles while holding a bird of paradise flower in a lush outdoor setting. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2099,
@@ -5753,8 +5753,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Crimson Rose",
-      "hex": "#8F3A42"
+      "name": "Sage",
+      "hex": "#AAB5A0"
     },
     {
       "name": "Soft Blush",
@@ -5773,15 +5773,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_066,
-  "gallery": [img_066],
+  "image": img_065,
+  "gallery": [img_065],
   "id": "GG-DR-032",
   "sku": "GG-DR-032-SKU",
-  "name": "Warm Champagne Contemporary Modest Dress — Atelier Edition (Edition 2)",
+  "name": "Pearl Ivory Flowing Maxi Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
-  "style": "Daywear",
-  "description": "Graceful image of a woman&#x27;s hands in a beige flowing dress with artistic flair. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Maxi Dresses",
+  "style": "Occasion",
+  "description": "Model showcasing a beautiful floral long-sleeve dress on the runway in an indoor fashion show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3699,
@@ -5796,8 +5796,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Warm Champagne",
-      "hex": "#E8DCCB"
+      "name": "Pearl Ivory",
+      "hex": "#F8F5F0"
     },
     {
       "name": "Muted Lavender",
@@ -5816,15 +5816,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_067,
-  "gallery": [img_067],
+  "image": img_066,
+  "gallery": [img_066],
   "id": "GG-DR-033",
   "sku": "GG-DR-033-SKU",
-  "name": "Sage Contemporary Modest Dress — Atelier Edition (Edition 2)",
+  "name": "Deep Charcoal Evening Occasion Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
-  "style": "Daywear",
-  "description": "A teenage girl in a green dress smiles while holding a bird of paradise flower in a lush outdoor setting. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Occasion Dresses",
+  "style": "Evening",
+  "description": "Model in a black dress confidently walking on the fashion runway, capturing attention. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 4049,
@@ -5839,12 +5839,12 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Sage",
-      "hex": "#AAB5A0"
+      "name": "Deep Charcoal",
+      "hex": "#252323"
     },
     {
-      "name": "Walnut Brown",
-      "hex": "#705747"
+      "name": "Sage",
+      "hex": "#AAB5A0"
     }
   ],
   "imageIsRepresentative": true,
@@ -5859,15 +5859,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_068,
-  "gallery": [img_068],
+  "image": img_067,
+  "gallery": [img_067],
   "id": "GG-DR-034",
   "sku": "GG-DR-034-SKU",
-  "name": "Pearl Ivory Flowing Maxi Dress — Atelier Edition (Edition 2)",
+  "name": "Classic Blue Evening Occasion Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
-  "subcategory": "Maxi Dresses",
-  "style": "Occasion",
-  "description": "Model showcasing a beautiful floral long-sleeve dress on the runway in an indoor fashion show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Occasion Dresses",
+  "style": "Evening",
+  "description": "Model in a sparkling blue dress walking confidently down the runway at a vibrant fashion show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 1449,
@@ -5882,8 +5882,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Pearl Ivory",
-      "hex": "#F8F5F0"
+      "name": "Classic Blue",
+      "hex": "#4F6D8C"
     },
     {
       "name": "Walnut Brown",
@@ -5902,15 +5902,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_069,
-  "gallery": [img_069],
+  "image": img_068,
+  "gallery": [img_068],
   "id": "GG-DR-035",
   "sku": "GG-DR-035-SKU",
-  "name": "Deep Charcoal Evening Occasion Dress — Atelier Edition (Edition 2)",
+  "name": "Warm Champagne Contemporary Modest Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
-  "subcategory": "Occasion Dresses",
-  "style": "Evening",
-  "description": "Model in a black dress confidently walking on the fashion runway, capturing attention. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Modest Dresses",
+  "style": "Daywear",
+  "description": "An elegant brunette in a blue dress holding a champagne glass indoors. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3149,
@@ -5925,8 +5925,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Deep Charcoal",
-      "hex": "#252323"
+      "name": "Warm Champagne",
+      "hex": "#E8DCCB"
     },
     {
       "name": "Pearl Ivory",
@@ -5945,15 +5945,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_070,
-  "gallery": [img_070],
+  "image": img_069,
+  "gallery": [img_069],
   "id": "GG-DR-036",
   "sku": "GG-DR-036-SKU",
   "name": "Classic Blue Evening Occasion Dress — Atelier Edition (Edition 2)",
   "category": "dresses",
   "subcategory": "Occasion Dresses",
   "style": "Evening",
-  "description": "Model in a sparkling blue dress walking confidently down the runway at a vibrant fashion show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Glamorous black sequin dress on a hanger against a blue studio backdrop. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 5299,
@@ -5988,15 +5988,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_071,
-  "gallery": [img_071],
+  "image": img_052,
+  "gallery": [img_052],
   "id": "GG-DR-037",
   "sku": "GG-DR-037-SKU",
-  "name": "Warm Champagne Contemporary Modest Dress — Atelier Edition (Edition 2)",
+  "name": "Lavender Pleated Maxi Dress — Signature Weave (Edition 3)",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
-  "style": "Daywear",
-  "description": "An elegant brunette in a blue dress holding a champagne glass indoors. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Maxi Dresses",
+  "style": "Occasion",
+  "description": "Modest floor-length muted lavender pleated chiffon maxi dress with long bishop sleeves. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3699,
@@ -6011,8 +6011,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Warm Champagne",
-      "hex": "#E8DCCB"
+      "name": "Muted Lavender",
+      "hex": "#C9B9DA"
     },
     {
       "name": "Soft Blush",
@@ -6031,15 +6031,15 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_072,
-  "gallery": [img_072],
+  "image": img_053,
+  "gallery": [img_053],
   "id": "GG-DR-038",
   "sku": "GG-DR-038-SKU",
-  "name": "Classic Blue Evening Occasion Dress — Atelier Edition (Edition 2)",
+  "name": "Pearl Ivory Contemporary Modest Dress — Signature Weave (Edition 3)",
   "category": "dresses",
-  "subcategory": "Occasion Dresses",
-  "style": "Evening",
-  "description": "Glamorous black sequin dress on a hanger against a blue studio backdrop. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Modest Dresses",
+  "style": "Daywear",
+  "description": "wedding dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3199,
@@ -6054,8 +6054,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Classic Blue",
-      "hex": "#4F6D8C"
+      "name": "Pearl Ivory",
+      "hex": "#F8F5F0"
     },
     {
       "name": "Muted Lavender",
@@ -6078,11 +6078,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_054],
   "id": "GG-DR-039",
   "sku": "GG-DR-039-SKU",
-  "name": "Lavender Pleated Maxi Dress — Signature Weave (Edition 3)",
+  "name": "Pearl Ivory Flowing Maxi Dress — Signature Weave (Edition 3)",
   "category": "dresses",
   "subcategory": "Maxi Dresses",
   "style": "Occasion",
-  "description": "Modest floor-length muted lavender pleated chiffon maxi dress with long bishop sleeves. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Full length of positive lady with long blond hair in elegant maxi dress relaxing on city street and looking at camera. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 1999,
@@ -6097,8 +6097,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Muted Lavender",
-      "hex": "#C9B9DA"
+      "name": "Pearl Ivory",
+      "hex": "#F8F5F0"
     },
     {
       "name": "Sage",
@@ -6121,11 +6121,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_055],
   "id": "GG-DR-040",
   "sku": "GG-DR-040-SKU",
-  "name": "Pearl Ivory Contemporary Modest Dress — Signature Weave (Edition 3)",
+  "name": "Warm Champagne Flowing Maxi Dress — Signature Weave (Edition 3)",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
-  "style": "Daywear",
-  "description": "wedding dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Maxi Dresses",
+  "style": "Occasion",
+  "description": "Full body of young romantic lady with long foxy hair in maxi dress standing near rusty metal coil in forest and looking at camera. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3349,
@@ -6140,8 +6140,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Pearl Ivory",
-      "hex": "#F8F5F0"
+      "name": "Warm Champagne",
+      "hex": "#E8DCCB"
     },
     {
       "name": "Walnut Brown",
@@ -6164,11 +6164,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_056],
   "id": "GG-DR-041",
   "sku": "GG-DR-041-SKU",
-  "name": "Pearl Ivory Contemporary Modest Dress — Signature Weave (Edition 3)",
+  "name": "Deep Charcoal Evening Occasion Dress — Signature Weave (Edition 3)",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
-  "style": "Daywear",
-  "description": "prom dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Occasion Dresses",
+  "style": "Evening",
+  "description": "Fashion model in a sparkling black evening dress during a runway show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2999,
@@ -6183,12 +6183,12 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Pearl Ivory",
-      "hex": "#F8F5F0"
+      "name": "Deep Charcoal",
+      "hex": "#252323"
     },
     {
-      "name": "Warm Champagne",
-      "hex": "#E8DCCB"
+      "name": "Pearl Ivory",
+      "hex": "#F8F5F0"
     }
   ],
   "imageIsRepresentative": true,
@@ -6207,11 +6207,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_057],
   "id": "GG-DR-042",
   "sku": "GG-DR-042-SKU",
-  "name": "Pearl Ivory Flowing Maxi Dress — Signature Weave (Edition 3)",
+  "name": "Pearl Ivory Contemporary Modest Dress — Signature Weave (Edition 3)",
   "category": "dresses",
-  "subcategory": "Maxi Dresses",
-  "style": "Occasion",
-  "description": "Full length of positive lady with long blond hair in elegant maxi dress relaxing on city street and looking at camera. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Modest Dresses",
+  "style": "Daywear",
+  "description": "white dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2899,
@@ -6250,11 +6250,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_058],
   "id": "GG-DR-043",
   "sku": "GG-DR-043-SKU",
-  "name": "Warm Champagne Flowing Maxi Dress — Signature Weave (Edition 3)",
+  "name": "Deep Charcoal A-Line Midi Silhouette — Signature Weave (Edition 3)",
   "category": "dresses",
-  "subcategory": "Maxi Dresses",
-  "style": "Occasion",
-  "description": "Full body of young romantic lady with long foxy hair in maxi dress standing near rusty metal coil in forest and looking at camera. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Midi Dresses",
+  "style": "Daywear",
+  "description": "Fashionable black boots and midi skirt against a red backdrop in a studio setting. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2599,
@@ -6269,8 +6269,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Warm Champagne",
-      "hex": "#E8DCCB"
+      "name": "Deep Charcoal",
+      "hex": "#252323"
     },
     {
       "name": "Soft Blush",
@@ -6293,11 +6293,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_059],
   "id": "GG-DR-044",
   "sku": "GG-DR-044-SKU",
-  "name": "Deep Charcoal Evening Occasion Dress — Signature Weave (Edition 3)",
+  "name": "Antique Gold Contemporary Modest Dress — Signature Weave (Edition 3)",
   "category": "dresses",
-  "subcategory": "Occasion Dresses",
-  "style": "Evening",
-  "description": "Fashion model in a sparkling black evening dress during a runway show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Modest Dresses",
+  "style": "Daywear",
+  "description": "Fashion model in a yellow dress holding a straw bag, looking out a window. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3549,
@@ -6312,8 +6312,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Deep Charcoal",
-      "hex": "#252323"
+      "name": "Antique Gold",
+      "hex": "#C9A86A"
     },
     {
       "name": "Muted Lavender",
@@ -6336,11 +6336,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_060],
   "id": "GG-DR-045",
   "sku": "GG-DR-045-SKU",
-  "name": "Pearl Ivory Contemporary Modest Dress — Signature Weave (Edition 3)",
+  "name": "Crimson Rose A-Line Midi Silhouette — Signature Weave (Edition 3)",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
+  "subcategory": "Midi Dresses",
   "style": "Daywear",
-  "description": "white dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Fashion photoshoot featuring a red polka dot midi skirt with slit. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 2749,
@@ -6355,8 +6355,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Pearl Ivory",
-      "hex": "#F8F5F0"
+      "name": "Crimson Rose",
+      "hex": "#8F3A42"
     },
     {
       "name": "Sage",
@@ -6379,11 +6379,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_061],
   "id": "GG-DR-046",
   "sku": "GG-DR-046-SKU",
-  "name": "Deep Charcoal A-Line Midi Silhouette — Signature Weave (Edition 3)",
+  "name": "Crimson Rose Pleated Occasion Dress — Signature Weave (Edition 3)",
   "category": "dresses",
-  "subcategory": "Midi Dresses",
-  "style": "Daywear",
-  "description": "Fashionable black boots and midi skirt against a red backdrop in a studio setting. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Tiered Dresses",
+  "style": "Evening",
+  "description": "Striking fashion image featuring a model in a pleated orange and red dress against a bold red background. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3399,
@@ -6398,8 +6398,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Deep Charcoal",
-      "hex": "#252323"
+      "name": "Crimson Rose",
+      "hex": "#8F3A42"
     },
     {
       "name": "Walnut Brown",
@@ -6422,11 +6422,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_062],
   "id": "GG-DR-047",
   "sku": "GG-DR-047-SKU",
-  "name": "Antique Gold Contemporary Modest Dress — Signature Weave (Edition 3)",
+  "name": "Crimson Rose Contemporary Modest Dress — Signature Weave (Edition 3)",
   "category": "dresses",
   "subcategory": "Modest Dresses",
   "style": "Daywear",
-  "description": "Fashion model in a yellow dress holding a straw bag, looking out a window. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "red dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 1399,
@@ -6441,8 +6441,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Antique Gold",
-      "hex": "#C9A86A"
+      "name": "Crimson Rose",
+      "hex": "#8F3A42"
     },
     {
       "name": "Pearl Ivory",
@@ -6465,11 +6465,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_063],
   "id": "GG-DR-048",
   "sku": "GG-DR-048-SKU",
-  "name": "Crimson Rose A-Line Midi Silhouette — Signature Weave (Edition 3)",
+  "name": "Warm Champagne Contemporary Modest Dress — Signature Weave (Edition 3)",
   "category": "dresses",
-  "subcategory": "Midi Dresses",
+  "subcategory": "Modest Dresses",
   "style": "Daywear",
-  "description": "Fashion photoshoot featuring a red polka dot midi skirt with slit. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "description": "Graceful image of a woman&#x27;s hands in a beige flowing dress with artistic flair. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3499,
@@ -6484,12 +6484,12 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Crimson Rose",
-      "hex": "#8F3A42"
-    },
-    {
       "name": "Warm Champagne",
       "hex": "#E8DCCB"
+    },
+    {
+      "name": "Soft Blush",
+      "hex": "#E9C8CB"
     }
   ],
   "imageIsRepresentative": true,
@@ -6508,11 +6508,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_064],
   "id": "GG-DR-049",
   "sku": "GG-DR-049-SKU",
-  "name": "Crimson Rose Pleated Occasion Dress — Signature Weave (Edition 3)",
+  "name": "Sage Contemporary Modest Dress — Signature Weave (Edition 3)",
   "category": "dresses",
-  "subcategory": "Tiered Dresses",
-  "style": "Evening",
-  "description": "Striking fashion image featuring a model in a pleated orange and red dress against a bold red background. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Modest Dresses",
+  "style": "Daywear",
+  "description": "A teenage girl in a green dress smiles while holding a bird of paradise flower in a lush outdoor setting. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3749,
@@ -6527,8 +6527,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Crimson Rose",
-      "hex": "#8F3A42"
+      "name": "Sage",
+      "hex": "#AAB5A0"
     },
     {
       "name": "Soft Blush",
@@ -6551,11 +6551,11 @@ export const PRODUCTS: Product[] = [
   "gallery": [img_065],
   "id": "GG-DR-050",
   "sku": "GG-DR-050-SKU",
-  "name": "Crimson Rose Contemporary Modest Dress — Signature Weave (Edition 3)",
+  "name": "Pearl Ivory Flowing Maxi Dress — Signature Weave (Edition 3)",
   "category": "dresses",
-  "subcategory": "Modest Dresses",
-  "style": "Daywear",
-  "description": "red dress. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
+  "subcategory": "Maxi Dresses",
+  "style": "Occasion",
+  "description": "Model showcasing a beautiful floral long-sleeve dress on the runway in an indoor fashion show. Thoughtfully crafted for GirlGlow's dresses edit with balanced proportions, refined finishing, and effortless wearability.",
   "fabricCare": "Breathable tailored natural blend · Gentle hand or machine wash",
   "fitNotes": "True-to-size modest contemporary cut designed for graceful drape",
   "sellingPrice": 3399,
@@ -6570,8 +6570,8 @@ export const PRODUCTS: Product[] = [
   ],
   "colours": [
     {
-      "name": "Crimson Rose",
-      "hex": "#8F3A42"
+      "name": "Pearl Ivory",
+      "hex": "#F8F5F0"
     },
     {
       "name": "Muted Lavender",
@@ -6590,8 +6590,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_073,
-  "gallery": [img_073],
+  "image": img_070,
+  "gallery": [img_070],
   "id": "GG-TP-001",
   "sku": "GG-TP-001-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt",
@@ -6632,8 +6632,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_074,
-  "gallery": [img_074],
+  "image": img_071,
+  "gallery": [img_071],
   "id": "GG-TP-002",
   "sku": "GG-TP-002-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt",
@@ -6674,8 +6674,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_075,
-  "gallery": [img_075],
+  "image": img_072,
+  "gallery": [img_072],
   "id": "GG-TP-003",
   "sku": "GG-TP-003-SKU",
   "name": "Classic Blue Silk Button Blouse",
@@ -6716,8 +6716,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_076,
-  "gallery": [img_076],
+  "image": img_073,
+  "gallery": [img_073],
   "id": "GG-TP-004",
   "sku": "GG-TP-004-SKU",
   "name": "Deep Charcoal Silk Button Blouse",
@@ -6758,8 +6758,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_077,
-  "gallery": [img_077],
+  "image": img_074,
+  "gallery": [img_074],
   "id": "GG-TP-005",
   "sku": "GG-TP-005-SKU",
   "name": "Pearl Ivory Tailored Crepe Blouse",
@@ -6800,8 +6800,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_078,
-  "gallery": [img_078],
+  "image": img_075,
+  "gallery": [img_075],
   "id": "GG-TP-006",
   "sku": "GG-TP-006-SKU",
   "name": "Classic Blue Tailored Crepe Blouse",
@@ -6842,8 +6842,8 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_079,
-  "gallery": [img_079],
+  "image": img_076,
+  "gallery": [img_076],
   "id": "GG-TP-007",
   "sku": "GG-TP-007-SKU",
   "name": "Pearl Ivory Soft Knit Pullover Top",
@@ -6884,8 +6884,8 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_080,
-  "gallery": [img_080],
+  "image": img_077,
+  "gallery": [img_077],
   "id": "GG-TP-008",
   "sku": "GG-TP-008-SKU",
   "name": "Pearl Ivory Soft Knit Pullover Top",
@@ -6926,8 +6926,8 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_081,
-  "gallery": [img_081],
+  "image": img_078,
+  "gallery": [img_078],
   "id": "GG-TP-009",
   "sku": "GG-TP-009-SKU",
   "name": "Soft Blush Cable-Knit Button Cardigan",
@@ -6968,8 +6968,8 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_082,
-  "gallery": [img_082],
+  "image": img_079,
+  "gallery": [img_079],
   "id": "GG-TP-010",
   "sku": "GG-TP-010-SKU",
   "name": "Pearl Ivory Soft Knit Pullover Top",
@@ -7010,8 +7010,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_083,
-  "gallery": [img_083],
+  "image": img_080,
+  "gallery": [img_080],
   "id": "GG-TP-011",
   "sku": "GG-TP-011-SKU",
   "name": "Pearl Ivory Soft Knit Pullover Top",
@@ -7052,8 +7052,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_084,
-  "gallery": [img_084],
+  "image": img_081,
+  "gallery": [img_081],
   "id": "GG-TP-012",
   "sku": "GG-TP-012-SKU",
   "name": "Pearl Ivory Soft Knit Pullover Top",
@@ -7094,8 +7094,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_085,
-  "gallery": [img_085],
+  "image": img_082,
+  "gallery": [img_082],
   "id": "GG-TP-013",
   "sku": "GG-TP-013-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt",
@@ -7136,8 +7136,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_086,
-  "gallery": [img_086],
+  "image": img_083,
+  "gallery": [img_083],
   "id": "GG-TP-014",
   "sku": "GG-TP-014-SKU",
   "name": "Sage Relaxed Cotton Shirt",
@@ -7178,8 +7178,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_087,
-  "gallery": [img_087],
+  "image": img_084,
+  "gallery": [img_084],
   "id": "GG-TP-015",
   "sku": "GG-TP-015-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt",
@@ -7220,8 +7220,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_088,
-  "gallery": [img_088],
+  "image": img_085,
+  "gallery": [img_085],
   "id": "GG-TP-016",
   "sku": "GG-TP-016-SKU",
   "name": "Pearl Ivory Striped Cotton Tailored Shirt",
@@ -7262,8 +7262,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_089,
-  "gallery": [img_089],
+  "image": img_086,
+  "gallery": [img_086],
   "id": "GG-TP-017",
   "sku": "GG-TP-017-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt",
@@ -7304,8 +7304,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_090,
-  "gallery": [img_090],
+  "image": img_087,
+  "gallery": [img_087],
   "id": "GG-TP-018",
   "sku": "GG-TP-018-SKU",
   "name": "Pearl Ivory Striped Cotton Tailored Shirt",
@@ -7346,8 +7346,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_091,
-  "gallery": [img_091],
+  "image": img_088,
+  "gallery": [img_088],
   "id": "GG-TP-019",
   "sku": "GG-TP-019-SKU",
   "name": "Sage Relaxed Cotton Shirt",
@@ -7388,8 +7388,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_092,
-  "gallery": [img_092],
+  "image": img_089,
+  "gallery": [img_089],
   "id": "GG-TP-020",
   "sku": "GG-TP-020-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt",
@@ -7430,8 +7430,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_093,
-  "gallery": [img_093],
+  "image": img_090,
+  "gallery": [img_090],
   "id": "GG-TP-021",
   "sku": "GG-TP-021-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt",
@@ -7472,8 +7472,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_094,
-  "gallery": [img_094],
+  "image": img_091,
+  "gallery": [img_091],
   "id": "GG-TP-022",
   "sku": "GG-TP-022-SKU",
   "name": "Sage Relaxed Cotton Shirt",
@@ -7514,8 +7514,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_095,
-  "gallery": [img_095],
+  "image": img_092,
+  "gallery": [img_092],
   "id": "GG-TP-023",
   "sku": "GG-TP-023-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt",
@@ -7556,8 +7556,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_073,
-  "gallery": [img_073],
+  "image": img_070,
+  "gallery": [img_070],
   "id": "GG-TP-024",
   "sku": "GG-TP-024-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt — Atelier Edition (Edition 2)",
@@ -7599,8 +7599,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_074,
-  "gallery": [img_074],
+  "image": img_071,
+  "gallery": [img_071],
   "id": "GG-TP-025",
   "sku": "GG-TP-025-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt — Atelier Edition (Edition 2)",
@@ -7642,8 +7642,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_075,
-  "gallery": [img_075],
+  "image": img_072,
+  "gallery": [img_072],
   "id": "GG-TP-026",
   "sku": "GG-TP-026-SKU",
   "name": "Classic Blue Silk Button Blouse — Atelier Edition (Edition 2)",
@@ -7685,8 +7685,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_076,
-  "gallery": [img_076],
+  "image": img_073,
+  "gallery": [img_073],
   "id": "GG-TP-027",
   "sku": "GG-TP-027-SKU",
   "name": "Deep Charcoal Silk Button Blouse — Atelier Edition (Edition 2)",
@@ -7728,8 +7728,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_077,
-  "gallery": [img_077],
+  "image": img_074,
+  "gallery": [img_074],
   "id": "GG-TP-028",
   "sku": "GG-TP-028-SKU",
   "name": "Pearl Ivory Tailored Crepe Blouse — Atelier Edition (Edition 2)",
@@ -7771,8 +7771,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_078,
-  "gallery": [img_078],
+  "image": img_075,
+  "gallery": [img_075],
   "id": "GG-TP-029",
   "sku": "GG-TP-029-SKU",
   "name": "Classic Blue Tailored Crepe Blouse — Atelier Edition (Edition 2)",
@@ -7814,8 +7814,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_079,
-  "gallery": [img_079],
+  "image": img_076,
+  "gallery": [img_076],
   "id": "GG-TP-030",
   "sku": "GG-TP-030-SKU",
   "name": "Pearl Ivory Soft Knit Pullover Top — Atelier Edition (Edition 2)",
@@ -7857,8 +7857,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_080,
-  "gallery": [img_080],
+  "image": img_077,
+  "gallery": [img_077],
   "id": "GG-TP-031",
   "sku": "GG-TP-031-SKU",
   "name": "Pearl Ivory Soft Knit Pullover Top — Atelier Edition (Edition 2)",
@@ -7900,8 +7900,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_081,
-  "gallery": [img_081],
+  "image": img_078,
+  "gallery": [img_078],
   "id": "GG-TP-032",
   "sku": "GG-TP-032-SKU",
   "name": "Soft Blush Cable-Knit Button Cardigan — Atelier Edition (Edition 2)",
@@ -7943,8 +7943,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_082,
-  "gallery": [img_082],
+  "image": img_079,
+  "gallery": [img_079],
   "id": "GG-TP-033",
   "sku": "GG-TP-033-SKU",
   "name": "Pearl Ivory Soft Knit Pullover Top — Atelier Edition (Edition 2)",
@@ -7986,8 +7986,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_083,
-  "gallery": [img_083],
+  "image": img_080,
+  "gallery": [img_080],
   "id": "GG-TP-034",
   "sku": "GG-TP-034-SKU",
   "name": "Pearl Ivory Soft Knit Pullover Top — Atelier Edition (Edition 2)",
@@ -8029,8 +8029,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_084,
-  "gallery": [img_084],
+  "image": img_081,
+  "gallery": [img_081],
   "id": "GG-TP-035",
   "sku": "GG-TP-035-SKU",
   "name": "Pearl Ivory Soft Knit Pullover Top — Atelier Edition (Edition 2)",
@@ -8072,8 +8072,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_085,
-  "gallery": [img_085],
+  "image": img_082,
+  "gallery": [img_082],
   "id": "GG-TP-036",
   "sku": "GG-TP-036-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt — Atelier Edition (Edition 2)",
@@ -8115,8 +8115,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_086,
-  "gallery": [img_086],
+  "image": img_083,
+  "gallery": [img_083],
   "id": "GG-TP-037",
   "sku": "GG-TP-037-SKU",
   "name": "Sage Relaxed Cotton Shirt — Atelier Edition (Edition 2)",
@@ -8158,8 +8158,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_087,
-  "gallery": [img_087],
+  "image": img_084,
+  "gallery": [img_084],
   "id": "GG-TP-038",
   "sku": "GG-TP-038-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt — Atelier Edition (Edition 2)",
@@ -8201,8 +8201,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_088,
-  "gallery": [img_088],
+  "image": img_085,
+  "gallery": [img_085],
   "id": "GG-TP-039",
   "sku": "GG-TP-039-SKU",
   "name": "Pearl Ivory Striped Cotton Tailored Shirt — Atelier Edition (Edition 2)",
@@ -8244,8 +8244,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_089,
-  "gallery": [img_089],
+  "image": img_086,
+  "gallery": [img_086],
   "id": "GG-TP-040",
   "sku": "GG-TP-040-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt — Atelier Edition (Edition 2)",
@@ -8287,8 +8287,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_090,
-  "gallery": [img_090],
+  "image": img_087,
+  "gallery": [img_087],
   "id": "GG-TP-041",
   "sku": "GG-TP-041-SKU",
   "name": "Pearl Ivory Striped Cotton Tailored Shirt — Atelier Edition (Edition 2)",
@@ -8330,8 +8330,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_091,
-  "gallery": [img_091],
+  "image": img_088,
+  "gallery": [img_088],
   "id": "GG-TP-042",
   "sku": "GG-TP-042-SKU",
   "name": "Sage Relaxed Cotton Shirt — Atelier Edition (Edition 2)",
@@ -8373,8 +8373,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_092,
-  "gallery": [img_092],
+  "image": img_089,
+  "gallery": [img_089],
   "id": "GG-TP-043",
   "sku": "GG-TP-043-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt — Atelier Edition (Edition 2)",
@@ -8416,8 +8416,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_093,
-  "gallery": [img_093],
+  "image": img_090,
+  "gallery": [img_090],
   "id": "GG-TP-044",
   "sku": "GG-TP-044-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt — Atelier Edition (Edition 2)",
@@ -8459,8 +8459,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_094,
-  "gallery": [img_094],
+  "image": img_091,
+  "gallery": [img_091],
   "id": "GG-TP-045",
   "sku": "GG-TP-045-SKU",
   "name": "Sage Relaxed Cotton Shirt — Atelier Edition (Edition 2)",
@@ -8502,8 +8502,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_095,
-  "gallery": [img_095],
+  "image": img_092,
+  "gallery": [img_092],
   "id": "GG-TP-046",
   "sku": "GG-TP-046-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt — Atelier Edition (Edition 2)",
@@ -8545,8 +8545,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_073,
-  "gallery": [img_073],
+  "image": img_070,
+  "gallery": [img_070],
   "id": "GG-TP-047",
   "sku": "GG-TP-047-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt — Signature Weave (Edition 3)",
@@ -8588,8 +8588,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_074,
-  "gallery": [img_074],
+  "image": img_071,
+  "gallery": [img_071],
   "id": "GG-TP-048",
   "sku": "GG-TP-048-SKU",
   "name": "Pearl Ivory Relaxed Cotton Shirt — Signature Weave (Edition 3)",
@@ -8631,8 +8631,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_075,
-  "gallery": [img_075],
+  "image": img_072,
+  "gallery": [img_072],
   "id": "GG-TP-049",
   "sku": "GG-TP-049-SKU",
   "name": "Classic Blue Silk Button Blouse — Signature Weave (Edition 3)",
@@ -8674,8 +8674,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_076,
-  "gallery": [img_076],
+  "image": img_073,
+  "gallery": [img_073],
   "id": "GG-TP-050",
   "sku": "GG-TP-050-SKU",
   "name": "Deep Charcoal Silk Button Blouse — Signature Weave (Edition 3)",
@@ -8717,8 +8717,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_096,
-  "gallery": [img_096],
+  "image": img_093,
+  "gallery": [img_093],
   "id": "GG-DN-001",
   "sku": "GG-DN-001-SKU",
   "name": "Classic Straight-Fit Blue Denim",
@@ -8759,8 +8759,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_097,
-  "gallery": [img_097],
+  "image": img_094,
+  "gallery": [img_094],
   "id": "GG-DN-002",
   "sku": "GG-DN-002-SKU",
   "name": "Classic Blue Washed Denim Jacket",
@@ -8801,8 +8801,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_098,
-  "gallery": [img_098],
+  "image": img_095,
+  "gallery": [img_095],
   "id": "GG-DN-003",
   "sku": "GG-DN-003-SKU",
   "name": "Classic Blue Washed Denim Jacket",
@@ -8843,8 +8843,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_099,
-  "gallery": [img_099],
+  "image": img_096,
+  "gallery": [img_096],
   "id": "GG-DN-004",
   "sku": "GG-DN-004-SKU",
   "name": "Pearl Ivory High-Rise Straight Denim",
@@ -8885,8 +8885,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_100,
-  "gallery": [img_100],
+  "image": img_097,
+  "gallery": [img_097],
   "id": "GG-DN-005",
   "sku": "GG-DN-005-SKU",
   "name": "Classic Blue High-Rise Straight Denim",
@@ -8927,8 +8927,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_101,
-  "gallery": [img_101],
+  "image": img_098,
+  "gallery": [img_098],
   "id": "GG-DN-006",
   "sku": "GG-DN-006-SKU",
   "name": "Classic Blue High-Rise Straight Denim",
@@ -8969,8 +8969,8 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_102,
-  "gallery": [img_102],
+  "image": img_099,
+  "gallery": [img_099],
   "id": "GG-DN-007",
   "sku": "GG-DN-007-SKU",
   "name": "Classic Blue High-Rise Straight Denim",
@@ -9011,8 +9011,8 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_103,
-  "gallery": [img_103],
+  "image": img_100,
+  "gallery": [img_100],
   "id": "GG-DN-008",
   "sku": "GG-DN-008-SKU",
   "name": "Classic Blue High-Rise Straight Denim",
@@ -9053,8 +9053,8 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_104,
-  "gallery": [img_104],
+  "image": img_101,
+  "gallery": [img_101],
   "id": "GG-DN-009",
   "sku": "GG-DN-009-SKU",
   "name": "Classic Blue High-Rise Straight Denim",
@@ -9095,8 +9095,8 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_105,
-  "gallery": [img_105],
+  "image": img_102,
+  "gallery": [img_102],
   "id": "GG-DN-010",
   "sku": "GG-DN-010-SKU",
   "name": "Classic Blue High-Rise Straight Denim",
@@ -9137,8 +9137,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_106,
-  "gallery": [img_106],
+  "image": img_103,
+  "gallery": [img_103],
   "id": "GG-DN-011",
   "sku": "GG-DN-011-SKU",
   "name": "Classic Blue High-Rise Straight Denim",
@@ -9179,8 +9179,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_107,
-  "gallery": [img_107],
+  "image": img_104,
+  "gallery": [img_104],
   "id": "GG-DN-012",
   "sku": "GG-DN-012-SKU",
   "name": "Pearl Ivory High-Rise Straight Denim",
@@ -9221,8 +9221,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_108,
-  "gallery": [img_108],
+  "image": img_105,
+  "gallery": [img_105],
   "id": "GG-DN-013",
   "sku": "GG-DN-013-SKU",
   "name": "Classic Blue High-Rise Straight Denim",
@@ -9263,8 +9263,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_109,
-  "gallery": [img_109],
+  "image": img_106,
+  "gallery": [img_106],
   "id": "GG-DN-014",
   "sku": "GG-DN-014-SKU",
   "name": "Classic Blue High-Rise Straight Denim",
@@ -9305,8 +9305,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_110,
-  "gallery": [img_110],
+  "image": img_107,
+  "gallery": [img_107],
   "id": "GG-DN-015",
   "sku": "GG-DN-015-SKU",
   "name": "Classic Blue Relaxed Vintage-Wash Jeans",
@@ -9347,8 +9347,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_111,
-  "gallery": [img_111],
+  "image": img_108,
+  "gallery": [img_108],
   "id": "GG-DN-016",
   "sku": "GG-DN-016-SKU",
   "name": "Muted Lavender High-Rise Straight Denim",
@@ -9389,8 +9389,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_112,
-  "gallery": [img_112],
+  "image": img_109,
+  "gallery": [img_109],
   "id": "GG-DN-017",
   "sku": "GG-DN-017-SKU",
   "name": "Classic Blue High-Rise Straight Denim",
@@ -9431,8 +9431,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_113,
-  "gallery": [img_113],
+  "image": img_110,
+  "gallery": [img_110],
   "id": "GG-DN-018",
   "sku": "GG-DN-018-SKU",
   "name": "Classic Blue High-Rise Straight Denim",
@@ -9473,8 +9473,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_114,
-  "gallery": [img_114],
+  "image": img_111,
+  "gallery": [img_111],
   "id": "GG-DN-019",
   "sku": "GG-DN-019-SKU",
   "name": "Pearl Ivory Washed Denim Jacket",
@@ -9515,8 +9515,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_115,
-  "gallery": [img_115],
+  "image": img_112,
+  "gallery": [img_112],
   "id": "GG-DN-020",
   "sku": "GG-DN-020-SKU",
   "name": "Pearl Ivory High-Rise Straight Denim",
@@ -9557,8 +9557,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_116,
-  "gallery": [img_116],
+  "image": img_113,
+  "gallery": [img_113],
   "id": "GG-DN-021",
   "sku": "GG-DN-021-SKU",
   "name": "Classic Blue High-Rise Straight Denim",
@@ -9599,8 +9599,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_117,
-  "gallery": [img_117],
+  "image": img_114,
+  "gallery": [img_114],
   "id": "GG-DN-022",
   "sku": "GG-DN-022-SKU",
   "name": "Classic Blue Relaxed Vintage-Wash Jeans",
@@ -9641,8 +9641,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_118,
-  "gallery": [img_118],
+  "image": img_115,
+  "gallery": [img_115],
   "id": "GG-DN-023",
   "sku": "GG-DN-023-SKU",
   "name": "Classic Blue Relaxed Vintage-Wash Jeans",
@@ -9683,8 +9683,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_119,
-  "gallery": [img_119],
+  "image": img_116,
+  "gallery": [img_116],
   "id": "GG-DN-024",
   "sku": "GG-DN-024-SKU",
   "name": "Soft Blush High-Rise Straight Denim",
@@ -9725,8 +9725,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_120,
-  "gallery": [img_120],
+  "image": img_117,
+  "gallery": [img_117],
   "id": "GG-DN-025",
   "sku": "GG-DN-025-SKU",
   "name": "Pearl Ivory High-Rise Straight Denim",
@@ -9767,8 +9767,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_121,
-  "gallery": [img_121],
+  "image": img_118,
+  "gallery": [img_118],
   "id": "GG-DN-026",
   "sku": "GG-DN-026-SKU",
   "name": "Classic Blue High-Rise Denim Skirt",
@@ -9809,8 +9809,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_096,
-  "gallery": [img_096],
+  "image": img_093,
+  "gallery": [img_093],
   "id": "GG-DN-027",
   "sku": "GG-DN-027-SKU",
   "name": "Classic Straight-Fit Blue Denim — Atelier Edition (Edition 2)",
@@ -9852,8 +9852,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_097,
-  "gallery": [img_097],
+  "image": img_094,
+  "gallery": [img_094],
   "id": "GG-DN-028",
   "sku": "GG-DN-028-SKU",
   "name": "Classic Blue Washed Denim Jacket — Atelier Edition (Edition 2)",
@@ -9895,8 +9895,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_098,
-  "gallery": [img_098],
+  "image": img_095,
+  "gallery": [img_095],
   "id": "GG-DN-029",
   "sku": "GG-DN-029-SKU",
   "name": "Classic Blue Washed Denim Jacket — Atelier Edition (Edition 2)",
@@ -9938,8 +9938,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_099,
-  "gallery": [img_099],
+  "image": img_096,
+  "gallery": [img_096],
   "id": "GG-DN-030",
   "sku": "GG-DN-030-SKU",
   "name": "Pearl Ivory High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -9981,8 +9981,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_100,
-  "gallery": [img_100],
+  "image": img_097,
+  "gallery": [img_097],
   "id": "GG-DN-031",
   "sku": "GG-DN-031-SKU",
   "name": "Classic Blue High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10024,8 +10024,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_101,
-  "gallery": [img_101],
+  "image": img_098,
+  "gallery": [img_098],
   "id": "GG-DN-032",
   "sku": "GG-DN-032-SKU",
   "name": "Classic Blue High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10067,8 +10067,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_102,
-  "gallery": [img_102],
+  "image": img_099,
+  "gallery": [img_099],
   "id": "GG-DN-033",
   "sku": "GG-DN-033-SKU",
   "name": "Classic Blue High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10110,8 +10110,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_103,
-  "gallery": [img_103],
+  "image": img_100,
+  "gallery": [img_100],
   "id": "GG-DN-034",
   "sku": "GG-DN-034-SKU",
   "name": "Classic Blue High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10153,8 +10153,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_104,
-  "gallery": [img_104],
+  "image": img_101,
+  "gallery": [img_101],
   "id": "GG-DN-035",
   "sku": "GG-DN-035-SKU",
   "name": "Classic Blue High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10196,8 +10196,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_105,
-  "gallery": [img_105],
+  "image": img_102,
+  "gallery": [img_102],
   "id": "GG-DN-036",
   "sku": "GG-DN-036-SKU",
   "name": "Classic Blue High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10239,8 +10239,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_106,
-  "gallery": [img_106],
+  "image": img_103,
+  "gallery": [img_103],
   "id": "GG-DN-037",
   "sku": "GG-DN-037-SKU",
   "name": "Classic Blue High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10282,8 +10282,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_107,
-  "gallery": [img_107],
+  "image": img_104,
+  "gallery": [img_104],
   "id": "GG-DN-038",
   "sku": "GG-DN-038-SKU",
   "name": "Pearl Ivory High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10325,8 +10325,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_108,
-  "gallery": [img_108],
+  "image": img_105,
+  "gallery": [img_105],
   "id": "GG-DN-039",
   "sku": "GG-DN-039-SKU",
   "name": "Classic Blue High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10368,8 +10368,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_109,
-  "gallery": [img_109],
+  "image": img_106,
+  "gallery": [img_106],
   "id": "GG-DN-040",
   "sku": "GG-DN-040-SKU",
   "name": "Classic Blue High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10411,8 +10411,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_110,
-  "gallery": [img_110],
+  "image": img_107,
+  "gallery": [img_107],
   "id": "GG-DN-041",
   "sku": "GG-DN-041-SKU",
   "name": "Classic Blue Relaxed Vintage-Wash Jeans — Atelier Edition (Edition 2)",
@@ -10454,8 +10454,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_111,
-  "gallery": [img_111],
+  "image": img_108,
+  "gallery": [img_108],
   "id": "GG-DN-042",
   "sku": "GG-DN-042-SKU",
   "name": "Muted Lavender High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10497,8 +10497,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_112,
-  "gallery": [img_112],
+  "image": img_109,
+  "gallery": [img_109],
   "id": "GG-DN-043",
   "sku": "GG-DN-043-SKU",
   "name": "Classic Blue High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10540,8 +10540,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_113,
-  "gallery": [img_113],
+  "image": img_110,
+  "gallery": [img_110],
   "id": "GG-DN-044",
   "sku": "GG-DN-044-SKU",
   "name": "Classic Blue High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10583,8 +10583,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_114,
-  "gallery": [img_114],
+  "image": img_111,
+  "gallery": [img_111],
   "id": "GG-DN-045",
   "sku": "GG-DN-045-SKU",
   "name": "Pearl Ivory Washed Denim Jacket — Atelier Edition (Edition 2)",
@@ -10626,8 +10626,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_115,
-  "gallery": [img_115],
+  "image": img_112,
+  "gallery": [img_112],
   "id": "GG-DN-046",
   "sku": "GG-DN-046-SKU",
   "name": "Pearl Ivory High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10669,8 +10669,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_116,
-  "gallery": [img_116],
+  "image": img_113,
+  "gallery": [img_113],
   "id": "GG-DN-047",
   "sku": "GG-DN-047-SKU",
   "name": "Classic Blue High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10712,8 +10712,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_117,
-  "gallery": [img_117],
+  "image": img_114,
+  "gallery": [img_114],
   "id": "GG-DN-048",
   "sku": "GG-DN-048-SKU",
   "name": "Classic Blue Relaxed Vintage-Wash Jeans — Atelier Edition (Edition 2)",
@@ -10755,8 +10755,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_118,
-  "gallery": [img_118],
+  "image": img_115,
+  "gallery": [img_115],
   "id": "GG-DN-049",
   "sku": "GG-DN-049-SKU",
   "name": "Classic Blue Relaxed Vintage-Wash Jeans — Atelier Edition (Edition 2)",
@@ -10798,8 +10798,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_119,
-  "gallery": [img_119],
+  "image": img_116,
+  "gallery": [img_116],
   "id": "GG-DN-050",
   "sku": "GG-DN-050-SKU",
   "name": "Soft Blush High-Rise Straight Denim — Atelier Edition (Edition 2)",
@@ -10841,8 +10841,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_122,
-  "gallery": [img_122],
+  "image": img_119,
+  "gallery": [img_119],
   "id": "GG-AC-001",
   "sku": "GG-AC-001-SKU",
   "name": "Walnut Structured Shoulder Bag",
@@ -10879,8 +10879,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_123,
-  "gallery": [img_123],
+  "image": img_120,
+  "gallery": [img_120],
   "id": "GG-AC-002",
   "sku": "GG-AC-002-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -10917,8 +10917,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_124,
-  "gallery": [img_124],
+  "image": img_121,
+  "gallery": [img_121],
   "id": "GG-AC-003",
   "sku": "GG-AC-003-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -10955,8 +10955,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_125,
-  "gallery": [img_125],
+  "image": img_122,
+  "gallery": [img_122],
   "id": "GG-AC-004",
   "sku": "GG-AC-004-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -10993,8 +10993,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_126,
-  "gallery": [img_126],
+  "image": img_123,
+  "gallery": [img_123],
   "id": "GG-AC-005",
   "sku": "GG-AC-005-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11031,8 +11031,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_127,
-  "gallery": [img_127],
+  "image": img_124,
+  "gallery": [img_124],
   "id": "GG-AC-006",
   "sku": "GG-AC-006-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11069,8 +11069,8 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_128,
-  "gallery": [img_128],
+  "image": img_125,
+  "gallery": [img_125],
   "id": "GG-AC-007",
   "sku": "GG-AC-007-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11107,8 +11107,8 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_129,
-  "gallery": [img_129],
+  "image": img_126,
+  "gallery": [img_126],
   "id": "GG-AC-008",
   "sku": "GG-AC-008-SKU",
   "name": "Walnut Brown Structured Shoulder Bag",
@@ -11145,8 +11145,8 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_130,
-  "gallery": [img_130],
+  "image": img_127,
+  "gallery": [img_127],
   "id": "GG-AC-009",
   "sku": "GG-AC-009-SKU",
   "name": "Walnut Brown Structured Shoulder Bag",
@@ -11183,8 +11183,8 @@ export const PRODUCTS: Product[] = [
   "trending": true
 },
 {
-  "image": img_131,
-  "gallery": [img_131],
+  "image": img_128,
+  "gallery": [img_128],
   "id": "GG-AC-010",
   "sku": "GG-AC-010-SKU",
   "name": "Warm Champagne Structured Leather Tote Bag",
@@ -11221,8 +11221,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_132,
-  "gallery": [img_132],
+  "image": img_129,
+  "gallery": [img_129],
   "id": "GG-AC-011",
   "sku": "GG-AC-011-SKU",
   "name": "Sage Signature Leather Handbag",
@@ -11259,8 +11259,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_133,
-  "gallery": [img_133],
+  "image": img_130,
+  "gallery": [img_130],
   "id": "GG-AC-012",
   "sku": "GG-AC-012-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11297,8 +11297,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_134,
-  "gallery": [img_134],
+  "image": img_131,
+  "gallery": [img_131],
   "id": "GG-AC-013",
   "sku": "GG-AC-013-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11335,8 +11335,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_135,
-  "gallery": [img_135],
+  "image": img_132,
+  "gallery": [img_132],
   "id": "GG-AC-014",
   "sku": "GG-AC-014-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11373,8 +11373,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_136,
-  "gallery": [img_136],
+  "image": img_133,
+  "gallery": [img_133],
   "id": "GG-AC-015",
   "sku": "GG-AC-015-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11411,8 +11411,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_137,
-  "gallery": [img_137],
+  "image": img_134,
+  "gallery": [img_134],
   "id": "GG-AC-016",
   "sku": "GG-AC-016-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11449,8 +11449,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_138,
-  "gallery": [img_138],
+  "image": img_135,
+  "gallery": [img_135],
   "id": "GG-AC-017",
   "sku": "GG-AC-017-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11487,8 +11487,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_139,
-  "gallery": [img_139],
+  "image": img_136,
+  "gallery": [img_136],
   "id": "GG-AC-018",
   "sku": "GG-AC-018-SKU",
   "name": "Warm Champagne Structured Leather Tote Bag",
@@ -11525,8 +11525,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_140,
-  "gallery": [img_140],
+  "image": img_137,
+  "gallery": [img_137],
   "id": "GG-AC-019",
   "sku": "GG-AC-019-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11563,8 +11563,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_141,
-  "gallery": [img_141],
+  "image": img_138,
+  "gallery": [img_138],
   "id": "GG-AC-020",
   "sku": "GG-AC-020-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11601,8 +11601,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_142,
-  "gallery": [img_142],
+  "image": img_139,
+  "gallery": [img_139],
   "id": "GG-AC-021",
   "sku": "GG-AC-021-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11639,8 +11639,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_143,
-  "gallery": [img_143],
+  "image": img_140,
+  "gallery": [img_140],
   "id": "GG-AC-022",
   "sku": "GG-AC-022-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11677,8 +11677,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_144,
-  "gallery": [img_144],
+  "image": img_141,
+  "gallery": [img_141],
   "id": "GG-AC-023",
   "sku": "GG-AC-023-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11715,8 +11715,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_145,
-  "gallery": [img_145],
+  "image": img_142,
+  "gallery": [img_142],
   "id": "GG-AC-024",
   "sku": "GG-AC-024-SKU",
   "name": "Walnut Brown Pebble-Leather Flap Wallet",
@@ -11753,8 +11753,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_146,
-  "gallery": [img_146],
+  "image": img_143,
+  "gallery": [img_143],
   "id": "GG-AC-025",
   "sku": "GG-AC-025-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11791,8 +11791,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_147,
-  "gallery": [img_147],
+  "image": img_144,
+  "gallery": [img_144],
   "id": "GG-AC-026",
   "sku": "GG-AC-026-SKU",
   "name": "Walnut Brown Pebble-Leather Flap Wallet",
@@ -11829,8 +11829,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_148,
-  "gallery": [img_148],
+  "image": img_145,
+  "gallery": [img_145],
   "id": "GG-AC-027",
   "sku": "GG-AC-027-SKU",
   "name": "Walnut Brown Structured Leather Tote Bag",
@@ -11867,8 +11867,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_149,
-  "gallery": [img_149],
+  "image": img_146,
+  "gallery": [img_146],
   "id": "GG-AC-028",
   "sku": "GG-AC-028-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -11905,8 +11905,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_150,
-  "gallery": [img_150],
+  "image": img_147,
+  "gallery": [img_147],
   "id": "GG-AC-029",
   "sku": "GG-AC-029-SKU",
   "name": "Deep Charcoal Printed Silk Scarf",
@@ -11943,8 +11943,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_151,
-  "gallery": [img_151],
+  "image": img_148,
+  "gallery": [img_148],
   "id": "GG-AC-030",
   "sku": "GG-AC-030-SKU",
   "name": "Brushed Gold Pendant & Earring Set",
@@ -11981,8 +11981,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_152,
-  "gallery": [img_152],
+  "image": img_149,
+  "gallery": [img_149],
   "id": "GG-AC-031",
   "sku": "GG-AC-031-SKU",
   "name": "Brushed Gold Pendant & Earring Set",
@@ -12019,8 +12019,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_153,
-  "gallery": [img_153],
+  "image": img_150,
+  "gallery": [img_150],
   "id": "GG-AC-032",
   "sku": "GG-AC-032-SKU",
   "name": "Brushed Gold Pendant & Earring Set",
@@ -12057,8 +12057,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_154,
-  "gallery": [img_154],
+  "image": img_151,
+  "gallery": [img_151],
   "id": "GG-AC-033",
   "sku": "GG-AC-033-SKU",
   "name": "Brushed Gold Pendant & Earring Set",
@@ -12095,8 +12095,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_155,
-  "gallery": [img_155],
+  "image": img_152,
+  "gallery": [img_152],
   "id": "GG-AC-034",
   "sku": "GG-AC-034-SKU",
   "name": "Deep Charcoal Signature Leather Handbag",
@@ -12133,8 +12133,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_156,
-  "gallery": [img_156],
+  "image": img_153,
+  "gallery": [img_153],
   "id": "GG-AC-035",
   "sku": "GG-AC-035-SKU",
   "name": "Walnut Brown Signature Leather Handbag",
@@ -12171,8 +12171,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_157,
-  "gallery": [img_157],
+  "image": img_154,
+  "gallery": [img_154],
   "id": "GG-AC-036",
   "sku": "GG-AC-036-SKU",
   "name": "Soft Blush Signature Leather Handbag",
@@ -12209,8 +12209,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_158,
-  "gallery": [img_158],
+  "image": img_155,
+  "gallery": [img_155],
   "id": "GG-AC-037",
   "sku": "GG-AC-037-SKU",
   "name": "Pearl Ivory Signature Leather Handbag",
@@ -12247,8 +12247,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_159,
-  "gallery": [img_159],
+  "image": img_156,
+  "gallery": [img_156],
   "id": "GG-AC-038",
   "sku": "GG-AC-038-SKU",
   "name": "Warm Champagne Signature Leather Handbag",
@@ -12285,8 +12285,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_160,
-  "gallery": [img_160],
+  "image": img_157,
+  "gallery": [img_157],
   "id": "GG-AC-039",
   "sku": "GG-AC-039-SKU",
   "name": "Brushed Gold Pendant & Earring Set",
@@ -12323,8 +12323,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_122,
-  "gallery": [img_122],
+  "image": img_119,
+  "gallery": [img_119],
   "id": "GG-AC-040",
   "sku": "GG-AC-040-SKU",
   "name": "Walnut Structured Shoulder Bag — Atelier Edition (Edition 2)",
@@ -12362,8 +12362,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_123,
-  "gallery": [img_123],
+  "image": img_120,
+  "gallery": [img_120],
   "id": "GG-AC-041",
   "sku": "GG-AC-041-SKU",
   "name": "Walnut Brown Signature Leather Handbag — Atelier Edition (Edition 2)",
@@ -12401,8 +12401,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_124,
-  "gallery": [img_124],
+  "image": img_121,
+  "gallery": [img_121],
   "id": "GG-AC-042",
   "sku": "GG-AC-042-SKU",
   "name": "Walnut Brown Signature Leather Handbag — Atelier Edition (Edition 2)",
@@ -12440,8 +12440,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_125,
-  "gallery": [img_125],
+  "image": img_122,
+  "gallery": [img_122],
   "id": "GG-AC-043",
   "sku": "GG-AC-043-SKU",
   "name": "Walnut Brown Signature Leather Handbag — Atelier Edition (Edition 2)",
@@ -12479,8 +12479,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_126,
-  "gallery": [img_126],
+  "image": img_123,
+  "gallery": [img_123],
   "id": "GG-AC-044",
   "sku": "GG-AC-044-SKU",
   "name": "Walnut Brown Signature Leather Handbag — Atelier Edition (Edition 2)",
@@ -12518,8 +12518,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_127,
-  "gallery": [img_127],
+  "image": img_124,
+  "gallery": [img_124],
   "id": "GG-AC-045",
   "sku": "GG-AC-045-SKU",
   "name": "Walnut Brown Signature Leather Handbag — Atelier Edition (Edition 2)",
@@ -12557,8 +12557,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_128,
-  "gallery": [img_128],
+  "image": img_125,
+  "gallery": [img_125],
   "id": "GG-AC-046",
   "sku": "GG-AC-046-SKU",
   "name": "Walnut Brown Signature Leather Handbag — Atelier Edition (Edition 2)",
@@ -12596,8 +12596,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_129,
-  "gallery": [img_129],
+  "image": img_126,
+  "gallery": [img_126],
   "id": "GG-AC-047",
   "sku": "GG-AC-047-SKU",
   "name": "Walnut Brown Structured Shoulder Bag — Atelier Edition (Edition 2)",
@@ -12635,8 +12635,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_130,
-  "gallery": [img_130],
+  "image": img_127,
+  "gallery": [img_127],
   "id": "GG-AC-048",
   "sku": "GG-AC-048-SKU",
   "name": "Walnut Brown Structured Shoulder Bag — Atelier Edition (Edition 2)",
@@ -12674,8 +12674,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_131,
-  "gallery": [img_131],
+  "image": img_128,
+  "gallery": [img_128],
   "id": "GG-AC-049",
   "sku": "GG-AC-049-SKU",
   "name": "Warm Champagne Structured Leather Tote Bag — Atelier Edition (Edition 2)",
@@ -12713,8 +12713,8 @@ export const PRODUCTS: Product[] = [
   "trending": false
 },
 {
-  "image": img_132,
-  "gallery": [img_132],
+  "image": img_129,
+  "gallery": [img_129],
   "id": "GG-AC-050",
   "sku": "GG-AC-050-SKU",
   "name": "Sage Signature Leather Handbag — Atelier Edition (Edition 2)",

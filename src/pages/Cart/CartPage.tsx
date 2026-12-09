@@ -17,7 +17,7 @@ export const CartPage: React.FC = () => {
         title="Shopping Bag | GirlGlow"
         description="Review items in your GirlGlow shopping bag, adjust quantities, and proceed to demo checkout."
       />
-      <section className="gg-page-header">
+      <section className="gg-page-header gg-surface-champagne-fade">
         <div className="container">
           <span className="editorial-eyebrow">Your Selection</span>
           <h1 className="gg-page-header__title">Shopping Bag</h1>

@@ -17,6 +17,15 @@ interface CategoryPageProps {
   mode?: 'category' | 'new-arrivals';
 }
 
+const CATEGORY_EDITORIAL_NOTES: Record<string, string> = {
+  'western-wear': 'Contemporary tailoring in ivory, sage, walnut, and structured neutrals.',
+  'ethnic-wear': 'Heritage Indian weaves in warm champagne, rosewood, and midnight burgundy.',
+  dresses: 'Fluid full-length silhouettes in lavender mist, blush satin, and porcelain silk.',
+  tops: 'Refined shirts, blouses, and soft knitwear in pearl and dusty rose.',
+  denim: 'Structured everyday denim in indigo washes, slate, and crisp ivory.',
+  accessories: 'Boutique leather goods and brushed metallic accents in walnut and champagne.',
+};
+
 const MAX_PRICE = 15000;
 
 const INITIAL_FILTERS: FilterState = {
@@ -179,9 +188,14 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ mode = 'category' })
 
       <div className="gg-cat-theme-strip">
         <div className="container gg-cat-theme-strip__inner">
-          <span className="gg-cat-theme-pill">
-            {mode === 'new-arrivals' ? '2026 Drop' : `${title} Edit`}
-          </span>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
+            <span className="gg-cat-theme-pill">
+              {mode === 'new-arrivals' ? '2026 Drop' : `${title} Edit`}
+            </span>
+            {slug && CATEGORY_EDITORIAL_NOTES[slug] && (
+              <span>{CATEGORY_EDITORIAL_NOTES[slug]}</span>
+            )}
+          </div>
           <span>
             {baseProducts.length} Curated Pieces · {facets.subcategories.length} Silhouettes
           </span>

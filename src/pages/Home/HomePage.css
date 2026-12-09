@@ -76,6 +76,67 @@
   gap: 12px;
 }
 
+.gg-hero__caption-badge {
+  position: absolute;
+  right: clamp(20px, 4vw, 56px);
+  bottom: clamp(24px, 4vw, 44px);
+  z-index: 3;
+  padding: 12px 18px;
+  border-radius: var(--radius-xs);
+  max-width: 260px;
+}
+
+@media (max-width: 900px) {
+  .gg-hero__caption-badge {
+    display: none;
+  }
+}
+
+/* Horizontal Product Storytelling Strip */
+.gg-horizontal-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.gg-horizontal-nav-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-pill);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-charcoal);
+  transition: transform var(--transition-micro), background-color var(--transition-fast);
+}
+
+.gg-horizontal-nav-btn:hover {
+  background-color: var(--color-white);
+  transform: scale(1.05);
+}
+
+.gg-horizontal-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(250px, 285px);
+  gap: clamp(14px, 2vw, 24px);
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  padding-bottom: 12px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-strong) transparent;
+}
+
+.gg-horizontal-track > * {
+  scroll-snap-align: start;
+}
+
+@media (max-width: 560px) {
+  .gg-horizontal-track {
+    grid-auto-columns: minmax(210px, 72vw);
+  }
+}
+
 .gg-section-head {
   display: flex;
   flex-wrap: wrap;
@@ -196,24 +257,45 @@
   gap: clamp(14px, 2vw, 22px);
 }
 
-/* Style Inspiration */
+/* Style Inspiration — Asymmetric Magazine Triptych */
 .gg-inspiration-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: 1.35fr 1fr 1fr;
   gap: clamp(16px, 2.2vw, 28px);
 }
 
 .gg-lookbook-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   overflow: hidden;
+  transition: box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+.gg-lookbook-card:hover {
+  box-shadow: var(--shadow-card-hover);
+  border-color: var(--color-border-strong);
 }
 
 .gg-lookbook-card__img {
+  position: relative;
   aspect-ratio: 4 / 5;
   overflow: hidden;
+}
+
+.gg-lookbook-card__tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+  padding: 5px 11px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  border-radius: var(--radius-xs);
 }
 
 .gg-lookbook-card__img img {

@@ -59,10 +59,10 @@ npm.cmd run preview
 
 Tested against the production build (`npm.cmd run build` + `vite preview`):
 
-- **Build Verification:** `tsc -b && vite build` passed (`2154` modules transformed in `9.91s`, code-split route chunks, zero TypeScript errors).
+- **Build Verification:** `tsc -b && vite build` passed (`2151` modules transformed in `8.67s`, code-split route chunks, zero TypeScript errors).
 - **Google Chrome (10 Viewports: `320px`, `375px`, `425px`, `600px`, `768px`, `1024px`, `1280px`, `1440px`, `1920px`, `2560px`):**
   - Passed: `0` horizontal overflow issues, `0` broken images, `0` runtime JS exceptions.
-  - Passed: Intro splash dark-glass & sweep checks + auto-dismissal; desktop `AmbientSilkCanvas` + sticky story; mobile `375px` canvas disabled; mega-menu deep-link (`?sub=Sarees` -> `14` filtered cards); all 6 category themes (`50` cards each); PDP `GG-EW-001-SKU` & `"Added to Bag"` feedback; `GLOW10` checkout & `localStorage` persistence; `prefers-reduced-motion` splash & canvas bypass.
+  - Passed: Intro splash dark-glass & sweep checks + auto-dismissal; Hero `Look 01` Liquid Glass badge; `Trending Now` 8-card horizontal editorial strip; `Dresses` Lavender Mist theme (`50` curated solo-dress pieces); PDP colour-adaptive studio backdrop + `GG-EW-001-SKU` + `"Added to Bag"` feedback; `GLOW10` checkout & `localStorage` persistence; `prefers-reduced-motion` splash & canvas bypass.
 - **Microsoft Edge (`320px`, `375px`, `768px`, `1440px`):**
   - Passed: `0` horizontal overflow issues, Dresses theme (`50` cards), `0` runtime JS exceptions.
 - **Unverified Browsers:** Firefox and Safari were not installed in this Windows test environment.

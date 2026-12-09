@@ -96,3 +96,48 @@
     -webkit-backdrop-filter: blur(10px);
   }
 }
+
+/* ===================================================
+   V5 ATMOSPHERIC TONAL SURFACES & TRANSITIONS
+   =================================================== */
+.gg-surface-champagne-fade {
+  background: radial-gradient(
+      ellipse 70% 55% at 15% 15%,
+      rgba(232, 216, 195, 0.42),
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 60% 50% at 88% 85%,
+      rgba(232, 196, 201, 0.22),
+      transparent 72%
+    ),
+    linear-gradient(180deg, var(--color-porcelain-silk) 0%, var(--color-soft-ivory) 100%);
+}
+
+.gg-surface-lavender-blush {
+  background: radial-gradient(
+      ellipse 65% 55% at 82% 20%,
+      rgba(220, 210, 232, 0.34),
+      transparent 68%
+    ),
+    radial-gradient(
+      ellipse 55% 50% at 12% 80%,
+      rgba(232, 196, 201, 0.22),
+      transparent 70%
+    ),
+    linear-gradient(180deg, var(--color-soft-ivory) 0%, var(--color-warm-pearl) 100%);
+}
+
+.gg-surface-burgundy-editorial {
+  background: radial-gradient(
+      circle at 22% 24%,
+      rgba(135, 83, 93, 0.26),
+      transparent 52%
+    ),
+    radial-gradient(
+      circle at 78% 76%,
+      rgba(197, 164, 119, 0.16),
+      transparent 50%
+    ),
+    linear-gradient(135deg, #251a1e 0%, #3a212a 52%, #252323 100%);
+}

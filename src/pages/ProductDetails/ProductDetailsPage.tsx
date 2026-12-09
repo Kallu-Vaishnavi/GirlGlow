@@ -77,6 +77,10 @@ export const ProductDetailsPage: React.FC = () => {
   const wishlisted = isInWishlist(product.id);
   const requiresSize = product.sizes.length > 0 && product.sizes[0] !== 'One Size';
   const gallery = product.gallery.length > 0 ? product.gallery : [product.image];
+  const activeColourHex =
+    product.colours.find((c) => c.name === selectedColour)?.hex ||
+    product.colours[0]?.hex ||
+    '#E8D8C3';
 
   const handleAdd = (buyNow = false) => {
     if (requiresSize && !selectedSize) {
@@ -154,7 +158,12 @@ export const ProductDetailsPage: React.FC = () => {
               animate={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
               transition={{ duration: MOTION_DURATION.card, ease: MOTION_EASE.editorial }}
             >
-              <div className="gg-pdp__main-media">
+              <div
+                className="gg-pdp__main-media"
+                style={{
+                  background: `radial-gradient(circle at 50% 45%, ${activeColourHex}26 0%, var(--color-porcelain-silk) 76%)`,
+                }}
+              >
                 <AnimatePresence mode="wait">
                   <motion.img
                     key={activeImg || product.image}
@@ -298,7 +307,17 @@ export const ProductDetailsPage: React.FC = () => {
                   >
                     <Minus size={14} aria-hidden="true" />
                   </button>
-                  <span>{quantity}</span>
+                  <AnimatePresence mode="popLayout" initial={false}>
+                    <motion.span
+                      key={quantity}
+                      initial={prefersReducedMotion ? undefined : { opacity: 0, y: -4 }}
+                      animate={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
+                      exit={prefersReducedMotion ? undefined : { opacity: 0, y: 4 }}
+                      transition={{ duration: MOTION_DURATION.micro }}
+                    >
+                      {quantity}
+                    </motion.span>
+                  </AnimatePresence>
                   <button
                     type="button"
                     onClick={() => setQuantity((q) => Math.min(10, q + 1))}

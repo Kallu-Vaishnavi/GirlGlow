@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import { AnimatePresence, motion, useReducedMotion, useScroll } from 'framer-motion';
 import {
   Menu,
   X,
@@ -36,6 +36,7 @@ export const Header: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);
   const [activeMegaSlug, setActiveMegaSlug] = useState<CategorySlug | null>(null);
   const prefersReducedMotion = Boolean(useReducedMotion());
+  const { scrollYProgress } = useScroll();
   const location = useLocation();
 
   const closeMobileMenu = useCallback(() => setMobileMenuOpen(false), []);
@@ -206,6 +207,26 @@ export const Header: React.FC = () => {
             </button>
           </div>
         </div>
+
+        {!prefersReducedMotion && (
+          <motion.div
+            aria-hidden="true"
+            style={{
+              position: 'absolute',
+              left: 0,
+              right: 0,
+              bottom: 0,
+              height: '2px',
+              background:
+                'linear-gradient(90deg, var(--color-champagne-gold), var(--color-dusty-rose), var(--color-muted-mauve))',
+              transformOrigin: '0% 50%',
+              scaleX: scrollYProgress,
+              opacity: scrolled ? 0.85 : 0,
+              transition: 'opacity 200ms ease',
+              pointerEvents: 'none',
+            }}
+          />
+        )}
 
         {/* Desktop Editorial Mega Menu */}
         <AnimatePresence>
