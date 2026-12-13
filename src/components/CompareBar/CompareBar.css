@@ -1,0 +1,37 @@
+.gg-compare-bar {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 860;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  max-width: min(460px, calc(100vw - 32px));
+}
+
+.gg-compare-bar__thumbs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.gg-compare-bar__thumb {
+  width: 36px;
+  height: 44px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: var(--radius-xs);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width: 768px) {
+  .gg-compare-bar {
+    right: 12px;
+    left: 12px;
+    bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+    max-width: none;
+    justify-content: space-between;
+  }
+}

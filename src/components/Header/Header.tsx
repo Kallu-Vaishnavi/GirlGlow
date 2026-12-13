@@ -10,9 +10,9 @@ import {
   ShoppingBag,
   ChevronRight,
   LayoutDashboard,
+  Truck,
 } from 'lucide-react';
 import { useStore } from '@/context/StoreContext';
-import { CATEGORIES } from '@/data/categories';
 import { CategorySlug } from '@/types';
 import { MOTION_DURATION, MOTION_EASE } from '@/motion/tokens';
 import { dropdownVariants } from '@/motion/variants';
@@ -31,7 +31,7 @@ const NAV_LINKS: Array<{ label: string; to: string; categorySlug?: CategorySlug 
 ];
 
 export const Header: React.FC = () => {
-  const { cartCount, wishlist, setCartDrawerOpen, setSearchOpen } = useStore();
+  const { categories, cartCount, wishlist, user, setCartDrawerOpen, setSearchOpen } = useStore();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [activeMegaSlug, setActiveMegaSlug] = useState<CategorySlug | null>(null);
@@ -64,7 +64,7 @@ export const Header: React.FC = () => {
   }, [activeMegaSlug]);
 
   const activeCategory = activeMegaSlug
-    ? CATEGORIES.find((c) => c.slug === activeMegaSlug)
+    ? categories.find((c) => c.slug === activeMegaSlug)
     : null;
 
   return (
@@ -77,7 +77,7 @@ export const Header: React.FC = () => {
         onMouseLeave={() => setActiveMegaSlug(null)}
       >
         <div className="gg-announcement">
-          Complimentary styling delivery over ₹2,999 · Use demo code GLOW10 for 10% off
+          Complimentary express shipping over ₹2,999 · Use code GLOW10 for 10% off
         </div>
 
         <div className="container gg-header__inner">
@@ -190,10 +190,10 @@ export const Header: React.FC = () => {
             </Link>
 
             <Link
-              to="/account"
+              to={user.loggedIn ? '/account' : '/login'}
               className="gg-icon-btn gg-header__account-desktop"
-              aria-label="Account"
-              title="Account"
+              aria-label={user.loggedIn ? 'My Account' : 'Sign In'}
+              title={user.loggedIn ? 'My Account' : 'Sign In'}
             >
               <User size={20} aria-hidden="true" />
             </Link>
@@ -384,9 +384,9 @@ export const Header: React.FC = () => {
                   <Search size={18} aria-hidden="true" />
                   <span>Search Catalogue</span>
                 </Link>
-                <Link to="/account" className="gg-mobile-drawer__utility">
+                <Link to={user.loggedIn ? '/account' : '/login'} className="gg-mobile-drawer__utility">
                   <User size={18} aria-hidden="true" />
-                  <span>Account &amp; Orders (Demo)</span>
+                  <span>{user.loggedIn ? 'My Account & Orders' : 'Sign In / Create Account'}</span>
                 </Link>
                 <Link to="/wishlist" className="gg-mobile-drawer__utility">
                   <Heart size={18} aria-hidden="true" />
@@ -396,9 +396,17 @@ export const Header: React.FC = () => {
                   <ShoppingBag size={18} aria-hidden="true" />
                   <span>Shopping Bag ({cartCount})</span>
                 </Link>
+                <Link to="/shop" className="gg-mobile-drawer__utility">
+                  <ShoppingBag size={18} aria-hidden="true" />
+                  <span>Shop All 300 Pieces</span>
+                </Link>
+                <Link to="/track-order" className="gg-mobile-drawer__utility">
+                  <Truck size={18} aria-hidden="true" />
+                  <span>Track Order</span>
+                </Link>
                 <Link to="/admin" className="gg-mobile-drawer__utility">
                   <LayoutDashboard size={18} aria-hidden="true" />
-                  <span>Admin Overview (Demo)</span>
+                  <span>Merchandising Overview</span>
                 </Link>
               </div>
             </motion.aside>

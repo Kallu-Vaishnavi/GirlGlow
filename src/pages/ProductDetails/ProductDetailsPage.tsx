@@ -13,9 +13,11 @@ import {
   Plus,
   ChevronRight,
   Ruler,
+  Scale,
+  Maximize2,
+  X,
+  ZoomIn,
 } from 'lucide-react';
-import { PRODUCTS } from '@/data/products';
-import { CATEGORIES } from '@/data/categories';
 import { useStore } from '@/context/StoreContext';
 import { formatINR } from '@/utils/format';
 import { ProductGrid } from '@/components/ProductGrid/ProductGrid';
@@ -28,13 +30,23 @@ import './ProductDetailsPage.css';
 export const ProductDetailsPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
-  const { addToCart, toggleWishlist, isInWishlist } = useStore();
+  const {
+    products,
+    categories,
+    recentlyViewed,
+    compareIds,
+    recordRecentlyViewed,
+    toggleCompare,
+    addToCart,
+    toggleWishlist,
+    isInWishlist,
+  } = useStore();
   const prefersReducedMotion = Boolean(useReducedMotion());
 
-  const product = useMemo(() => PRODUCTS.find((p) => p.id === id), [id]);
+  const product = useMemo(() => products.find((p) => p.id === id), [products, id]);
   const categoryInfo = useMemo(
-    () => CATEGORIES.find((c) => c.slug === product?.category),
-    [product]
+    () => categories.find((c) => c.slug === product?.category),
+    [categories, product]
   );
 
   const [activeImg, setActiveImg] = useState<string>('');
@@ -44,6 +56,8 @@ export const ProductDetailsPage: React.FC = () => {
   const [sizeError, setSizeError] = useState(false);
   const [justAdded, setJustAdded] = useState(false);
   const [sizeGuideOpen, setSizeGuideOpen] = useState(false);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+  const [zoomed, setZoomed] = useState(false);
 
   useEffect(() => {
     if (product) {
@@ -53,16 +67,39 @@ export const ProductDetailsPage: React.FC = () => {
       setQuantity(1);
       setSizeError(false);
       setJustAdded(false);
+      setLightboxOpen(false);
+      setZoomed(false);
+      recordRecentlyViewed(product.id);
     }
     window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
-  }, [product, prefersReducedMotion]);
+  }, [product?.id, prefersReducedMotion]);
 
   const related = useMemo(() => {
     if (!product) return [];
-    return PRODUCTS.filter(
-      (p) => p.category === product.category && p.id !== product.id
-    ).slice(0, 4);
-  }, [product]);
+    return products
+      .filter((p) => p.category === product.category && p.id !== product.id)
+      .slice(0, 4);
+  }, [products, product]);
+
+  const completeTheLook = useMemo(() => {
+    if (!product) return [];
+    const targetCat = product.category === 'accessories' ? 'dresses' : 'accessories';
+    const secondaryCat = product.category === 'tops' ? 'denim' : 'western-wear';
+    const picks = [
+      ...products.filter((p) => p.category === targetCat && p.inStock).slice(0, 2),
+      ...products.filter((p) => p.category === secondaryCat && p.inStock).slice(0, 2),
+    ].filter((p) => p.id !== product.id);
+    return picks.slice(0, 4);
+  }, [products, product]);
+
+  const recentlyViewedProducts = useMemo(() => {
+    if (!product) return [];
+    return recentlyViewed
+      .filter((vid) => vid !== product.id)
+      .map((vid) => products.find((p) => p.id === vid))
+      .filter((p): p is NonNullable<typeof p> => Boolean(p))
+      .slice(0, 4);
+  }, [products, recentlyViewed, product]);
 
   if (!product) {
     return (
@@ -79,6 +116,7 @@ export const ProductDetailsPage: React.FC = () => {
   }
 
   const wishlisted = isInWishlist(product.id);
+  const compared = compareIds.includes(product.id);
   const requiresSize = product.sizes.length > 0 && product.sizes[0] !== 'One Size';
   const gallery = product.gallery.length > 0 ? product.gallery : [product.image];
   const activeColourHex =
@@ -185,6 +223,16 @@ export const ProductDetailsPage: React.FC = () => {
                     Representative Studio View
                   </span>
                 )}
+                <button
+                  type="button"
+                  className="gg-card__wishlist glass-floating"
+                  style={{ top: '14px', right: '14px' }}
+                  onClick={() => setLightboxOpen(true)}
+                  aria-label="Open full-screen gallery view"
+                  title="Zoom & Fullscreen Gallery"
+                >
+                  <Maximize2 size={16} aria-hidden="true" />
+                </button>
               </div>
 
               {gallery.length > 1 && (
@@ -226,7 +274,7 @@ export const ProductDetailsPage: React.FC = () => {
               <div className="gg-pdp__rating">
                 <Star size={15} fill="var(--color-walnut)" color="var(--color-walnut)" aria-hidden="true" />
                 <span>
-                  <strong>{product.rating.toFixed(1)}</strong> ({product.reviewCount} sample ratings · Demo)
+                  <strong>{product.rating.toFixed(1)}</strong> ({product.reviewCount} ratings)
                 </span>
                 <span>·</span>
                 <span style={{ color: product.inStock ? 'var(--color-success)' : 'var(--color-error)', fontWeight: 600 }}>
@@ -395,6 +443,17 @@ export const ProductDetailsPage: React.FC = () => {
                     aria-hidden="true"
                   />
                 </button>
+
+                <button
+                  type="button"
+                  className={`btn-secondary ${compared ? 'glass-lavender' : ''}`}
+                  style={{ paddingInline: '14px' }}
+                  onClick={() => toggleCompare(product)}
+                  aria-label={compared ? 'Remove from compare' : 'Add to compare'}
+                  title={compared ? 'Compared' : 'Compare Piece'}
+                >
+                  <Scale size={18} aria-hidden="true" />
+                </button>
               </div>
 
               <div className="gg-pdp__meta-box">
@@ -410,24 +469,36 @@ export const ProductDetailsPage: React.FC = () => {
                 <div className="gg-pdp__meta-item">
                   <Truck size={17} color="var(--color-walnut)" aria-hidden="true" />
                   <div>
-                    <strong>Delivery Information (Demo Placeholder)</strong>
+                    <strong>Delivery Information</strong>
                     <p style={{ color: 'var(--color-grey)' }}>
-                      Estimated dispatch in 2–4 business days. Complimentary delivery on orders above ₹2,999.
+                      Estimated dispatch in 2–4 business days. Complimentary shipping on orders above ₹2,999.
                     </p>
                   </div>
                 </div>
                 <div className="gg-pdp__meta-item">
                   <RotateCcw size={17} color="var(--color-walnut)" aria-hidden="true" />
                   <div>
-                    <strong>Return Policy (Demo Placeholder)</strong>
+                    <strong>Return &amp; Exchange Policy</strong>
                     <p style={{ color: 'var(--color-grey)' }}>
-                      14-day unworn exchange or return with original atelier tags intact.
+                      14-day unworn exchange or return with original GirlGlow atelier tags intact.
                     </p>
                   </div>
                 </div>
               </div>
             </motion.div>
           </div>
+
+          {completeTheLook.length > 0 && (
+            <div style={{ marginTop: 'clamp(48px, 6vw, 76px)' }}>
+              <div style={{ marginBottom: '24px' }}>
+                <span className="editorial-eyebrow">Curated Pairing</span>
+                <h2 className="editorial-heading" style={{ fontSize: 'clamp(1.6rem, 3vw, 2.2rem)', marginTop: '6px' }}>
+                  Complete the Look
+                </h2>
+              </div>
+              <ProductGrid products={completeTheLook} />
+            </div>
+          )}
 
           {related.length > 0 && (
             <div style={{ marginTop: 'clamp(48px, 6vw, 76px)' }}>
@@ -440,6 +511,18 @@ export const ProductDetailsPage: React.FC = () => {
               <ProductGrid products={related} />
             </div>
           )}
+
+          {recentlyViewedProducts.length > 0 && (
+            <div style={{ marginTop: 'clamp(48px, 6vw, 76px)' }}>
+              <div style={{ marginBottom: '24px' }}>
+                <span className="editorial-eyebrow">Your Session History</span>
+                <h2 className="editorial-heading" style={{ fontSize: 'clamp(1.6rem, 3vw, 2.2rem)', marginTop: '6px' }}>
+                  Recently Viewed
+                </h2>
+              </div>
+              <ProductGrid products={recentlyViewedProducts} />
+            </div>
+          )}
         </div>
       </section>
       <SizeGuideModal
@@ -447,6 +530,80 @@ export const ProductDetailsPage: React.FC = () => {
         onClose={() => setSizeGuideOpen(false)}
         isDenim={product.category === 'denim'}
       />
+
+      <AnimatePresence>
+        {lightboxOpen && (
+          <motion.div
+            className="gg-modal-backdrop"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            onClick={() => {
+              setLightboxOpen(false);
+              setZoomed(false);
+            }}
+            style={{ zIndex: 1450 }}
+          >
+            <motion.div
+              className="glass-modal"
+              role="dialog"
+              aria-modal="true"
+              aria-label={`Full-screen view of ${product.name}`}
+              onClick={(e) => e.stopPropagation()}
+              style={{
+                position: 'relative',
+                width: 'min(820px, 94vw)',
+                maxHeight: '90vh',
+                padding: '16px',
+                borderRadius: 'var(--radius-sm)',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '12px',
+              }}
+            >
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '12px' }}>
+                <strong style={{ fontFamily: 'var(--font-serif)', fontSize: '1.2rem' }}>{product.name}</strong>
+                <div style={{ display: 'flex', gap: '8px' }}>
+                  <button
+                    type="button"
+                    className="btn-secondary"
+                    style={{ minHeight: '36px', padding: '6px 12px', fontSize: '0.72rem' }}
+                    onClick={() => setZoomed((z) => !z)}
+                  >
+                    <ZoomIn size={14} aria-hidden="true" />
+                    <span>{zoomed ? 'Reset Zoom' : 'Inspect 1.6x'}</span>
+                  </button>
+                  <button
+                    type="button"
+                    className="gg-icon-btn"
+                    onClick={() => {
+                      setLightboxOpen(false);
+                      setZoomed(false);
+                    }}
+                    aria-label="Close fullscreen gallery"
+                  >
+                    <X size={18} aria-hidden="true" />
+                  </button>
+                </div>
+              </div>
+              <div style={{ overflow: 'auto', maxHeight: '72vh', textAlign: 'center', background: 'var(--color-white)' }}>
+                <img
+                  src={activeImg || product.image}
+                  alt={product.name}
+                  style={{
+                    maxHeight: zoomed ? 'none' : '70vh',
+                    width: zoomed ? '145%' : 'auto',
+                    marginInline: 'auto',
+                    transition: 'width 240ms var(--ease-editorial)',
+                    cursor: zoomed ? 'zoom-out' : 'zoom-in',
+                  }}
+                  onClick={() => setZoomed((z) => !z)}
+                />
+              </div>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 };

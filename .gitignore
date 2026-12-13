@@ -7,3 +7,4 @@ GirlGlow.zip
 .env.*
 !.env.example
 *.tsbuildinfo
+.vercel

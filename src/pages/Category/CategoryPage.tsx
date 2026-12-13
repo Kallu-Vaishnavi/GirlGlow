@@ -2,8 +2,7 @@ import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
 import { SlidersHorizontal, Search, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { CATEGORIES } from '@/data/categories';
-import { PRODUCTS } from '@/data/products';
+import { useStore } from '@/context/StoreContext';
 import { FilterState, SortOption } from '@/types';
 import { ProductGrid } from '@/components/ProductGrid/ProductGrid';
 import { FilterPanel } from '@/components/Filters/FilterPanel';
@@ -14,7 +13,7 @@ import { useOverlayBehavior } from '@/hooks/useOverlayBehavior';
 import './CategoryPage.css';
 
 interface CategoryPageProps {
-  mode?: 'category' | 'new-arrivals';
+  mode?: 'category' | 'new-arrivals' | 'all';
 }
 
 const CATEGORY_EDITORIAL_NOTES: Record<string, string> = {
@@ -41,6 +40,7 @@ const INITIAL_FILTERS: FilterState = {
 };
 
 export const CategoryPage: React.FC<CategoryPageProps> = ({ mode = 'category' }) => {
+  const { products, categories } = useStore();
   const { slug } = useParams<{ slug: string }>();
   const [searchParams] = useSearchParams();
   const initialSub = searchParams.get('sub') || 'All';
@@ -54,8 +54,8 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ mode = 'category' })
   useOverlayBehavior(mobileFilterOpen, closeMobileFilters);
 
   const categoryInfo = useMemo(
-    () => CATEGORIES.find((c) => c.slug === slug),
-    [slug]
+    () => categories.find((c) => c.slug === slug),
+    [categories, slug]
   );
 
   useEffect(() => {
@@ -65,11 +65,13 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ mode = 'category' })
 
   const baseProducts = useMemo(() => {
     if (mode === 'new-arrivals') {
-      return PRODUCTS.filter((p) => p.newArrival);
+      return products.filter((p) => p.newArrival);
     }
-    if (!slug) return PRODUCTS;
-    return PRODUCTS.filter((p) => p.category === slug);
-  }, [slug, mode]);
+    if (mode === 'all' || !slug) {
+      return products;
+    }
+    return products.filter((p) => p.category === slug);
+  }, [products, slug, mode]);
 
   const facets = useMemo(() => {
     const subcategories = Array.from(new Set(baseProducts.map((p) => p.subcategory)));
@@ -161,7 +163,7 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ mode = 'category' })
         'Explore our complete contemporary women’s fashion catalogue.';
 
   const bannerImg =
-    categoryInfo?.bannerImage || baseProducts[0]?.image || CATEGORIES[0]?.bannerImage;
+    categoryInfo?.bannerImage || baseProducts[0]?.image || categories[0]?.bannerImage;
 
   return (
     <div data-page-theme={slug || 'home'}>

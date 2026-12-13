@@ -191,7 +191,7 @@ export const CartDrawer: React.FC = () => {
                   <strong>{formatINR(cartSubtotal)}</strong>
                 </div>
                 <p style={{ fontSize: '0.75rem', color: 'var(--color-grey)' }}>
-                  Demo promo code <strong>GLOW10</strong> can be applied at checkout.
+                  Apply code <strong>GLOW10</strong> at checkout for 10% off qualifying orders.
                 </p>
                 <div className="gg-drawer__actions">
                   <Link to="/cart" className="btn-secondary" onClick={closeDrawer}>

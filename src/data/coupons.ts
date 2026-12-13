@@ -3,11 +3,12 @@ import { Coupon } from '@/types';
 export const COUPONS: Coupon[] = [
   {
     code: 'GLOW10',
-    description: '10% off on orders above ₹1,499 (Demo Welcome Offer)',
+    description: '10% off on orders above ₹1,499 (Welcome Offer)',
     discountType: 'percentage',
     value: 10,
     minOrder: 1499,
     maxDiscount: 2000,
+    active: true,
   },
   {
     code: 'STORY15',
@@ -16,6 +17,7 @@ export const COUPONS: Coupon[] = [
     value: 15,
     minOrder: 3999,
     maxDiscount: 3500,
+    active: true,
   },
   {
     code: 'FIRST500',
@@ -23,6 +25,7 @@ export const COUPONS: Coupon[] = [
     discountType: 'flat',
     value: 500,
     minOrder: 2999,
+    active: true,
   },
 ];
 
@@ -33,18 +36,22 @@ export interface CouponResult {
   message: string;
 }
 
-export function validateCoupon(rawCode: string, subtotal: number): CouponResult {
+export function validateCoupon(
+  rawCode: string,
+  subtotal: number,
+  couponsPool: Coupon[] = COUPONS
+): CouponResult {
   const code = rawCode.trim().toUpperCase();
   if (!code) {
     return { valid: false, discountAmount: 0, message: 'Please enter a coupon code.' };
   }
 
-  const coupon = COUPONS.find((c) => c.code === code);
+  const coupon = couponsPool.find((c) => c.code === code && c.active !== false);
   if (!coupon) {
     return {
       valid: false,
       discountAmount: 0,
-      message: `Coupon "${code}" is not valid. Try GLOW10.`,
+      message: `Coupon "${code}" is not valid or currently inactive. Try GLOW10.`,
     };
   }
 

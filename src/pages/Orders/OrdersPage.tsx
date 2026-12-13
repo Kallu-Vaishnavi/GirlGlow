@@ -11,15 +11,15 @@ export const OrdersPage: React.FC = () => {
   return (
     <div>
       <SeoHead
-        title="Order History (Demo) | GirlGlow"
-        description="View locally stored GirlGlow demonstration orders placed in your browser."
+        title="Order History | GirlGlow"
+        description="View your GirlGlow orders recorded in this browser session."
       />
       <section className="gg-page-header gg-surface-champagne-fade">
         <div className="container">
-          <span className="editorial-eyebrow">Local Demonstration History</span>
+          <span className="editorial-eyebrow">Your Orders</span>
           <h1 className="gg-page-header__title">Order History</h1>
           <p className="gg-page-header__sub">
-            Orders placed during this browser session are stored in LocalStorage for demonstration.
+            Orders completed in this browser appear below for reference.
           </p>
         </div>
       </section>
@@ -29,9 +29,9 @@ export const OrdersPage: React.FC = () => {
           {orders.length === 0 ? (
             <div className="gg-empty-state">
               <Package size={42} strokeWidth={1.3} color="var(--color-walnut)" aria-hidden="true" />
-              <h2>No demo orders yet</h2>
+              <h2>No orders recorded yet</h2>
               <p>
-                Complete our frontend checkout demonstration to see your simulated orders appear here.
+                Once you complete checkout, your order summary and reference ID will appear here.
               </p>
               <Link to="/new-arrivals" className="btn-primary">
                 Shop New Arrivals
@@ -58,17 +58,31 @@ export const OrdersPage: React.FC = () => {
                       </p>
                     </div>
                     <div style={{ textAlign: 'right' }}>
-                      <span
-                        className="gg-badge glass-lavender"
-                        style={{
-                          color: 'var(--color-soft-black)',
-                        }}
-                      >
-                        {order.status}
-                      </span>
+                      <div style={{ display: 'flex', gap: '6px', justifyContent: 'flex-end', flexWrap: 'wrap' }}>
+                        <span
+                          className="gg-badge glass-lavender"
+                          style={{ color: 'var(--color-soft-black)' }}
+                        >
+                          {order.status}
+                        </span>
+                        <span
+                          className="gg-badge glass-pearl"
+                          style={{ color: 'var(--color-graphite)' }}
+                        >
+                          {order.paymentStatus}
+                        </span>
+                      </div>
                       <p style={{ fontWeight: 600, fontSize: '1.05rem', marginTop: '6px' }}>
                         {formatINR(order.totalPayable)}
                       </p>
+                      <div style={{ display: 'flex', gap: '10px', justifyContent: 'flex-end', marginTop: '8px' }}>
+                        <Link to={`/account/orders/${order.id}`} style={{ fontSize: '0.78rem', fontWeight: 600, color: 'var(--color-deep-lavender)' }}>
+                          Order Details
+                        </Link>
+                        <Link to={`/track-order/${order.id}`} style={{ fontSize: '0.78rem', fontWeight: 600, color: 'var(--color-soft-black)' }}>
+                          Track Order
+                        </Link>
+                      </div>
                     </div>
                   </div>
 

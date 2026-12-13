@@ -2,8 +2,8 @@ import React, { useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight, Check, ChevronLeft, ChevronRight } from 'lucide-react';
-import { CATEGORIES, EDITORIAL_MEDIA } from '@/data/categories';
-import { PRODUCTS } from '@/data/products';
+import { EDITORIAL_MEDIA } from '@/data/categories';
+import { useStore } from '@/context/StoreContext';
 import { ProductGrid } from '@/components/ProductGrid/ProductGrid';
 import { ProductCard } from '@/components/ProductCard/ProductCard';
 import { CategoryCard } from '@/components/CategoryCard/CategoryCard';
@@ -17,6 +17,7 @@ import { useIsMobileViewport } from '@/hooks/useOverlayBehavior';
 import './HomePage.css';
 
 export const HomePage: React.FC = () => {
+  const { products, categories } = useStore();
   const prefersReducedMotion = Boolean(useReducedMotion());
   const isMobile = useIsMobileViewport(768);
   const heroRef = useRef<HTMLElement>(null);
@@ -39,27 +40,27 @@ export const HomePage: React.FC = () => {
   const [newsletterError, setNewsletterError] = useState('');
 
   const newArrivals = useMemo(
-    () => PRODUCTS.filter((p) => p.newArrival).slice(0, 8),
-    []
+    () => products.filter((p) => p.newArrival).slice(0, 8),
+    [products]
   );
   const bestSellers = useMemo(
-    () => PRODUCTS.filter((p) => p.bestSeller).slice(0, 4),
-    []
+    () => products.filter((p) => p.bestSeller).slice(0, 4),
+    [products]
   );
   const westernHighlights = useMemo(
-    () => PRODUCTS.filter((p) => p.category === 'western-wear').slice(0, 4),
-    []
+    () => products.filter((p) => p.category === 'western-wear').slice(0, 4),
+    [products]
   );
   const trendingNow = useMemo(() => {
     const slugs = ['dresses', 'ethnic-wear', 'western-wear', 'denim', 'tops', 'accessories'];
-    const picked: typeof PRODUCTS = [];
+    const picked: typeof products = [];
     for (const s of slugs) {
-      const items = PRODUCTS.filter((p) => p.category === s && p.trending && !p.newArrival);
+      const items = products.filter((p) => p.category === s && p.trending && !p.newArrival);
       if (items[0]) picked.push(items[0]);
     }
-    const extra = PRODUCTS.filter((p) => p.trending && !p.newArrival && !picked.includes(p));
+    const extra = products.filter((p) => p.trending && !p.newArrival && !picked.includes(p));
     return [...picked, ...extra].slice(0, 8);
-  }, []);
+  }, [products]);
 
   const scrollTrack = (dir: -1 | 1) => {
     trackRef.current?.scrollBy({ left: dir * 320, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
@@ -67,11 +68,11 @@ export const HomePage: React.FC = () => {
 
   const categoryCounts = useMemo(() => {
     const map: Record<string, number> = {};
-    for (const p of PRODUCTS) {
+    for (const p of products) {
       map[p.category] = (map[p.category] || 0) + 1;
     }
     return map;
-  }, []);
+  }, [products]);
 
   const sectionVariant = editorialReveal(isMobile);
 
@@ -244,7 +245,7 @@ export const HomePage: React.FC = () => {
             </Link>
           </div>
           <div className="gg-cat-grid">
-            {CATEGORIES.map((category, index) => (
+            {categories.map((category, index) => (
               <CategoryCard
                 key={category.slug}
                 category={category}
@@ -605,7 +606,7 @@ export const HomePage: React.FC = () => {
             >
               <Check size={18} color="var(--color-success)" aria-hidden="true" />
               <span style={{ fontSize: '0.9rem' }}>
-                Subscribed as <strong>{subscribedEmail}</strong> (Demo preference saved locally)
+                Subscribed as <strong>{subscribedEmail}</strong>. Your preference is saved locally in this browser.
               </span>
             </motion.div>
           ) : (

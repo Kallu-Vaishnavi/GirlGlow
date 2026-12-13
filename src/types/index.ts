@@ -17,6 +17,11 @@ export interface CategoryInfo {
   accentTone: 'champagne' | 'blush' | 'lavender' | 'sage' | 'walnut';
 }
 
+export interface CategoryOverride {
+  tagline?: string;
+  description?: string;
+}
+
 export interface ProductColour {
   name: string;
   hex: string;
@@ -51,6 +56,15 @@ export interface Product {
   trending: boolean;
 }
 
+export interface ProductOverride {
+  name?: string;
+  sellingPrice?: number;
+  originalPrice?: number;
+  inStock?: boolean;
+  stockCount?: number;
+  description?: string;
+}
+
 export interface CartItem {
   key: string; // productId + size + colour
   productId: string;
@@ -71,6 +85,7 @@ export interface Coupon {
   value: number;
   minOrder: number;
   maxDiscount?: number;
+  active?: boolean;
 }
 
 export interface SavedAddress {
@@ -86,14 +101,17 @@ export interface SavedAddress {
   isDefault: boolean;
 }
 
-export interface DemoUser {
+export interface UserProfile {
   id: string;
   name: string;
   email: string;
   phone: string;
   memberSince: string;
   loggedIn: boolean;
+  rememberSession?: boolean;
 }
+
+export type DemoUser = UserProfile;
 
 export interface OrderItemSnapshot {
   productId: string;
@@ -105,10 +123,41 @@ export interface OrderItemSnapshot {
   unitPrice: number;
 }
 
-export interface DemoOrder {
+export type OrderStatus =
+  | 'Placed'
+  | 'Confirmed'
+  | 'Processing'
+  | 'Packed'
+  | 'Shipped'
+  | 'Out for Delivery'
+  | 'Delivered'
+  | 'Cancelled'
+  | 'Delivery Failed'
+  | 'Return Requested'
+  | 'Return Approved'
+  | 'Returned';
+
+export type PaymentStatus =
+  | 'COD Payable'
+  | 'Pending Verification (Simulated)'
+  | 'Verified'
+  | 'Failed'
+  | 'Cancelled';
+
+export interface TrackingEvent {
   id: string;
+  status: OrderStatus;
+  timestamp: string;
+  note: string;
+  actor: 'System' | 'Customer' | 'Admin';
+}
+
+export interface OrderRecord {
+  id: string;
+  schemaVersion: number;
   createdAt: string;
-  status: 'Confirmed (Demo)' | 'Packed (Demo)' | 'Shipped (Demo)' | 'Delivered (Demo)';
+  status: OrderStatus;
+  paymentStatus: PaymentStatus;
   items: OrderItemSnapshot[];
   subtotal: number;
   couponCode?: string;
@@ -119,6 +168,26 @@ export interface DemoOrder {
   customerEmail: string;
   shippingAddress: Omit<SavedAddress, 'id' | 'isDefault'>;
   paymentMethod: string;
+  trackingEvents: TrackingEvent[];
+  cancellationReason?: string;
+  returnReason?: string;
+}
+
+export type DemoOrder = OrderRecord;
+
+export interface AdminActivityEntry {
+  id: string;
+  timestamp: string;
+  action: string;
+  target: string;
+  detail: string;
+}
+
+export interface LocaleConfig {
+  language: 'en' | 'hi';
+  region: 'IN';
+  currency: 'INR';
+  measurementUnit: 'inches' | 'cm';
 }
 
 export type SortOption =

@@ -3,21 +3,20 @@ import { Link } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { Heart, ShoppingBag, Trash2 } from 'lucide-react';
 import { useStore } from '@/context/StoreContext';
-import { PRODUCTS } from '@/data/products';
 import { formatINR } from '@/utils/format';
 import { SeoHead } from '@/components/Seo/SeoHead';
 import { MOTION_DURATION, MOTION_EASE } from '@/motion/tokens';
 
 export const WishlistPage: React.FC = () => {
-  const { wishlist, toggleWishlist, moveWishlistToCart } = useStore();
+  const { products, wishlist, toggleWishlist, moveWishlistToCart } = useStore();
   const prefersReducedMotion = Boolean(useReducedMotion());
 
   const items = useMemo(
     () =>
       wishlist
-        .map((id) => PRODUCTS.find((p) => p.id === id))
+        .map((id) => products.find((p) => p.id === id))
         .filter((p): p is NonNullable<typeof p> => Boolean(p)),
-    [wishlist]
+    [products, wishlist]
   );
 
   return (

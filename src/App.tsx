@@ -9,6 +9,7 @@ import { IntroSplash } from '@/components/IntroSplash/IntroSplash';
 import { CartDrawer } from '@/components/CartDrawer/CartDrawer';
 import { QuickViewModal } from '@/components/QuickViewModal/QuickViewModal';
 import { SearchOverlay } from '@/components/Search/SearchOverlay';
+import { CompareBar } from '@/components/CompareBar/CompareBar';
 import { Toast } from '@/components/Toast/Toast';
 import { ErrorBoundary } from '@/components/ErrorBoundary/ErrorBoundary';
 import { ProductSkeletonGrid } from '@/components/Motion/ProductSkeleton';
@@ -44,6 +45,27 @@ const OrdersPage = lazy(() =>
 const AdminPage = lazy(() =>
   import('@/pages/Admin/AdminPage').then((m) => ({ default: m.AdminPage }))
 );
+const AdminLoginPage = lazy(() =>
+  import('@/pages/Admin/AdminLoginPage').then((m) => ({ default: m.AdminLoginPage }))
+);
+const AuthPage = lazy(() =>
+  import('@/pages/Auth/AuthPage').then((m) => ({ default: m.AuthPage }))
+);
+const ComparePage = lazy(() =>
+  import('@/pages/Compare/ComparePage').then((m) => ({ default: m.ComparePage }))
+);
+const OrderSuccessPage = lazy(() =>
+  import('@/pages/OrderSuccess/OrderSuccessPage').then((m) => ({ default: m.OrderSuccessPage }))
+);
+const OrderDetailsPage = lazy(() =>
+  import('@/pages/Orders/OrderDetailsPage').then((m) => ({ default: m.OrderDetailsPage }))
+);
+const TrackOrderPage = lazy(() =>
+  import('@/pages/TrackOrder/TrackOrderPage').then((m) => ({ default: m.TrackOrderPage }))
+);
+const NotFoundPage = lazy(() =>
+  import('@/pages/NotFound/NotFoundPage').then((m) => ({ default: m.NotFoundPage }))
+);
 
 const ScrollToTop: React.FC = () => {
   const { pathname } = useLocation();
@@ -76,17 +98,27 @@ const AnimatedRoutes: React.FC = () => {
         >
           <Routes location={location}>
             <Route path="/" element={<HomePage />} />
+            <Route path="/shop" element={<CategoryPage mode="all" />} />
             <Route path="/new-arrivals" element={<CategoryPage mode="new-arrivals" />} />
             <Route path="/category/:slug" element={<CategoryPage mode="category" />} />
             <Route path="/product/:id" element={<ProductDetailsPage />} />
             <Route path="/search" element={<SearchPage />} />
+            <Route path="/compare" element={<ComparePage />} />
             <Route path="/wishlist" element={<WishlistPage />} />
             <Route path="/cart" element={<CartPage />} />
             <Route path="/checkout" element={<CheckoutPage />} />
+            <Route path="/order-success/:orderId" element={<OrderSuccessPage />} />
+            <Route path="/track-order" element={<TrackOrderPage />} />
+            <Route path="/track-order/:orderId" element={<TrackOrderPage />} />
             <Route path="/account" element={<AccountPage />} />
+            <Route path="/account/orders/:orderId" element={<OrderDetailsPage />} />
+            <Route path="/login" element={<AuthPage mode="login" />} />
+            <Route path="/register" element={<AuthPage mode="register" />} />
+            <Route path="/forgot-password" element={<AuthPage mode="forgot-password" />} />
             <Route path="/orders" element={<OrdersPage />} />
+            <Route path="/admin/login" element={<AdminLoginPage />} />
             <Route path="/admin" element={<AdminPage />} />
-            <Route path="*" element={<HomePage />} />
+            <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </Suspense>
       </motion.div>
@@ -111,6 +143,7 @@ export const App: React.FC = () => {
             <Footer />
           </div>
           <MobileTabBar />
+          <CompareBar />
           <CartDrawer />
           <QuickViewModal />
           <SearchOverlay />

@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Search, X } from 'lucide-react';
-import { PRODUCTS } from '@/data/products';
+import { useStore } from '@/context/StoreContext';
 import { ProductGrid } from '@/components/ProductGrid/ProductGrid';
 import { SeoHead } from '@/components/Seo/SeoHead';
 
@@ -19,14 +19,16 @@ const QUICK_TERMS = [
 ];
 
 export const SearchPage: React.FC = () => {
+  const { products, recentSearches, recordSearch, clearSearches } = useStore();
   const [searchParams, setSearchParams] = useSearchParams();
   const initial = searchParams.get('q') || '';
   const [query, setQuery] = useState(initial);
 
-  const applyQuery = (val: string) => {
+  const applyQuery = (val: string, record = false) => {
     setQuery(val);
     if (val.trim()) {
       setSearchParams({ q: val.trim() }, { replace: true });
+      if (record) recordSearch(val.trim());
     } else {
       setSearchParams({}, { replace: true });
     }
@@ -34,8 +36,8 @@ export const SearchPage: React.FC = () => {
 
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
-    if (!q) return PRODUCTS.filter((p) => p.featured).slice(0, 24);
-    return PRODUCTS.filter((p) => {
+    if (!q) return products.filter((p) => p.featured).slice(0, 24);
+    return products.filter((p) => {
       const colourHit = p.colours.some((c) => c.name.toLowerCase().includes(q));
       return (
         p.name.toLowerCase().includes(q) ||
@@ -46,7 +48,7 @@ export const SearchPage: React.FC = () => {
         colourHit
       );
     });
-  }, [query]);
+  }, [products, query]);
 
   return (
     <div>
@@ -99,12 +101,37 @@ export const SearchPage: React.FC = () => {
                 key={term}
                 type="button"
                 className="gg-chip"
-                onClick={() => applyQuery(term)}
+                onClick={() => applyQuery(term, true)}
               >
                 {term}
               </button>
             ))}
           </div>
+
+          {recentSearches.length > 0 && (
+            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '8px', marginTop: '10px' }}>
+              <span style={{ fontSize: '0.72rem', fontWeight: 600, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--color-grey)' }}>
+                Recent:
+              </span>
+              {recentSearches.map((term) => (
+                <button
+                  key={term}
+                  type="button"
+                  className="gg-chip glass-lavender"
+                  onClick={() => applyQuery(term)}
+                >
+                  {term}
+                </button>
+              ))}
+              <button
+                type="button"
+                onClick={clearSearches}
+                style={{ fontSize: '0.75rem', fontWeight: 600, color: 'var(--color-deep-lavender)' }}
+              >
+                Clear History
+              </button>
+            </div>
+          )}
         </div>
       </section>
 

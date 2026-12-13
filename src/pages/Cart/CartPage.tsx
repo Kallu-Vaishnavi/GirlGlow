@@ -2,18 +2,16 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Minus, Plus, ShoppingBag, Trash2, ArrowRight, Copy, Check } from 'lucide-react';
 import { useStore } from '@/context/StoreContext';
-import { formatINR } from '@/utils/format';
+import { calculateTotalsInPaise, formatINR } from '@/utils/format';
 import { SeoHead } from '@/components/Seo/SeoHead';
 import { ConfirmDialog } from '@/components/Modal/ConfirmDialog';
 import { Button } from '@/components/Buttons/Button';
-
-const FREE_SHIPPING_THRESHOLD = 2999;
 
 export const CartPage: React.FC = () => {
   const { cart, cartSubtotal, updateCartQuantity, removeFromCart, clearCart, showToast } = useStore();
   const [confirmClearOpen, setConfirmClearOpen] = useState(false);
   const [copiedCode, setCopiedCode] = useState(false);
-  const shippingFee = cartSubtotal >= FREE_SHIPPING_THRESHOLD || cartSubtotal === 0 ? 0 : 149;
+  const { shippingFeeRupees: shippingFee, totalRupees } = calculateTotalsInPaise(cart, 0);
 
   const handleCopyCode = async () => {
     try {
@@ -30,14 +28,14 @@ export const CartPage: React.FC = () => {
     <div>
       <SeoHead
         title="Shopping Bag | GirlGlow"
-        description="Review items in your GirlGlow shopping bag, adjust quantities, and proceed to demo checkout."
+        description="Review items in your GirlGlow shopping bag, adjust quantities, and proceed to checkout."
       />
       <section className="gg-page-header gg-surface-champagne-fade">
         <div className="container">
           <span className="editorial-eyebrow">Your Selection</span>
           <h1 className="gg-page-header__title">Shopping Bag</h1>
           <p className="gg-page-header__sub">
-            Review your selected pieces, adjust sizes or quantities, and proceed to our frontend checkout demonstration.
+            Review your selected pieces, adjust sizes or quantities, and proceed cleanly to checkout.
           </p>
         </div>
       </section>
@@ -181,12 +179,12 @@ export const CartPage: React.FC = () => {
                 </div>
                 <div className="gg-summary-row gg-summary-total">
                   <span>Estimated Total</span>
-                  <span>{formatINR(cartSubtotal + shippingFee)}</span>
+                  <span>{formatINR(totalRupees)}</span>
                 </div>
 
                 <div className="gg-notice" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '10px', flexWrap: 'wrap' }}>
                   <span>
-                    Apply demo coupon <strong>GLOW10</strong> at checkout for 10% off orders above ₹1,499.
+                    Apply code <strong>GLOW10</strong> at checkout for 10% off orders above ₹1,499.
                   </span>
                   <Button
                     type="button"

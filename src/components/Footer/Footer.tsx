@@ -62,8 +62,18 @@ export const Footer: React.FC = () => {
             <h3 className="gg-footer__col-title">Shopping Experience</h3>
             <ul className="gg-footer__links">
               <li>
+                <Link to="/shop" className="gg-footer__link">
+                  Shop All Collections
+                </Link>
+              </li>
+              <li>
                 <Link to="/search" className="gg-footer__link">
                   Search Catalogue
+                </Link>
+              </li>
+              <li>
+                <Link to="/compare" className="gg-footer__link">
+                  Compare Pieces
                 </Link>
               </li>
               <li>
@@ -78,12 +88,17 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link to="/checkout" className="gg-footer__link">
-                  Checkout (Demo)
+                  Checkout
+                </Link>
+              </li>
+              <li>
+                <Link to="/track-order" className="gg-footer__link">
+                  Track Order
                 </Link>
               </li>
               <li>
                 <Link to="/orders" className="gg-footer__link">
-                  Order History (Demo)
+                  Order History
                 </Link>
               </li>
             </ul>
@@ -93,20 +108,25 @@ export const Footer: React.FC = () => {
             <h3 className="gg-footer__col-title">House &amp; Studio</h3>
             <ul className="gg-footer__links">
               <li>
+                <Link to="/login" className="gg-footer__link">
+                  Sign In / Register
+                </Link>
+              </li>
+              <li>
                 <Link to="/account" className="gg-footer__link">
-                  Member Account (Demo)
+                  My Account
                 </Link>
               </li>
               <li>
                 <Link to="/admin" className="gg-footer__link">
-                  Admin Overview (Demo)
+                  Merchandising Overview
                 </Link>
               </li>
               <li>
-                <span className="gg-footer__link">Atelier Care: studio@girlglow.demo</span>
+                <span className="gg-footer__link">Client Concierge: concierge@girlglow.in</span>
               </li>
               <li>
-                <span className="gg-footer__link">Promo Code: GLOW10</span>
+                <span className="gg-footer__link">Welcome Code: GLOW10</span>
               </li>
             </ul>
           </div>
@@ -115,7 +135,7 @@ export const Footer: React.FC = () => {
         <div className="gg-footer__bottom">
           <p>© 2026 GirlGlow. All Rights Reserved to Kallu Vaishnavi.</p>
           <div className="gg-footer__meta">
-            <span>Frontend E-Commerce Demonstration</span>
+            <span>Frontend Women&apos;s Fashion Storefront</span>
             <span>All prices in INR (₹)</span>
           </div>
         </div>

@@ -1,45 +1,80 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import {
+  AdminActivityEntry,
   CartItem,
-  DemoOrder,
-  DemoUser,
+  CategoryInfo,
+  CategoryOverride,
+  CategorySlug,
+  Coupon,
+  LocaleConfig,
+  OrderRecord,
+  OrderStatus,
+  PaymentStatus,
   Product,
+  ProductOverride,
   SavedAddress,
+  UserProfile,
 } from '@/types';
-import { buildCartKey } from '@/utils/format';
+import { CATEGORIES } from '@/data/categories';
+import { COUPONS } from '@/data/coupons';
+import { PRODUCTS } from '@/data/products';
+import {
+  computeCredentialDigest,
+  normalizeEmail,
+  readAdminSession,
+  readSessionAccounts,
+  saveSessionAccount,
+  verifyAdminCredentials,
+  writeAdminSession,
+} from '@/utils/auth';
+import {
+  buildCartKey,
+  calculateDiscountPercentage,
+  toPaise,
+  fromPaise,
+} from '@/utils/format';
+import { DEFAULT_LOCALE_CONFIG } from '@/utils/i18n';
+import {
+  canCustomerCancel,
+  canCustomerReturn,
+  createOrderRecord,
+  loadOrdersWithMigration,
+  NewOrderPayload,
+} from '@/utils/orders';
 import { readStorage, STORAGE_KEYS, writeStorage } from '@/utils/storage';
 
-const DEFAULT_USER: DemoUser = {
-  id: 'gg-demo-user-01',
-  name: 'Ananya Rao (Demo)',
-  email: 'ananya.demo@example.com',
-  phone: '+91 90000 00001',
+const DEFAULT_USER: UserProfile = {
+  id: 'gg-member-01',
+  name: 'Ananya Rao',
+  email: 'ananya.rao@girlglow.in',
+  phone: '+91 98450 21490',
   memberSince: 'March 2025',
-  loggedIn: true,
+  loggedIn: false,
+  rememberSession: true,
 };
 
 const DEFAULT_ADDRESSES: SavedAddress[] = [
   {
     id: 'addr-1',
-    label: 'Home (Demo)',
-    fullName: 'Ananya Rao (Demo)',
-    phone: '+91 90000 00001',
-    line1: 'Demo Residence 14, Sample Garden Lane',
-    line2: 'Demo Area Placeholder',
+    label: 'Home',
+    fullName: 'Ananya Rao',
+    phone: '+91 98450 21490',
+    line1: '14 Indiranagar 2nd Stage, 12th Main Road',
+    line2: 'Near HAL 2nd Stage Park',
     city: 'Bengaluru',
     state: 'Karnataka',
-    pincode: '560001',
+    pincode: '560038',
     isDefault: true,
   },
   {
     id: 'addr-2',
-    label: 'Studio (Demo)',
-    fullName: 'Ananya Rao (Demo)',
-    phone: '+91 90000 00001',
-    line1: 'Demo Studio 402, Sample Avenue',
+    label: 'Studio',
+    fullName: 'Ananya Rao',
+    phone: '+91 98450 21490',
+    line1: 'Suite 402, Jubilee Hills Road No. 36',
     city: 'Hyderabad',
     state: 'Telangana',
-    pincode: '500001',
+    pincode: '500033',
     isDefault: false,
   },
 ];
@@ -50,12 +85,26 @@ interface ToastMessage {
   tone?: 'default' | 'success' | 'error';
 }
 
+interface AuthActionResult {
+  ok: boolean;
+  error?: string;
+}
+
 interface StoreContextValue {
+  products: Product[];
+  categories: CategoryInfo[];
+  coupons: Coupon[];
   cart: CartItem[];
   wishlist: string[];
-  user: DemoUser;
+  recentlyViewed: string[];
+  recentSearches: string[];
+  compareIds: string[];
+  user: UserProfile;
   addresses: SavedAddress[];
-  orders: DemoOrder[];
+  orders: OrderRecord[];
+  adminLogs: AdminActivityEntry[];
+  adminAuthenticated: boolean;
+  localeConfig: LocaleConfig;
   cartCount: number;
   cartSubtotal: number;
   isCartDrawerOpen: boolean;
@@ -73,33 +122,78 @@ interface StoreContextValue {
   toggleWishlist: (productId: string, productName?: string) => void;
   isInWishlist: (productId: string) => boolean;
   moveWishlistToCart: (product: Product) => void;
-  placeDemoOrder: (
-    orderInput: Omit<DemoOrder, 'id' | 'createdAt' | 'status'>
-  ) => DemoOrder;
+  recordRecentlyViewed: (productId: string) => void;
+  recordSearch: (term: string) => void;
+  clearSearches: () => void;
+  toggleCompare: (product: Product) => void;
+  clearCompare: () => void;
+  placeOrder: (orderInput: NewOrderPayload) => { ok: boolean; order?: OrderRecord; error?: string };
+  requestOrderCancellation: (orderId: string, reason: string) => { ok: boolean; error?: string };
+  requestOrderReturn: (orderId: string, reason: string) => { ok: boolean; error?: string };
   addAddress: (address: Omit<SavedAddress, 'id'>) => void;
   removeAddress: (id: string) => void;
   setDefaultAddress: (id: string) => void;
-  updateUserProfile: (patch: Partial<DemoUser>) => void;
-  toggleLoginDemo: (loggedIn: boolean, name?: string, email?: string) => void;
+  updateUserProfile: (patch: Partial<UserProfile>) => void;
+  signIn: (email: string, password: string, rememberMe?: boolean) => AuthActionResult;
+  registerAccount: (fullName: string, email: string, password: string) => AuthActionResult;
+  signOut: () => void;
+  adminSignIn: (email: string, password: string) => AuthActionResult;
+  adminSignOut: () => void;
+  adminUpdateOrder: (
+    orderId: string,
+    patch: { status?: OrderStatus; paymentStatus?: PaymentStatus; note?: string }
+  ) => { ok: boolean; error?: string };
+  adminUpdateProduct: (productId: string, patch: ProductOverride) => void;
+  adminResetProductOverride: (productId: string) => void;
+  adminUpdateCategory: (slug: CategorySlug, patch: CategoryOverride) => void;
+  adminToggleCoupon: (code: string) => void;
+  adminAddCoupon: (coupon: Coupon) => { ok: boolean; error?: string };
+  setLocaleConfig: (next: Partial<LocaleConfig>) => void;
+  resetLocalStoreData: () => void;
 }
 
 const StoreContext = createContext<StoreContextValue | undefined>(undefined);
 
 export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const [productOverrides, setProductOverrides] = useState<Record<string, ProductOverride>>(() =>
+    readStorage<Record<string, ProductOverride>>(STORAGE_KEYS.PRODUCT_OVERRIDES, {})
+  );
+  const [categoryOverrides, setCategoryOverrides] = useState<Record<string, CategoryOverride>>(() =>
+    readStorage<Record<string, CategoryOverride>>(STORAGE_KEYS.CATEGORY_OVERRIDES, {})
+  );
+  const [coupons, setCoupons] = useState<Coupon[]>(() =>
+    readStorage<Coupon[]>(STORAGE_KEYS.COUPONS_CUSTOM, COUPONS)
+  );
   const [cart, setCart] = useState<CartItem[]>(() =>
     readStorage<CartItem[]>(STORAGE_KEYS.CART, [])
   );
   const [wishlist, setWishlist] = useState<string[]>(() =>
     readStorage<string[]>(STORAGE_KEYS.WISHLIST, [])
   );
-  const [user, setUser] = useState<DemoUser>(() =>
-    readStorage<DemoUser>(STORAGE_KEYS.USER, DEFAULT_USER)
+  const [recentlyViewed, setRecentlyViewed] = useState<string[]>(() =>
+    readStorage<string[]>(STORAGE_KEYS.RECENTLY_VIEWED, [])
+  );
+  const [recentSearches, setRecentSearches] = useState<string[]>(() =>
+    readStorage<string[]>(STORAGE_KEYS.RECENT_SEARCHES, [])
+  );
+  const [compareIds, setCompareIds] = useState<string[]>(() =>
+    readStorage<string[]>(STORAGE_KEYS.COMPARE, [])
+  );
+  const [user, setUser] = useState<UserProfile>(() =>
+    readStorage<UserProfile>(STORAGE_KEYS.USER, DEFAULT_USER, true)
   );
   const [addresses, setAddresses] = useState<SavedAddress[]>(() =>
     readStorage<SavedAddress[]>(STORAGE_KEYS.ADDRESSES, DEFAULT_ADDRESSES)
   );
-  const [orders, setOrders] = useState<DemoOrder[]>(() =>
-    readStorage<DemoOrder[]>(STORAGE_KEYS.ORDERS, [])
+  const [orders, setOrders] = useState<OrderRecord[]>(() => loadOrdersWithMigration());
+  const [adminLogs, setAdminLogs] = useState<AdminActivityEntry[]>(() =>
+    readStorage<AdminActivityEntry[]>(STORAGE_KEYS.ADMIN_LOGS, [])
+  );
+  const [adminAuthenticated, setAdminAuthenticated] = useState<boolean>(() =>
+    readAdminSession()
+  );
+  const [localeConfig, setLocaleConfigState] = useState<LocaleConfig>(() =>
+    readStorage<LocaleConfig>(STORAGE_KEYS.LOCALE, DEFAULT_LOCALE_CONFIG)
   );
 
   const [isCartDrawerOpen, setCartDrawerOpen] = useState(false);
@@ -116,7 +210,7 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   }, [wishlist]);
 
   useEffect(() => {
-    writeStorage(STORAGE_KEYS.USER, user);
+    writeStorage(STORAGE_KEYS.USER, user, user.rememberSession === false);
   }, [user]);
 
   useEffect(() => {
@@ -126,6 +220,76 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   useEffect(() => {
     writeStorage(STORAGE_KEYS.ORDERS, orders);
   }, [orders]);
+
+  useEffect(() => {
+    writeStorage(STORAGE_KEYS.RECENTLY_VIEWED, recentlyViewed);
+  }, [recentlyViewed]);
+
+  useEffect(() => {
+    writeStorage(STORAGE_KEYS.RECENT_SEARCHES, recentSearches);
+  }, [recentSearches]);
+
+  useEffect(() => {
+    writeStorage(STORAGE_KEYS.COMPARE, compareIds);
+  }, [compareIds]);
+
+  useEffect(() => {
+    writeStorage(STORAGE_KEYS.PRODUCT_OVERRIDES, productOverrides);
+  }, [productOverrides]);
+
+  useEffect(() => {
+    writeStorage(STORAGE_KEYS.CATEGORY_OVERRIDES, categoryOverrides);
+  }, [categoryOverrides]);
+
+  useEffect(() => {
+    writeStorage(STORAGE_KEYS.COUPONS_CUSTOM, coupons);
+  }, [coupons]);
+
+  useEffect(() => {
+    writeStorage(STORAGE_KEYS.ADMIN_LOGS, adminLogs);
+  }, [adminLogs]);
+
+  useEffect(() => {
+    writeStorage(STORAGE_KEYS.LOCALE, localeConfig);
+  }, [localeConfig]);
+
+  const products = useMemo<Product[]>(() => {
+    return PRODUCTS.map((base) => {
+      const ov = productOverrides[base.id];
+      if (!ov) return base;
+      const sellingPrice = ov.sellingPrice ?? base.sellingPrice;
+      const originalPrice = ov.originalPrice ?? base.originalPrice;
+      const stockCount = ov.stockCount ?? base.stockCount;
+      const inStock = ov.inStock ?? stockCount > 0;
+      return {
+        ...base,
+        ...ov,
+        sellingPrice,
+        originalPrice,
+        stockCount,
+        inStock,
+        discountPercentage: calculateDiscountPercentage(originalPrice, sellingPrice),
+      };
+    });
+  }, [productOverrides]);
+
+  const categories = useMemo<CategoryInfo[]>(() => {
+    return CATEGORIES.map((cat) => {
+      const ov = categoryOverrides[cat.slug];
+      return ov ? { ...cat, ...ov } : cat;
+    });
+  }, [categoryOverrides]);
+
+  const logAdminAction = (action: string, target: string, detail: string) => {
+    const entry: AdminActivityEntry = {
+      id: `log-${Date.now()}-${Math.floor(Math.random() * 1000)}`,
+      timestamp: new Date().toISOString(),
+      action,
+      target,
+      detail,
+    };
+    setAdminLogs((prev) => [entry, ...prev].slice(0, 60));
+  };
 
   const showToast = (text: string, tone: 'default' | 'success' | 'error' = 'default') => {
     const id = Date.now();
@@ -221,24 +385,139 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const isInWishlist = (productId: string) => wishlist.includes(productId);
 
   const moveWishlistToCart = (product: Product) => {
-    const defaultSize = product.sizes.length > 0 ? product.sizes[0] : 'One Size';
-    const defaultColour = product.colours[0]?.name || 'Signature';
-    addToCart(product, defaultSize, defaultColour, 1, true);
-    setWishlist((prev) => prev.filter((id) => id !== product.id));
+    const liveProduct = products.find((p) => p.id === product.id) || product;
+    const defaultSize = liveProduct.sizes.length > 0 ? liveProduct.sizes[0] : 'One Size';
+    const defaultColour = liveProduct.colours[0]?.name || 'Signature';
+    addToCart(liveProduct, defaultSize, defaultColour, 1, true);
+    if (liveProduct.inStock) {
+      setWishlist((prev) => prev.filter((id) => id !== product.id));
+    }
   };
 
-  const placeDemoOrder = (
-    orderInput: Omit<DemoOrder, 'id' | 'createdAt' | 'status'>
-  ): DemoOrder => {
-    const newOrder: DemoOrder = {
-      ...orderInput,
-      id: `GG-${Math.floor(100000 + Math.random() * 900000)}`,
-      createdAt: new Date().toISOString(),
-      status: 'Confirmed (Demo)',
-    };
-    setOrders((prev) => [newOrder, ...prev]);
+  const recordRecentlyViewed = (productId: string) => {
+    setRecentlyViewed((prev) => [productId, ...prev.filter((id) => id !== productId)].slice(0, 12));
+  };
+
+  const recordSearch = (term: string) => {
+    const clean = term.trim();
+    if (clean.length < 2) return;
+    setRecentSearches((prev) =>
+      [clean, ...prev.filter((t) => t.toLowerCase() !== clean.toLowerCase())].slice(0, 8)
+    );
+  };
+
+  const clearSearches = () => {
+    setRecentSearches([]);
+  };
+
+  const toggleCompare = (product: Product) => {
+    setCompareIds((prev) => {
+      if (prev.includes(product.id)) {
+        showToast(`Removed "${product.name}" from comparison.`);
+        return prev.filter((id) => id !== product.id);
+      }
+      if (prev.length >= 4) {
+        showToast('You can compare up to 4 pieces at once.', 'error');
+        return prev;
+      }
+      showToast(`Added "${product.name}" to comparison.`, 'success');
+      return [...prev, product.id];
+    });
+  };
+
+  const clearCompare = () => {
+    setCompareIds([]);
+  };
+
+  const placeOrder = (
+    orderInput: NewOrderPayload
+  ): { ok: boolean; order?: OrderRecord; error?: string } => {
+    if (!orderInput.items || orderInput.items.length === 0) {
+      return { ok: false, error: 'Cannot place an order with an empty shopping bag.' };
+    }
+    const newOrder = createOrderRecord(orderInput);
+    const nextOrders = [newOrder, ...orders];
+    const writeRes = writeStorage(STORAGE_KEYS.ORDERS, nextOrders);
+    if (!writeRes.ok) {
+      return {
+        ok: false,
+        error: writeRes.error || 'Could not save your order to browser storage.',
+      };
+    }
+    setOrders(nextOrders);
     setCart([]);
-    return newOrder;
+    return { ok: true, order: newOrder };
+  };
+
+  const requestOrderCancellation = (
+    orderId: string,
+    reason: string
+  ): { ok: boolean; error?: string } => {
+    const target = orders.find((o) => o.id === orderId);
+    if (!target) return { ok: false, error: 'Order not found.' };
+    if (!canCustomerCancel(target.status)) {
+      return { ok: false, error: 'This order stage can no longer be cancelled directly.' };
+    }
+    const now = new Date().toISOString();
+    setOrders((prev) =>
+      prev.map((o) =>
+        o.id === orderId
+          ? {
+              ...o,
+              status: 'Cancelled',
+              paymentStatus: o.paymentStatus === 'Verified' ? 'Cancelled' : 'Cancelled',
+              cancellationReason: reason.trim() || 'Cancelled by customer',
+              trackingEvents: [
+                ...o.trackingEvents,
+                {
+                  id: `evt-${Date.now()}`,
+                  status: 'Cancelled',
+                  timestamp: now,
+                  note: reason.trim() || 'Cancellation requested by customer.',
+                  actor: 'Customer',
+                },
+              ],
+            }
+          : o
+      )
+    );
+    showToast(`Order ${orderId} has been cancelled.`, 'success');
+    return { ok: true };
+  };
+
+  const requestOrderReturn = (
+    orderId: string,
+    reason: string
+  ): { ok: boolean; error?: string } => {
+    const target = orders.find((o) => o.id === orderId);
+    if (!target) return { ok: false, error: 'Order not found.' };
+    if (!canCustomerReturn(target.status)) {
+      return { ok: false, error: 'Returns are available only for delivered orders.' };
+    }
+    const now = new Date().toISOString();
+    setOrders((prev) =>
+      prev.map((o) =>
+        o.id === orderId
+          ? {
+              ...o,
+              status: 'Return Requested',
+              returnReason: reason.trim() || 'Return requested by customer',
+              trackingEvents: [
+                ...o.trackingEvents,
+                {
+                  id: `evt-${Date.now()}`,
+                  status: 'Return Requested',
+                  timestamp: now,
+                  note: reason.trim() || 'Return request submitted by customer.',
+                  actor: 'Customer',
+                },
+              ],
+            }
+          : o
+      )
+    );
+    showToast(`Return request submitted for order ${orderId}.`, 'success');
+    return { ok: true };
   };
 
   const addAddress = (address: Omit<SavedAddress, 'id'>) => {
@@ -265,19 +544,212 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     showToast('Updated default delivery address.', 'success');
   };
 
-  const updateUserProfile = (patch: Partial<DemoUser>) => {
+  const updateUserProfile = (patch: Partial<UserProfile>) => {
     setUser((prev) => ({ ...prev, ...patch }));
-    showToast('Demo profile updated.', 'success');
+    showToast('Profile details updated.', 'success');
   };
 
-  const toggleLoginDemo = (loggedIn: boolean, name?: string, email?: string) => {
+  const signIn = (email: string, password: string, rememberMe = true): AuthActionResult => {
+    const cleanEmail = normalizeEmail(email);
+    const accounts = readSessionAccounts();
+    const matched = accounts.find((acc) => normalizeEmail(acc.email) === cleanEmail);
+    if (!matched) {
+      return { ok: false, error: 'Your email or password is incorrect.' };
+    }
+    const candidateDigest = computeCredentialDigest(cleanEmail, password);
+    if (matched.digest !== candidateDigest) {
+      return { ok: false, error: 'Your email or password is incorrect.' };
+    }
     setUser((prev) => ({
       ...prev,
-      loggedIn,
-      name: name ?? prev.name,
-      email: email ?? prev.email,
+      name: matched.name,
+      email: matched.email,
+      memberSince: matched.memberSince,
+      loggedIn: true,
+      rememberSession: rememberMe,
     }));
-    showToast(loggedIn ? 'Signed in to demo account.' : 'Signed out of demo account.');
+    showToast(`Welcome back, ${matched.name}.`, 'success');
+    return { ok: true };
+  };
+
+  const registerAccount = (
+    fullName: string,
+    email: string,
+    password: string
+  ): AuthActionResult => {
+    const cleanName = fullName.trim();
+    const cleanEmail = normalizeEmail(email);
+    const existing = readSessionAccounts();
+    if (existing.some((acc) => normalizeEmail(acc.email) === cleanEmail)) {
+      return {
+        ok: false,
+        error: 'An account with this email already exists in this session. Please sign in.',
+      };
+    }
+    const nowLabel = new Date().toLocaleDateString('en-IN', {
+      month: 'long',
+      year: 'numeric',
+    });
+    saveSessionAccount({
+      name: cleanName,
+      email: cleanEmail,
+      digest: computeCredentialDigest(cleanEmail, password),
+      memberSince: nowLabel,
+    });
+    setUser({
+      id: `gg-member-${Date.now()}`,
+      name: cleanName,
+      email: cleanEmail,
+      phone: '',
+      memberSince: nowLabel,
+      loggedIn: true,
+      rememberSession: true,
+    });
+    showToast(`Account created for ${cleanName}.`, 'success');
+    return { ok: true };
+  };
+
+  const signOut = () => {
+    setUser((prev) => ({
+      ...prev,
+      loggedIn: false,
+    }));
+    showToast('Signed out of your GirlGlow account.');
+  };
+
+  const adminSignIn = (email: string, password: string): AuthActionResult => {
+    if (!verifyAdminCredentials(email, password)) {
+      return { ok: false, error: 'Invalid merchandising administrator credentials.' };
+    }
+    writeAdminSession(true);
+    setAdminAuthenticated(true);
+    logAdminAction('Admin Sign In', email.trim(), 'Local session authenticated.');
+    showToast('Signed in to GirlGlow Merchandising Suite.', 'success');
+    return { ok: true };
+  };
+
+  const adminSignOut = () => {
+    writeAdminSession(false);
+    setAdminAuthenticated(false);
+    showToast('Signed out of Admin workspace.');
+  };
+
+  const adminUpdateOrder = (
+    orderId: string,
+    patch: { status?: OrderStatus; paymentStatus?: PaymentStatus; note?: string }
+  ): { ok: boolean; error?: string } => {
+    const target = orders.find((o) => o.id === orderId);
+    if (!target) return { ok: false, error: 'Order record not found.' };
+
+    const nextStatus = patch.status ?? target.status;
+    const nextPayment = patch.paymentStatus ?? target.paymentStatus;
+    const now = new Date().toISOString();
+    const shouldAppendEvent =
+      nextStatus !== target.status || Boolean(patch.note?.trim());
+
+    setOrders((prev) =>
+      prev.map((o) =>
+        o.id === orderId
+          ? {
+              ...o,
+              status: nextStatus,
+              paymentStatus: nextPayment,
+              trackingEvents: shouldAppendEvent
+                ? [
+                    ...o.trackingEvents,
+                    {
+                      id: `evt-${Date.now()}`,
+                      status: nextStatus,
+                      timestamp: now,
+                      note:
+                        patch.note?.trim() ||
+                        `Status updated to ${nextStatus} (${nextPayment}).`,
+                      actor: 'Admin',
+                    },
+                  ]
+                : o.trackingEvents,
+            }
+          : o
+      )
+    );
+    logAdminAction(
+      'Order Updated',
+      orderId,
+      `Status: ${nextStatus} · Payment: ${nextPayment}`
+    );
+    showToast(`Order ${orderId} updated.`, 'success');
+    return { ok: true };
+  };
+
+  const adminUpdateProduct = (productId: string, patch: ProductOverride) => {
+    setProductOverrides((prev) => ({
+      ...prev,
+      [productId]: { ...(prev[productId] || {}), ...patch },
+    }));
+    logAdminAction(
+      'Product Updated',
+      productId,
+      `Edited catalogue fields (${Object.keys(patch).join(', ')})`
+    );
+    showToast(`Updated product ${productId}.`, 'success');
+  };
+
+  const adminResetProductOverride = (productId: string) => {
+    setProductOverrides((prev) => {
+      const next = { ...prev };
+      delete next[productId];
+      return next;
+    });
+    logAdminAction('Product Restored', productId, 'Restored base catalogue values.');
+    showToast(`Restored base data for ${productId}.`);
+  };
+
+  const adminUpdateCategory = (slug: CategorySlug, patch: CategoryOverride) => {
+    setCategoryOverrides((prev) => ({
+      ...prev,
+      [slug]: { ...(prev[slug] || {}), ...patch },
+    }));
+    logAdminAction('Category Updated', slug, 'Updated category editorial metadata.');
+    showToast(`Updated category "${slug}".`, 'success');
+  };
+
+  const adminToggleCoupon = (code: string) => {
+    setCoupons((prev) =>
+      prev.map((c) => (c.code === code ? { ...c, active: c.active === false } : c))
+    );
+    logAdminAction('Coupon Toggled', code, 'Updated active status.');
+    showToast(`Updated status for ${code}.`);
+  };
+
+  const adminAddCoupon = (coupon: Coupon): { ok: boolean; error?: string } => {
+    const cleanCode = coupon.code.trim().toUpperCase();
+    if (!cleanCode) return { ok: false, error: 'Coupon code is required.' };
+    if (coupons.some((c) => c.code === cleanCode)) {
+      return { ok: false, error: `Coupon ${cleanCode} already exists.` };
+    }
+    setCoupons((prev) => [{ ...coupon, code: cleanCode, active: true }, ...prev]);
+    logAdminAction('Coupon Created', cleanCode, coupon.description);
+    showToast(`Created promo code ${cleanCode}.`, 'success');
+    return { ok: true };
+  };
+
+  const setLocaleConfig = (next: Partial<LocaleConfig>) => {
+    setLocaleConfigState((prev) => ({ ...prev, ...next }));
+    showToast('Store preferences updated.', 'success');
+  };
+
+  const resetLocalStoreData = () => {
+    setCart([]);
+    setWishlist([]);
+    setOrders([]);
+    setRecentlyViewed([]);
+    setRecentSearches([]);
+    setCompareIds([]);
+    setProductOverrides({});
+    setCategoryOverrides({});
+    setCoupons(COUPONS);
+    setAdminLogs([]);
+    showToast('Local storefront data has been reset.', 'success');
   };
 
   const cartCount = useMemo(
@@ -285,17 +757,29 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     [cart]
   );
 
-  const cartSubtotal = useMemo(
-    () => cart.reduce((sum, item) => sum + item.unitPrice * item.quantity, 0),
-    [cart]
-  );
+  const cartSubtotal = useMemo(() => {
+    const paise = cart.reduce(
+      (sum, item) => sum + toPaise(item.unitPrice) * item.quantity,
+      0
+    );
+    return fromPaise(paise);
+  }, [cart]);
 
   const value: StoreContextValue = {
+    products,
+    categories,
+    coupons,
     cart,
     wishlist,
+    recentlyViewed,
+    recentSearches,
+    compareIds,
     user,
     addresses,
     orders,
+    adminLogs,
+    adminAuthenticated,
+    localeConfig,
     cartCount,
     cartSubtotal,
     isCartDrawerOpen,
@@ -313,12 +797,31 @@ export const StoreProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     toggleWishlist,
     isInWishlist,
     moveWishlistToCart,
-    placeDemoOrder,
+    recordRecentlyViewed,
+    recordSearch,
+    clearSearches,
+    toggleCompare,
+    clearCompare,
+    placeOrder,
+    requestOrderCancellation,
+    requestOrderReturn,
     addAddress,
     removeAddress,
     setDefaultAddress,
     updateUserProfile,
-    toggleLoginDemo,
+    signIn,
+    registerAccount,
+    signOut,
+    adminSignIn,
+    adminSignOut,
+    adminUpdateOrder,
+    adminUpdateProduct,
+    adminResetProductOverride,
+    adminUpdateCategory,
+    adminToggleCoupon,
+    adminAddCoupon,
+    setLocaleConfig,
+    resetLocalStoreData,
   };
 
   return <StoreContext.Provider value={value}>{children}</StoreContext.Provider>;

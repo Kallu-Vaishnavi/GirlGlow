@@ -3,7 +3,6 @@ import { Link, useNavigate } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { Search, X, ArrowRight } from 'lucide-react';
 import { useStore } from '@/context/StoreContext';
-import { PRODUCTS } from '@/data/products';
 import { formatINR } from '@/utils/format';
 import { MOTION_DURATION, MOTION_EASE } from '@/motion/tokens';
 import { useOverlayBehavior } from '@/hooks/useOverlayBehavior';
@@ -22,7 +21,14 @@ const SUGGESTIONS = [
 ];
 
 export const SearchOverlay: React.FC = () => {
-  const { isSearchOpen, setSearchOpen } = useStore();
+  const {
+    products,
+    recentSearches,
+    recordSearch,
+    clearSearches,
+    isSearchOpen,
+    setSearchOpen,
+  } = useStore();
   const [query, setQuery] = useState('');
   const inputRef = useRef<HTMLInputElement>(null);
   const navigate = useNavigate();
@@ -39,8 +45,8 @@ export const SearchOverlay: React.FC = () => {
 
   const matches = useMemo(() => {
     const q = query.trim().toLowerCase();
-    if (!q) return PRODUCTS.filter((p) => p.featured).slice(0, 8);
-    return PRODUCTS.filter((p) => {
+    if (!q) return products.filter((p) => p.featured).slice(0, 8);
+    return products.filter((p) => {
       const colourMatch = p.colours.some((c) => c.name.toLowerCase().includes(q));
       return (
         p.name.toLowerCase().includes(q) ||
@@ -50,10 +56,11 @@ export const SearchOverlay: React.FC = () => {
         colourMatch
       );
     });
-  }, [query]);
+  }, [products, query]);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    if (query.trim()) recordSearch(query.trim());
     closeSearch();
     navigate(`/search?q=${encodeURIComponent(query.trim())}`);
   };
@@ -124,7 +131,36 @@ export const SearchOverlay: React.FC = () => {
               </button>
             </form>
 
-            <div className="gg-search-suggestions" aria-label="Popular searches">
+            {recentSearches.length > 0 && (
+              <div
+                className="gg-search-suggestions"
+                aria-label="Recent searches"
+                style={{ alignItems: 'center', marginTop: '12px' }}
+              >
+                <span style={{ fontSize: '0.72rem', fontWeight: 600, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--color-grey)' }}>
+                  Recent:
+                </span>
+                {recentSearches.map((term) => (
+                  <button
+                    key={term}
+                    type="button"
+                    className="gg-chip glass-lavender"
+                    onClick={() => setQuery(term)}
+                  >
+                    {term}
+                  </button>
+                ))}
+                <button
+                  type="button"
+                  onClick={clearSearches}
+                  style={{ fontSize: '0.72rem', color: 'var(--color-deep-lavender)', fontWeight: 600, marginLeft: '4px' }}
+                >
+                  Clear History
+                </button>
+              </div>
+            )}
+
+            <div className="gg-search-suggestions" aria-label="Collection suggestions">
               {SUGGESTIONS.map((term, idx) => (
                 <motion.button
                   key={term}

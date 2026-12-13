@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { X, Heart, ShoppingBag, ArrowRight } from 'lucide-react';
+import { X, Heart, ShoppingBag, ArrowRight, Scale } from 'lucide-react';
 import { useStore } from '@/context/StoreContext';
 import { formatINR } from '@/utils/format';
 import { MOTION_DURATION, MOTION_EASE } from '@/motion/tokens';
@@ -11,12 +11,18 @@ import './QuickViewModal.css';
 
 export const QuickViewModal: React.FC = () => {
   const {
-    quickViewProduct,
+    products,
+    compareIds,
+    toggleCompare,
+    quickViewProduct: rawQuickViewProduct,
     setQuickViewProduct,
     addToCart,
     toggleWishlist,
     isInWishlist,
   } = useStore();
+  const quickViewProduct = rawQuickViewProduct
+    ? products.find((p) => p.id === rawQuickViewProduct.id) || rawQuickViewProduct
+    : null;
   const prefersReducedMotion = Boolean(useReducedMotion());
 
   const [selectedSize, setSelectedSize] = useState<string>('');
@@ -196,6 +202,17 @@ export const QuickViewModal: React.FC = () => {
                     fill={isInWishlist(quickViewProduct.id) ? 'currentColor' : 'none'}
                     aria-hidden="true"
                   />
+                </button>
+
+                <button
+                  type="button"
+                  className={`btn-secondary ${compareIds.includes(quickViewProduct.id) ? 'glass-lavender' : ''}`}
+                  style={{ paddingInline: '14px' }}
+                  onClick={() => toggleCompare(quickViewProduct)}
+                  aria-label="Compare piece"
+                  title="Compare"
+                >
+                  <Scale size={16} aria-hidden="true" />
                 </button>
               </div>
 

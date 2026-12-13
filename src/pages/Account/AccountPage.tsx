@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
-import { User, MapPin, Heart, Package, LogOut, LogIn, Plus, Trash2, LayoutDashboard } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
+import { Link, Navigate, useNavigate } from 'react-router-dom';
+import { User, MapPin, Heart, Package, LogOut, Plus, Trash2, LayoutDashboard } from 'lucide-react';
 import { useStore } from '@/context/StoreContext';
 import { formatDateShort, formatINR } from '@/utils/format';
 import { SeoHead } from '@/components/Seo/SeoHead';
@@ -12,16 +12,20 @@ export const AccountPage: React.FC = () => {
     orders,
     wishlist,
     updateUserProfile,
-    toggleLoginDemo,
+    signOut,
     addAddress,
     removeAddress,
     setDefaultAddress,
   } = useStore();
+  const navigate = useNavigate();
 
   const [nameInput, setNameInput] = useState(user.name);
   const [phoneInput, setPhoneInput] = useState(user.phone);
-  const [loginName, setLoginName] = useState(user.name);
-  const [loginEmail, setLoginEmail] = useState(user.email);
+
+  useEffect(() => {
+    setNameInput(user.name);
+    setPhoneInput(user.phone);
+  }, [user.name, user.phone]);
 
   const [showAddrForm, setShowAddrForm] = useState(false);
   const [addrLabel, setAddrLabel] = useState('Home');
@@ -51,89 +55,39 @@ export const AccountPage: React.FC = () => {
   };
 
   if (!user.loggedIn) {
-    return (
-      <div>
-        <SeoHead
-          title="Sign In (Demo) | GirlGlow"
-          description="Simulated local demo account sign-in for GirlGlow."
-        />
-        <section className="gg-page-header gg-surface-champagne-fade">
-          <div className="container">
-            <span className="editorial-eyebrow">Local Demo Account</span>
-            <h1 className="gg-page-header__title">Sign In (Demo)</h1>
-            <p className="gg-page-header__sub">
-              Simulated local account state for demonstration purposes only — not production authentication.
-            </p>
-          </div>
-        </section>
-
-        <section className="section-pad">
-          <div className="container-narrow" style={{ maxWidth: '520px' }}>
-            <div className="gg-panel" style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-              <div className="gg-notice">
-                Demo Sign-In stores your display name and email locally in browser LocalStorage.
-              </div>
-              <div className="gg-field">
-                <label htmlFor="demo-name">Display Name</label>
-                <input
-                  id="demo-name"
-                  className="gg-input"
-                  value={loginName}
-                  onChange={(e) => setLoginName(e.target.value)}
-                />
-              </div>
-              <div className="gg-field">
-                <label htmlFor="demo-email">Email</label>
-                <input
-                  id="demo-email"
-                  type="email"
-                  className="gg-input"
-                  value={loginEmail}
-                  onChange={(e) => setLoginEmail(e.target.value)}
-                />
-              </div>
-              <button
-                type="button"
-                className="btn-primary"
-                onClick={() => toggleLoginDemo(true, loginName.trim() || 'Ananya Rao', loginEmail.trim() || 'ananya.rao@example.com')}
-              >
-                <LogIn size={16} aria-hidden="true" />
-                <span>Sign In to Demo Account</span>
-              </button>
-            </div>
-          </div>
-        </section>
-      </div>
-    );
+    return <Navigate to="/login" state={{ from: '/account' }} replace />;
   }
 
   return (
     <div>
       <SeoHead
-        title="Member Account (Demo) | GirlGlow"
-        description="Manage demo profile details, saved addresses, and local order history on GirlGlow."
+        title="My Account | GirlGlow"
+        description="Manage your GirlGlow profile details, saved delivery addresses, wishlist, and order history."
       />
       <section className="gg-page-header gg-surface-champagne-fade">
         <div className="container" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '16px', alignItems: 'flex-end' }}>
           <div>
-            <span className="editorial-eyebrow">Local Demo Member Profile</span>
+            <span className="editorial-eyebrow">GirlGlow Atelier Member</span>
             <h1 className="gg-page-header__title">Welcome, {user.name}</h1>
             <p className="gg-page-header__sub">
-              Member since {user.memberSince} · {user.email} (Demo state stored locally)
+              Member since {user.memberSince} · {user.email}
             </p>
           </div>
           <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
             <Link to="/admin" className="btn-secondary">
               <LayoutDashboard size={15} aria-hidden="true" />
-              <span>Admin Demo</span>
+              <span>Merchandising Overview</span>
             </Link>
             <button
               type="button"
               className="btn-secondary"
-              onClick={() => toggleLoginDemo(false)}
+              onClick={() => {
+                signOut();
+                navigate('/login');
+              }}
             >
               <LogOut size={15} aria-hidden="true" />
-              <span>Logout Demo</span>
+              <span>Sign Out</span>
             </button>
           </div>
         </div>
@@ -145,7 +99,7 @@ export const AccountPage: React.FC = () => {
           <div className="gg-panel" style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
               <User size={18} color="var(--color-walnut)" aria-hidden="true" />
-              <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.4rem' }}>Profile Details (Demo)</h2>
+              <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.4rem' }}>Profile Details</h2>
             </div>
             <div className="gg-field">
               <label htmlFor="prof-name">Full Name</label>
@@ -168,7 +122,10 @@ export const AccountPage: React.FC = () => {
             <button
               type="button"
               className="btn-primary"
-              onClick={() => updateUserProfile({ name: nameInput.trim(), phone: phoneInput.trim() })}
+              onClick={() => {
+                if (!nameInput.trim()) return;
+                updateUserProfile({ name: nameInput.trim(), phone: phoneInput.trim() });
+              }}
             >
               Save Profile Changes
             </button>
@@ -208,10 +165,10 @@ export const AccountPage: React.FC = () => {
             {addresses.map((addr) => (
               <div
                 key={addr.id}
+                className={addr.isDefault ? 'glass-lavender' : 'glass-ultra-clear'}
                 style={{
                   padding: '12px',
-                  border: '1px solid var(--color-border)',
-                  backgroundColor: addr.isDefault ? 'var(--color-ivory)' : 'transparent',
+                  borderRadius: 'var(--radius-xs)',
                 }}
               >
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
@@ -253,7 +210,7 @@ export const AccountPage: React.FC = () => {
             </div>
 
             <div className="gg-summary-row">
-              <span>Demo Orders Placed</span>
+              <span>Orders Placed</span>
               <strong>{orders.length}</strong>
             </div>
             <div className="gg-summary-row">
